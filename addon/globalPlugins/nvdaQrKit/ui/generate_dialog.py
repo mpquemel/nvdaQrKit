@@ -16,6 +16,7 @@ from ..config_store import get_setting
 from ..core.contrast import evaluate_contrast
 from ..core.generator import estimate_byte_capacity
 from ..core.models import (
+
     EccLevel,
     EyeShape,
     GenerationResult,
@@ -50,6 +51,10 @@ from ..nvda_bridge.speech import (
 )
 from ..nvda_bridge.text_sources import ContextSnapshot
 from ..nvda_bridge.workers import BackgroundWorkerManager
+
+import addonHandler
+
+addonHandler.initTranslation()
 
 
 class _NonFocusableBitmap(wx.StaticBitmap):

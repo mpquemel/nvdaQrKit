@@ -14,6 +14,11 @@ from ..core.presets import list_all_presets
 from ..core.storage import QrKitStorage
 from ..nvda_bridge.speech import announce, can_write_to_disk
 
+import addonHandler
+
+addonHandler.initTranslation()
+
+
 
 class QrKitSettingsPanel(gui.settingsDialogs.SettingsPanel):
     """Settings category panel registered under NVDA Preferences -> Settings -> NVDA QR Kit."""

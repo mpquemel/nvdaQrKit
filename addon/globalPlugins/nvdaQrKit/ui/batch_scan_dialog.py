@@ -29,6 +29,10 @@ from ..nvda_bridge.speech import (
 )
 from ..nvda_bridge.workers import BackgroundWorkerManager
 
+import addonHandler
+
+addonHandler.initTranslation()
+
 
 class BatchScanDialog(wx.Dialog):
     """Scan multiple image files or folders in the background and export structured reports."""

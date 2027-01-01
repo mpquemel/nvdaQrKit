@@ -6,6 +6,10 @@ All notable changes to **NVDA QR Kit** (`nvdaQrKit`) are documented in this file
 
 Initial stable release targeting **NVDA 2026.1+** (64-bit, Python 3.13+; tested on **NVDA 2026.3.3**).
 
+### Fixed (pre-submission)
+
+- **Localization of all dialog and settings strings.** Every UI module (`ui/hub_dialog.py`, `ui/generate_dialog.py`, `ui/decode_result_dialog.py`, `ui/favorites_dialog.py`, `ui/compare_dialog.py`, `ui/batch_scan_dialog.py`, `ui/settings_panel.py`) now calls `addonHandler.initTranslation()` at import time. Previously only the package `__init__.py` called it, so the dialogs' `_()` calls resolved to NVDA core's `builtins._` (English) instead of the add-on's own catalog — the Hub and every dialog spoke English even when NVDA was in Brazilian Portuguese. Now all 17 locales apply to the whole interface.
+
 ### Added
 
 - **100% Offline Architecture:**

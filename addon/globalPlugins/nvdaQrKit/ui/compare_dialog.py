@@ -15,6 +15,7 @@ from ..core.payloads import compare_payloads
 from ..core.storage import QrKitStorage
 from ..nvda_bridge.clipboard_media import copy_text_to_clipboard, read_image_from_clipboard
 from ..nvda_bridge.speech import (
+
     announce,
     is_secure_desktop,
     open_addon_help,
@@ -22,6 +23,10 @@ from ..nvda_bridge.speech import (
     play_success_tone,
 )
 from ..nvda_bridge.workers import BackgroundWorkerManager
+
+import addonHandler
+
+addonHandler.initTranslation()
 
 
 class CompareQrDialog(wx.Dialog):

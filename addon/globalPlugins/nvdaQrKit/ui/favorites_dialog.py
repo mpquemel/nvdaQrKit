@@ -14,6 +14,11 @@ from ..core.storage import QrKitStorage
 from ..nvda_bridge.clipboard_media import copy_text_to_clipboard
 from ..nvda_bridge.speech import announce, can_write_to_disk, is_secure_desktop, open_addon_help
 
+import addonHandler
+
+addonHandler.initTranslation()
+
+
 
 class FavoritesDialog(wx.Dialog):
     """Manage explicitly saved QR favorites with portable JSON export/import."""

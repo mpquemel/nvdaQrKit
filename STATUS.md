@@ -82,6 +82,8 @@ python3 tools/build.py
 
 ## 4. Verification Results
 
+- **Fix 2027-01-01 (i18n):** `addonHandler.initTranslation()` added to all seven `ui/*.py` modules; before this, only `__init__.py` called it and the dialogs fell back to NVDA core's `builtins._` (English). Re-test in pt_BR: Hub and dialogs must speak Portuguese. Pytest 80 passed, offline AST audit PASSED, i18n audit PASSED after the change.
+
 - **Pytest suite:** **80 passed, 0 failed** (`6.01s`, with session-wide `socket.socket` block active).
   - Unit tests (`test_generator`, `test_contrast_and_renderer`, `test_payloads`, `test_security`, `test_storage_and_config`, `test_bridge_and_workers`): **68 passed**.
   - Deterministic QR corpus integration test (`test_corpus_roundtrip`, 34 generated images covering versions 1–40, UTF-8, Pix, Wi-Fi, 6 rotations, 2px/3px/3000px sizes, Gaussian blur, JPEG q25/q40, dark-mode inverted, styled/logos, 2/4/6 multi-QR sheets with exact position labels, EXIF Orientation 6, and 5 adversarial/decompression-bomb images): **PASSED** (100% on clean/rotated/size/inverted/styled/multi/EXIF, >= 90% on degraded, 100% safe rejection on adversarial).

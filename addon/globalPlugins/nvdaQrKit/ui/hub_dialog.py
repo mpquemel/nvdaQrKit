@@ -18,6 +18,11 @@ from ..nvda_bridge.speech import open_addon_help
 from ..nvda_bridge.text_sources import ContextSnapshot
 from .drop_target import QrImageDropTarget
 
+import addonHandler
+
+addonHandler.initTranslation()
+
+
 
 class QrKitHubDialog(wx.Dialog):
     """Accessible single-entry Hub with direct single-letter command dispatch."""

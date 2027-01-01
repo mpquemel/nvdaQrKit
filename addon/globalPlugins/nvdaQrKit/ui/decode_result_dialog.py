@@ -18,12 +18,17 @@ from ..core.models import DecodedQr, ScanReport
 from ..core.payloads import format_structured_summary
 from ..nvda_bridge.clipboard_media import copy_text_to_clipboard
 from ..nvda_bridge.speech import (
+
     announce,
     is_secure_desktop,
     open_addon_help,
     open_safe_url,
 )
 from .drop_target import QrImageDropTarget
+
+import addonHandler
+
+addonHandler.initTranslation()
 
 
 class DecodeResultDialog(wx.Dialog):

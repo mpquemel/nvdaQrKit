@@ -8,6 +8,8 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Dict, Literal, Optional, Tuple
 
+from .i18n import resolve_translator
+
 EccLevel = Literal["L", "M", "Q", "H"]
 ModuleShape = Literal["square", "rounded", "dots", "diamond"]
 EyeShape = Literal["square", "rounded", "circle"]
@@ -44,17 +46,18 @@ class CapacityExceededError(QrKitError):
         self.max_bytes = max_bytes
         self.ecc = ecc
         self.version = version
+        _ = resolve_translator()
         if version is not None and byte_length <= max_bytes:
-            msg = (
-                f"Content ({byte_length} bytes) does not fit in fixed QR version {version} "
-                f"at error correction level {ecc}. Choose Auto version or a higher version."
-            )
+            msg = _(
+                "Content ({byte_length} bytes) does not fit in fixed QR version {version} "
+                "at error correction level {ecc}. Choose Auto version or a higher version."
+            ).format(byte_length=byte_length, version=version, ecc=ecc)
         else:
             excess = max(1, byte_length - max_bytes)
-            msg = (
-                f"Content is {byte_length} bytes, exceeding the {max_bytes}-byte limit "
-                f"for error correction level {ecc} by {excess} bytes."
-            )
+            msg = _(
+                "Content is {byte_length} bytes, exceeding the {max_bytes}-byte limit "
+                "for error correction level {ecc} by {excess} bytes."
+            ).format(byte_length=byte_length, max_bytes=max_bytes, ecc=ecc, excess=excess)
         super().__init__(msg)
 
 

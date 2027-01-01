@@ -15,7 +15,7 @@ import wx
 from gui import guiHelper
 
 from ..core.models import DecodedQr, ScanReport
-from ..core.payloads import format_structured_summary
+from ..core.payloads import format_structured_summary, payload_kind_label
 from ..nvda_bridge.clipboard_media import copy_text_to_clipboard
 from ..nvda_bridge.speech import (
 
@@ -95,7 +95,9 @@ class DecodeResultDialog(wx.Dialog):
 
             for row_idx, item in enumerate(report.items):
                 self._list_ctrl.InsertItem(row_idx, str(item.index))
-                self._list_ctrl.SetItem(row_idx, 1, item.analysis.kind.upper())
+                self._list_ctrl.SetItem(
+                    row_idx, 1, payload_kind_label(item.analysis.kind, translate=_)
+                )
                 self._list_ctrl.SetItem(row_idx, 2, item.analysis.safe_summary)
                 self._list_ctrl.SetItem(row_idx, 3, item.position_label)
                 self._list_ctrl.SetItem(row_idx, 4, self._status_label(item.analysis.security_status))
@@ -211,7 +213,9 @@ class DecodeResultDialog(wx.Dialog):
 
     def _refresh_fields(self, item: DecodedQr, reveal: bool) -> None:
         analysis = item.analysis
-        self._summary_ctrl.SetValue(format_structured_summary(analysis, reveal_secrets=reveal))
+        self._summary_ctrl.SetValue(
+            format_structured_summary(analysis, reveal_secrets=reveal, translate=_)
+        )
         raw_display = item.raw_text if (reveal or not analysis.is_sensitive) else analysis.masked_raw_text
         self._raw_ctrl.SetValue(raw_display)
 
@@ -306,7 +310,7 @@ class DecodeResultDialog(wx.Dialog):
                 msg,
                 _("Confirm opening web link"),
                 gui.message.DialogType.WARNING if ua.warnings else gui.message.DialogType.STANDARD,
-                gui.message.DefaultButtonSet.YES_NO,
+                buttons=gui.message.DefaultButtonSet.YES_NO,
             )
             try:
                 res = dlg.ShowModal()

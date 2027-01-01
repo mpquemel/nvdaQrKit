@@ -82,6 +82,7 @@ python3 tools/build.py
 
 ## 4. Verification Results
 
+- **Fix 2027-01-01 (2): core i18n + MessageDialog.** `core/i18n.py` + `translate=` nos formatadores; `__init__` registra o tradutor. Strings do núcleo (rótulos do resumo estruturado, warnings, tipo, posições, WCAG) agora nos 17 idiomas (573 msgids). `MessageDialog(buttons=...)` corrigido (4 chamadas). Pytest 84 passed, audit offline PASSED (29 files), check_i18n PASSED, vendor OK.
 - **Fix 2027-01-01 (i18n):** `addonHandler.initTranslation()` added to all seven `ui/*.py` modules; before this, only `__init__.py` called it and the dialogs fell back to NVDA core's `builtins._` (English). Re-test in pt_BR: Hub and dialogs must speak Portuguese. Pytest 80 passed, offline AST audit PASSED, i18n audit PASSED after the change.
 
 - **Pytest suite:** **80 passed, 0 failed** (`6.01s`, with session-wide `socket.socket` block active).

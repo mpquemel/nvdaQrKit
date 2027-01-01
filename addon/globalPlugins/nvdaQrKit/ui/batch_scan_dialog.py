@@ -18,6 +18,7 @@ from ..core.decoder import (
     scan_batch,
 )
 from ..core.models import BatchItemResult, ScanReport
+from ..core.payloads import payload_kind_label
 from ..nvda_bridge.speech import (
     announce,
     is_secure_desktop,
@@ -251,7 +252,9 @@ class BatchScanDialog(wx.Dialog):
                     total_qrs += len(item.report.items)
                     first = item.report.items[0]
                     self._list.SetItem(row_idx, 1, str(len(item.report.items)))
-                    self._list.SetItem(row_idx, 2, first.analysis.kind.upper())
+                    self._list.SetItem(
+                        row_idx, 2, payload_kind_label(first.analysis.kind, translate=_)
+                    )
                     self._list.SetItem(row_idx, 3, first.analysis.safe_summary)
 
             has_res = bool(items)

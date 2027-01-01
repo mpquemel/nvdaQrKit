@@ -13,6 +13,7 @@ from abc import ABC, abstractmethod
 from pathlib import Path
 from typing import Callable, Iterable, List, Optional, Sequence, Tuple
 
+from .i18n import TranslatorLike, resolve_translator
 from .models import (
     BatchItemResult,
     DecodedQr,
@@ -36,22 +37,26 @@ IMAGE_EXTENSIONS = frozenset({".png", ".jpg", ".jpeg", ".webp", ".bmp", ".gif", 
 
 
 def _import_pil():
+    _ = resolve_translator()
     try:
         from PIL import Image, ImageEnhance, ImageFilter, ImageOps
     except ImportError as exc:
         raise DecoderUnavailableError(
-            "Pillow image library is not available; image decoding cannot run."
+            _("Pillow image library is not available; image decoding cannot run.")
         ) from exc
     return Image, ImageEnhance, ImageFilter, ImageOps
 
 
 def _import_zxingcpp():
+    _ = resolve_translator()
     try:
         import zxingcpp
     except ImportError as exc:
         raise DecoderUnavailableError(
-            "zxing-cpp native decoder is not available on this system. "
-            "QR generation via Segno remains fully operational."
+            _(
+                "zxing-cpp native decoder is not available on this system. "
+                "QR generation via Segno remains fully operational."
+            )
         ) from exc
     return zxingcpp
 
@@ -60,10 +65,13 @@ def classify_relative_position(
     bbox: Tuple[int, int, int, int],
     img_width: int,
     img_height: int,
+    *,
+    translate: Optional[TranslatorLike] = None,
 ) -> str:
     """Return a concise 3x3 spatial position label for screen-reader users."""
+    _ = resolve_translator(translate)
     if img_width <= 0 or img_height <= 0:
-        return "Center"
+        return _("Center")
     x1, y1, x2, y2 = bbox
     cx = (x1 + x2) / 2.0 / img_width
     cy = (y1 + y2) / 2.0 / img_height
@@ -82,9 +90,18 @@ def classify_relative_position(
     else:
         h = "center"
 
-    if v == "Middle" and h == "center":
-        return "Center"
-    return f"{v}-{h}"
+    labels = {
+        ("Top", "left"): _("Top-left"),
+        ("Top", "center"): _("Top-center"),
+        ("Top", "right"): _("Top-right"),
+        ("Middle", "left"): _("Middle-left"),
+        ("Middle", "center"): _("Center"),
+        ("Middle", "right"): _("Middle-right"),
+        ("Bottom", "left"): _("Bottom-left"),
+        ("Bottom", "center"): _("Bottom-center"),
+        ("Bottom", "right"): _("Bottom-right"),
+    }
+    return labels[(v, h)]
 
 
 def load_image_safely(
@@ -94,7 +111,8 @@ def load_image_safely(
     max_pixels: int = MAX_IMAGE_PIXELS_SAFE,
 ):
     """Safely open an image from path or bytes with size, magic-byte, bomb, and EXIF guards."""
-    Image, _, _, ImageOps = _import_pil()
+    _ = resolve_translator()
+    Image, _enh, _flt, ImageOps = _import_pil()
 
     if isinstance(source, (str, Path)):
         p = Path(source)
@@ -103,20 +121,22 @@ def load_image_safely(
     elif isinstance(source, (bytes, bytearray)):
         raw_bytes = bytes(source)
         if not raw_bytes:
-            raise InvalidImageError("Image data is empty.")
+            raise InvalidImageError(_("Image data is empty."))
         limit_bytes = max(1, int(max_mb)) * 1024 * 1024
         if len(raw_bytes) > limit_bytes:
             raise ImageTooLargeError(
-                f"Image data exceeds the {max_mb} MB safety limit."
+                _("Image data exceeds the {max_mb} MB safety limit.").format(max_mb=max_mb)
             )
     else:
-        raise InvalidImageError("Unsupported image input type.")
+        raise InvalidImageError(_("Unsupported image input type."))
 
     fmt = detect_image_format(raw_bytes)
     if fmt == "svg":
-        raise InvalidImageError("SVG vector files cannot be decoded directly as raster images.")
+        raise InvalidImageError(
+            _("SVG vector files cannot be decoded directly as raster images.")
+        )
     if fmt not in ALLOWED_DECODE_FORMATS:
-        raise InvalidImageError("Unsupported or corrupted image file format.")
+        raise InvalidImageError(_("Unsupported or corrupted image file format."))
 
     old_max = Image.MAX_IMAGE_PIXELS
     Image.MAX_IMAGE_PIXELS = max_pixels
@@ -128,17 +148,21 @@ def load_image_safely(
                 width, height = im.size
                 if width * height > max_pixels:
                     raise DecompressionBombDetectedError(
-                        f"Image dimensions ({width}x{height}) exceed the safe {max_pixels:,}-pixel limit."
+                        _(
+                            "Image dimensions ({width}x{height}) exceed the safe {max_pixels}-pixel limit."
+                        ).format(width=width, height=height, max_pixels=f"{max_pixels:,}")
                     )
                 im.load()
             except (Image.DecompressionBombError, Image.DecompressionBombWarning) as exc:
                 raise DecompressionBombDetectedError(
-                    "Image rejected by decompression-bomb protection (dimensions too large)."
+                    _("Image rejected by decompression-bomb protection (dimensions too large).")
                 ) from exc
             except DecompressionBombDetectedError:
                 raise
             except Exception as exc:
-                raise InvalidImageError(f"Could not read image data: {type(exc).__name__}") from exc
+                raise InvalidImageError(
+                    _("Could not read image data: {error}").format(error=type(exc).__name__)
+                ) from exc
 
         # Apply EXIF orientation transpose (mobile photos taken vertically)
         try:
@@ -391,6 +415,7 @@ def _extract_barcode_text(bc: object) -> str:
 
 
 def _cancelled_report(source_label: str, w: int, h: int, t0: float) -> ScanReport:
+    _ = resolve_translator()
     return ScanReport(
         source_label=source_label,
         image_width=w,
@@ -398,7 +423,7 @@ def _cancelled_report(source_label: str, w: int, h: int, t0: float) -> ScanRepor
         elapsed_ms=int((time.perf_counter() - t0) * 1000),
         items=(),
         pass_used="cancelled",
-        error="Operation cancelled.",
+        error=_("Operation cancelled."),
     )
 
 

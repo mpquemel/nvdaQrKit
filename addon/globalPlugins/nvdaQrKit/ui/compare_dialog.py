@@ -180,7 +180,8 @@ class CompareQrDialog(wx.Dialog):
             val = inp.GetValue().strip()
             if not val:
                 raise QrKitError(_("{side}: please enter text to compare.").format(side=prefix))
-            return ("text", val, f"{prefix} (text)")
+            # Translators: Label identifying a raw text input side in QR comparison (e.g. 'QR 1 (text)').
+            return ("text", val, _("{side} (text)").format(side=prefix))
         if mode == "favorite":
             idx = fav.GetSelection()
             if not self._favorites or idx < 0 or idx >= len(self._favorites):
@@ -225,7 +226,9 @@ class CompareQrDialog(wx.Dialog):
         def _task(_cancel):
             l_txt, l_lbl = _resolve(left_spec)
             r_txt, r_lbl = _resolve(right_spec)
-            return compare_payloads(l_txt, r_txt, left_label=l_lbl, right_label=r_lbl)
+            return compare_payloads(
+                l_txt, r_txt, left_label=l_lbl, right_label=r_lbl, translate=_
+            )
 
         def _on_ok(res: ComparisonResult) -> None:
             if not self:

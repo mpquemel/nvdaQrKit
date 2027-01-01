@@ -7,7 +7,7 @@ import math
 from pathlib import Path
 from typing import List, Optional, Sequence, Tuple
 
-from .contrast import evaluate_contrast, hex_to_rgb, normalize_hex_color
+from .contrast import contrast_rating_label, evaluate_contrast, hex_to_rgb, normalize_hex_color
 from .decoder import DecoderBackend, DEFAULT_BACKEND, decode_image
 from .generator import (
     export_segno_png,
@@ -17,6 +17,7 @@ from .generator import (
     is_finder_pattern_module,
     make_qr_matrix,
 )
+from .i18n import TranslatorLike, resolve_translator
 from .models import (
     DecoderUnavailableError,
     GenerationResult,
@@ -33,10 +34,11 @@ SUPERSAMPLE_FACTOR = 4
 
 
 def _import_pil():
+    _ = resolve_translator()
     try:
         from PIL import Image, ImageDraw
     except ImportError as exc:
-        raise QrKitError("Pillow is not available for styled QR rendering.") from exc
+        raise QrKitError(_("Pillow is not available for styled QR rendering.")) from exc
     return Image, ImageDraw
 
 
@@ -162,23 +164,29 @@ def _apply_central_logo(
     Coverage is measured as the exact padded box area divided by the data matrix area:
     > 22% raises LogoTooLargeError.
     """
+    _ = resolve_translator()
     Image, ImageDraw = _import_pil()
 
     p = Path(logo_path)
     if not p.is_file():
-        raise QrKitError("Selected logo file does not exist.")
+        raise QrKitError(_("Selected logo file does not exist."))
     raw = p.read_bytes()
     validate_logo_bytes(raw)
 
     # Guard against oversized logo fraction before doing work
     if logo_fraction <= 0.0:
-        raise QrKitError("Logo coverage fraction must be greater than zero.")
+        raise QrKitError(_("Logo coverage fraction must be greater than zero."))
 
     # Fraction here denotes target area coverage (e.g. 0.16 = 16% of matrix area)
     if logo_fraction * 100.0 > LOGO_HARD_CAP_COVERAGE_PCT + 1e-6:
         raise LogoTooLargeError(
-            f"Requested logo coverage ({logo_fraction * 100.0:.1f}%) exceeds the "
-            f"{LOGO_HARD_CAP_COVERAGE_PCT:.0f}% hard safety limit for ECC H."
+            _(
+                "Requested logo coverage ({requested_pct:.1f}%) exceeds the "
+                "{cap_pct:.0f}% hard safety limit for ECC H."
+            ).format(
+                requested_pct=logo_fraction * 100.0,
+                cap_pct=LOGO_HARD_CAP_COVERAGE_PCT,
+            )
         )
 
     old_max = Image.MAX_IMAGE_PIXELS
@@ -213,8 +221,13 @@ def _apply_central_logo(
     coverage_pct = round((final_box_w * final_box_h) / float(matrix_px * matrix_px) * 100.0, 2)
     if coverage_pct > LOGO_HARD_CAP_COVERAGE_PCT:
         raise LogoTooLargeError(
-            f"Logo plus protective margin covers {coverage_pct:.1f}% of the QR matrix, "
-            f"exceeding the {LOGO_HARD_CAP_COVERAGE_PCT:.0f}% hard safety limit."
+            _(
+                "Logo plus protective margin covers {coverage_pct:.1f}% of the QR matrix, "
+                "exceeding the {cap_pct:.0f}% hard safety limit."
+            ).format(
+                coverage_pct=coverage_pct,
+                cap_pct=LOGO_HARD_CAP_COVERAGE_PCT,
+            )
         )
 
     logo_resized = logo.resize((final_w, final_h), Image.Resampling.LANCZOS)
@@ -242,8 +255,10 @@ def generate_and_render(
     *,
     verify: bool = True,
     decoder_backend: Optional[DecoderBackend] = None,
+    translate: Optional[TranslatorLike] = None,
 ) -> GenerationResult:
     """Full pipeline: encode matrix -> evaluate contrast -> render PNG/SVG/TXT/Braille -> self-verify."""
+    _ = resolve_translator(translate)
     active_style = style or StyleOptions()
     warnings_list: List[str] = []
 
@@ -259,13 +274,15 @@ def generate_and_render(
         logo_fraction=active_style.logo_fraction,
         preset_id=active_style.preset_id,
     )
-    contrast = evaluate_contrast(dark_hex, light_hex)
+    contrast = evaluate_contrast(dark_hex, light_hex, translate=_)
     warnings_list.extend(contrast.warnings)
 
     effective_spec = spec
     if spec.quiet_zone < 4:
         warnings_list.append(
-            f"Quiet zone is {spec.quiet_zone} modules (ISO/IEC 18004 recommends at least 4)."
+            _("Quiet zone is {modules} modules (ISO/IEC 18004 recommends at least 4).").format(
+                modules=spec.quiet_zone
+            )
         )
 
     # Automatic ECC H promotion whenever a central logo is applied
@@ -280,7 +297,10 @@ def generate_and_render(
             boost_error=spec.boost_error,
         )
         warnings_list.append(
-            "Error correction level was automatically raised to H (30%) to protect central logo readability."
+            _(
+                "Error correction level was automatically raised to H (30%) "
+                "to protect central logo readability."
+            )
         )
 
     qr, matrix_info = make_qr_matrix(effective_spec)
@@ -295,7 +315,10 @@ def generate_and_render(
         )
         if logo_coverage_pct > LOGO_WARN_COVERAGE_PCT:
             warnings_list.append(
-                f"Central logo covers {logo_coverage_pct:.1f}% of the matrix (above 18% warning threshold)."
+                _(
+                    "Central logo covers {coverage_pct:.1f}% of the matrix "
+                    "(above 18% warning threshold)."
+                ).format(coverage_pct=logo_coverage_pct)
             )
     else:
         # Pure-Python fast path via Segno (works even without Pillow!)
@@ -322,7 +345,7 @@ def generate_and_render(
     # Self-verification (mandatory when logo or custom style is used if verify=True)
     verified = False
     verification_match: Optional[bool] = None
-    verification_message = "Local verification was skipped."
+    verification_message = _("Local verification was skipped.")
 
     should_verify = verify or bool(active_style.logo_path)
     if should_verify:
@@ -332,12 +355,12 @@ def generate_and_render(
             verified = True
             if report.items and any(item.raw_text == effective_spec.content for item in report.items):
                 verification_match = True
-                verification_message = (
+                verification_message = _(
                     "Verified locally: decoded successfully and matches the original content 100%."
                 )
             else:
                 verification_match = False
-                verification_message = (
+                verification_message = _(
                     "Verification FAILED: local decoder could not read back the exact original content. "
                     "Reduce logo size, increase contrast, or switch to square modules before sharing."
                 )
@@ -345,8 +368,9 @@ def generate_and_render(
         except DecoderUnavailableError:
             verified = False
             verification_match = None
-            verification_message = (
-                "Local verification unavailable (native decoder not loaded); QR image was still generated."
+            verification_message = _(
+                "Local verification unavailable (native decoder not loaded); "
+                "QR image was still generated."
             )
 
     return GenerationResult(
@@ -366,43 +390,86 @@ def generate_and_render(
     )
 
 
-def format_generation_summary(result: GenerationResult) -> str:
+def format_generation_summary(
+    result: GenerationResult,
+    *,
+    translate: Optional[TranslatorLike] = None,
+) -> str:
     """Build an accessible, non-visual, objective report of the generated QR image."""
+    _ = resolve_translator(translate)
     m = result.matrix_info
     c = result.contrast
     s = result.style
     ecc_pct = {"L": "7%", "M": "15%", "Q": "25%", "H": "30%"}.get(m.ecc, "")
 
+    module_shape_labels = {
+        "square": _("square"),
+        "rounded": _("rounded"),
+        "dots": _("dots"),
+        "diamond": _("diamond"),
+    }
+    eye_shape_labels = {
+        "square": _("square"),
+        "rounded": _("rounded"),
+        "circle": _("circle"),
+    }
+
+    rating_lbl = contrast_rating_label(c.rating, translate=_)
+    if c.is_inverted:
+        contrast_line = _(
+            "Colors and contrast: modules {dark} on background {light}. "
+            "WCAG contrast ratio {ratio:.2f}:1 ({rating}) — inverted polarity."
+        ).format(dark=c.dark_hex, light=c.light_hex, ratio=c.ratio, rating=rating_lbl)
+    else:
+        contrast_line = _(
+            "Colors and contrast: modules {dark} on background {light}. "
+            "WCAG contrast ratio {ratio:.2f}:1 ({rating})."
+        ).format(dark=c.dark_hex, light=c.light_hex, ratio=c.ratio, rating=rating_lbl)
+
     lines = [
-        f"Verification: {result.verification_message}",
-        (
-            f"Dimensions: {m.pixel_width} by {m.pixel_height} pixels "
-            f"(version {m.version}, matrix {m.module_count} by {m.module_count} modules, "
-            f"scale {m.scale}, quiet zone {m.quiet_zone} modules)."
+        _("Verification: {message}").format(message=_(result.verification_message)),
+        _(
+            "Dimensions: {width} by {height} pixels "
+            "(version {version}, matrix {modules} by {modules} modules, "
+            "scale {scale}, quiet zone {quiet_zone} modules)."
+        ).format(
+            width=m.pixel_width,
+            height=m.pixel_height,
+            version=m.version,
+            modules=m.module_count,
+            scale=m.scale,
+            quiet_zone=m.quiet_zone,
         ),
-        (
-            f"Print estimate: {m.print_cm_300dpi:.2f} by {m.print_cm_300dpi:.2f} cm at 300 DPI "
-            f"(recommended scan distance up to {m.recommended_distance_cm:.0f} cm)."
+        _(
+            "Print estimate: {cm:.2f} by {cm:.2f} cm at 300 DPI "
+            "(recommended scan distance up to {dist:.0f} cm)."
+        ).format(cm=m.print_cm_300dpi, dist=m.recommended_distance_cm),
+        _(
+            "Error correction and encoding: level {ecc} ({ecc_pct}), mode {mode}, "
+            "{used} of {max_bytes} bytes used."
+        ).format(
+            ecc=m.ecc,
+            ecc_pct=ecc_pct,
+            mode=m.mode,
+            used=m.byte_length,
+            max_bytes=m.max_bytes,
         ),
-        (
-            f"Error correction and encoding: level {m.ecc} ({ecc_pct}), mode {m.mode}, "
-            f"{m.byte_length} of {m.max_bytes} bytes used."
+        contrast_line,
+        _("Visual style: module shape {module_shape}, eye shape {eye_shape}.").format(
+            module_shape=module_shape_labels.get(s.module_shape, s.module_shape),
+            eye_shape=eye_shape_labels.get(s.eye_shape, s.eye_shape),
         ),
-        (
-            f"Colors and contrast: modules {c.dark_hex} on background {c.light_hex}. "
-            f"WCAG contrast ratio {c.ratio:.2f}:1 ({c.rating})"
-            + (" — inverted polarity." if c.is_inverted else ".")
-        ),
-        f"Visual style: module shape {s.module_shape}, eye shape {s.eye_shape}.",
     ]
     if result.logo_coverage_pct > 0:
         lines.append(
-            f"Central logo: covers {result.logo_coverage_pct:.1f}% of the matrix "
-            f"(safe limit is 22% with ECC H)."
+            _(
+                "Central logo: covers {coverage_pct:.1f}% of the matrix "
+                "(safe limit is 22% with ECC H)."
+            ).format(coverage_pct=result.logo_coverage_pct)
         )
     if result.warnings:
         lines.append("")
-        lines.append("Warnings:")
+        lines.append(_("Warnings:"))
         for w in result.warnings:
-            lines.append(f"- {w}")
+            lines.append(f"- {_(w)}")
     return "\n".join(lines)

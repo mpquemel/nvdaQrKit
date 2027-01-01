@@ -13,12 +13,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:67
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:22 buildVars.py:15
+#: addon/globalPlugins/nvdaQrKit/__init__.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:27 buildVars.py:15
 msgid "NVDA QR Kit"
 msgstr "NVDA QR Kit"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:235
+#: addon/globalPlugins/nvdaQrKit/__init__.py:241
 msgid ""
 "NVDA QR Kit command mode. Press Q for Hub, G generate, L clipboard, F file, "
 "W window, S screen, O object, B batch, C compare, V favorites, H history, R "
@@ -27,550 +27,552 @@ msgstr ""
 "NVDA QR Kit 命令模式。按 Q 打开中心，G 生成，L 剪贴板，F 文件，W 窗口，S 屏幕，O 对象，B 批量扫描，C 对比，V 收藏夹，H"
 " 历史记录，R 重复上次结果，P 首选项，或按 Escape 取消。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:321
+#: addon/globalPlugins/nvdaQrKit/__init__.py:327
 msgid ""
 "Open the NVDA QR Kit Hub (or enter layered Q-key command mode if enabled)"
 msgstr "打开 NVDA QR Kit 中心（如已启用，则进入分层 Q 键命令模式）"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:335
+#: addon/globalPlugins/nvdaQrKit/__init__.py:341
 msgid "Enter NVDA QR Kit layered Q-key command mode"
 msgstr "进入 NVDA QR Kit 分层 Q 键命令模式"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:345
+#: addon/globalPlugins/nvdaQrKit/__init__.py:351
 msgid "Open Generate QR Code dialog prefilled from current context"
 msgstr "打开“生成二维码”对话框并从当前上下文预填内容"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:356
+#: addon/globalPlugins/nvdaQrKit/__init__.py:362
 msgid "Quickly generate QR from selected text and copy image to clipboard"
 msgstr "从选中文本快速生成二维码并将图像复制到剪贴板"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:370
+#: addon/globalPlugins/nvdaQrKit/__init__.py:376
 msgid "Quickly generate QR from clipboard text and copy image to clipboard"
 msgstr "从剪贴板文本快速生成二维码并将图像复制到剪贴板"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:384
+#: addon/globalPlugins/nvdaQrKit/__init__.py:390
 msgid ""
 "Quickly generate QR from navigator object text and copy image to clipboard"
 msgstr "从浏览对象文本快速生成二维码并将图像复制到剪贴板"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:398
+#: addon/globalPlugins/nvdaQrKit/__init__.py:404
 msgid "Read QR code from clipboard image or copied image file"
 msgstr "从剪贴板图像或已复制的图像文件读取二维码"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:407
+#: addon/globalPlugins/nvdaQrKit/__init__.py:413
 msgid "Read QR code from an image file"
 msgstr "从图像文件读取二维码"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:416
+#: addon/globalPlugins/nvdaQrKit/__init__.py:422
 msgid "Scan active window for QR codes"
 msgstr "扫描活动窗口中的二维码"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:426
+#: addon/globalPlugins/nvdaQrKit/__init__.py:432
 msgid "Scan entire screen for QR codes"
 msgstr "扫描整个屏幕中的二维码"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:435
+#: addon/globalPlugins/nvdaQrKit/__init__.py:441
 msgid "Scan current navigator object for QR codes"
 msgstr "扫描当前浏览对象中的二维码"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:445
+#: addon/globalPlugins/nvdaQrKit/__init__.py:451
 msgid "Open Batch QR Scan dialog"
 msgstr "打开批量扫描二维码对话框"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:454
+#: addon/globalPlugins/nvdaQrKit/__init__.py:460
 msgid "Open Compare Two QRs dialog"
 msgstr "打开对比两个二维码对话框"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:463
+#: addon/globalPlugins/nvdaQrKit/__init__.py:469
 msgid "Open NVDA QR Kit Favorites"
 msgstr "打开 NVDA QR Kit 收藏夹"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:472
+#: addon/globalPlugins/nvdaQrKit/__init__.py:478
 msgid "Open NVDA QR Kit History"
 msgstr "打开 NVDA QR Kit 历史记录"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:481
+#: addon/globalPlugins/nvdaQrKit/__init__.py:487
 msgid "Repeat the last decoded QR code summary"
 msgstr "重复播报上次解码的二维码摘要"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:490
+#: addon/globalPlugins/nvdaQrKit/__init__.py:496
 msgid "Copy the last decoded QR code content to clipboard"
 msgstr "将上次解码的二维码内容复制到剪贴板"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:660
+#: addon/globalPlugins/nvdaQrKit/__init__.py:668
 msgid "active window"
 msgstr "活动窗口"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:673
+#: addon/globalPlugins/nvdaQrKit/__init__.py:681
 msgid "screen"
 msgstr "屏幕"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:691
+#: addon/globalPlugins/nvdaQrKit/__init__.py:699
 msgid "navigator object"
 msgstr "浏览对象"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:800
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:998
+#: addon/globalPlugins/nvdaQrKit/__init__.py:808
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1004
 msgid "Enter a name for this favorite QR:"
 msgstr "请输入此收藏二维码的名称："
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:801
+#: addon/globalPlugins/nvdaQrKit/__init__.py:809
 msgid "Save to favorites"
 msgstr "保存到收藏夹"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:117
+#: addon/globalPlugins/nvdaQrKit/__init__.py:122
 msgid "NVDA &QR Kit..."
 msgstr "NVDA &QR Kit..."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:267
+#: addon/globalPlugins/nvdaQrKit/__init__.py:273
 msgid "NVDA QR Kit command mode cancelled."
 msgstr "已取消 NVDA QR Kit 命令模式。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:364
+#: addon/globalPlugins/nvdaQrKit/__init__.py:370
 msgid "No selected text found."
 msgstr "未找到选中的文本。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:378
+#: addon/globalPlugins/nvdaQrKit/__init__.py:384
 msgid "No text found on the clipboard."
 msgstr "剪贴板中未找到文本。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:392
+#: addon/globalPlugins/nvdaQrKit/__init__.py:398
 msgid "Navigator object contains no text."
 msgstr "浏览对象不包含文本。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:599
+#: addon/globalPlugins/nvdaQrKit/__init__.py:605
 msgid "The clipboard does not contain an image or an image file."
 msgstr "剪贴板中不包含图像或图像文件。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:608
+#: addon/globalPlugins/nvdaQrKit/__init__.py:616
 msgid "File dialogs are unavailable on the secure desktop."
 msgstr "安全桌面上无法使用文件对话框。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:613
+#: addon/globalPlugins/nvdaQrKit/__init__.py:621
 msgid "Select an image file containing a QR code"
 msgstr "选择包含二维码的图像文件"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:651
-#: addon/globalPlugins/nvdaQrKit/__init__.py:664
-#: addon/globalPlugins/nvdaQrKit/__init__.py:677
+#: addon/globalPlugins/nvdaQrKit/__init__.py:659
+#: addon/globalPlugins/nvdaQrKit/__init__.py:672
+#: addon/globalPlugins/nvdaQrKit/__init__.py:685
 msgid "Screen scanning is disabled on the secure desktop."
 msgstr "安全桌面上已禁用屏幕扫描功能。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:683
+#: addon/globalPlugins/nvdaQrKit/__init__.py:691
 msgid "The current navigator object has no visible screen coordinates."
 msgstr "当前浏览对象没有可见的屏幕坐标。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:775
+#: addon/globalPlugins/nvdaQrKit/__init__.py:783
 msgid "Could not copy secret to clipboard."
 msgstr "无法将密钥复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:793
+#: addon/globalPlugins/nvdaQrKit/__init__.py:801
 msgid "Secret copied to clipboard."
 msgstr "已将密钥复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:863
+#: addon/globalPlugins/nvdaQrKit/__init__.py:871
 msgid ""
 "QR history is disabled by default for privacy. You can enable it in NVDA "
 "Settings under NVDA QR Kit."
 msgstr "出于隐私保护，二维码历史记录默认已禁用。您可以在 NVDA 设置的“NVDA QR Kit”类别中启用它。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:892
-#: addon/globalPlugins/nvdaQrKit/__init__.py:909
+#: addon/globalPlugins/nvdaQrKit/__init__.py:900
+#: addon/globalPlugins/nvdaQrKit/__init__.py:917
 msgid "No QR code has been read in this session yet."
 msgstr "当前会话尚未读取任何二维码。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:585
+#: addon/globalPlugins/nvdaQrKit/__init__.py:591
 msgid "QR generated, but could not copy image to clipboard."
 msgstr "已生成二维码，但无法将图像复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:783
+#: addon/globalPlugins/nvdaQrKit/__init__.py:791
 msgid "Sensitive QR secret cleared from clipboard."
 msgstr "已从剪贴板清除敏感二维码密钥。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:915
+#: addon/globalPlugins/nvdaQrKit/__init__.py:923
 msgid "Last decoded QR content copied to clipboard."
 msgstr "已将上次解码的二维码内容复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:645
+#: addon/globalPlugins/nvdaQrKit/__init__.py:653
 msgid "Processing image..."
 msgstr "正在处理图像..."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:703
+#: addon/globalPlugins/nvdaQrKit/__init__.py:711
 msgid "Scanning captured image for QR codes..."
 msgstr "正在扫描捕获的图像以查找二维码..."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:727
+#: addon/globalPlugins/nvdaQrKit/__init__.py:735
 msgid ""
 "No QR code found in the {w} by {h} pixel image. Check that the code is not "
 "cropped or heavily blurred."
 msgstr "在这张 {w} × {h} 像素的图像中未找到二维码。请检查二维码是否被裁剪或过于模糊。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:742
+#: addon/globalPlugins/nvdaQrKit/__init__.py:750
 msgid "1 QR code read: {summary} Opening details."
 msgstr "已读取 1 个二维码：{summary} 正在打开详细信息。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:749
+#: addon/globalPlugins/nvdaQrKit/__init__.py:757
 msgid "{count} QR codes found in the image. Opening results list."
 msgstr "在图像中找到 {count} 个二维码。正在打开结果列表。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:787
+#: addon/globalPlugins/nvdaQrKit/__init__.py:795
 msgid ""
 "Secret copied to clipboard. It will be cleared automatically in {sec} "
 "seconds."
 msgstr "已将密钥复制到剪贴板，将在 {sec} 秒后自动清除。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:812
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1014
+#: addon/globalPlugins/nvdaQrKit/__init__.py:820
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1020
 msgid "Saved '{name}' to favorites."
 msgstr "已将“{name}”保存到收藏夹。"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:902
+#: addon/globalPlugins/nvdaQrKit/__init__.py:910
 msgid "{count} QR codes: {details}"
 msgstr "{count} 个二维码：{details}"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:577
+#: addon/globalPlugins/nvdaQrKit/__init__.py:583
 msgid ""
 "QR generated and copied to clipboard. Version {ver}, {w} by {h} pixels."
 msgstr "已生成二维码并复制到剪贴板。版本 {ver}，{w} × {h} 像素。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:98
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:103
 msgid "Batch &results:"
 msgstr "批量扫描结果(&R)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:104
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:109
 msgid "File"
 msgstr "文件"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:106
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:111
 msgid "QRs"
 msgstr "二维码数"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:108
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:83
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:51
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:279
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:701
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:88
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:57
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:285
 msgid "Type"
 msgstr "类型"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:110
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:115
 msgid "Summary / Status"
 msgstr "摘要 / 状态"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:194
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:199
 msgid "Batch queue cleared."
 msgstr "已清空批量队列。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:47
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:52
 msgid "NVDA QR Kit — Batch Scan"
 msgstr "NVDA QR Kit — 批量扫描"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:61
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:66
 msgid "Add &files..."
 msgstr "添加文件(&F)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:64
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:69
 msgid "Select f&older..."
 msgstr "选择文件夹(&O)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:67
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:72
 msgid "Clear &queue"
 msgstr "清空队列(&Q)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:85
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:90
 msgid "&Start batch scan"
 msgstr "开始批量扫描(&S)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:89
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:94
 msgid "C&ancel scan"
 msgstr "取消扫描(&A)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:114
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:119
 msgid "&Inspect selected"
 msgstr "查看选中项(&I)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:117
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:122
 msgid "Export &TXT..."
 msgstr "导出 &TXT..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:120
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:125
 msgid "Export &CSV..."
 msgstr "导出 &CSV..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:123
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:128
 msgid "Export &JSON..."
 msgstr "导出 &JSON..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:126
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:98
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:151
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:80
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:298
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:263
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:103
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:158
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:86
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:304
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:268
 msgid "Clos&e"
 msgstr "关闭(&E)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:163
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:168
 msgid "Select image files to scan"
 msgstr "选择要扫描的图像文件"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:180
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:185
 msgid "Select folder containing QR images"
 msgstr "选择包含二维码图像的文件夹"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:297
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:304
 msgid "Scanning image {idx} of {total}..."
 msgstr "正在扫描第 {idx} / {total} 张图像..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:306
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:313
 msgid "Cancelling batch scan..."
 msgstr "正在取消批量扫描..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:76
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:81
 msgid "Include su&bfolders"
 msgstr "包含子文件夹(&B)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:153
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:158
 msgid "Queued paths: {count}"
 msgstr "队列中的路径数：{count}"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:269
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:276
 msgid ""
 "Batch scan finished: {files} file(s) processed, {qrs} QR code(s) decoded, "
 "{errors} error(s)."
 msgstr "批量扫描完成：已处理 {files} 个文件，已解码 {qrs} 个二维码，{errors} 个错误。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:316
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:323
 msgid "No QR codes were decoded from the selected file."
 msgstr "未能从选中的文件中解码出任何二维码。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:239
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:244
 msgid "Error"
 msgstr "错误"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:330
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:337
 msgid "Export batch report ({fmt})"
 msgstr "导出批量扫描报告 ({fmt})"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:172
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:177
 msgid "{count} path(s) queued for batch scan."
 msgstr "已将 {count} 个路径加入批量扫描队列。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:186
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:191
 msgid "Folder queued. {count} path(s) in queue."
 msgstr "已将文件夹加入队列。队列中共有 {count} 个路径。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:244
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:249
 msgid "No QR found"
 msgstr "未找到二维码"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:340
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:347
 msgid "Batch report saved ({fmt})."
 msgstr "已保存批量扫描报告 ({fmt})。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:53
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:58
 msgid "Image file"
 msgstr "图像文件"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:55
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:60
 msgid "Clipboard image"
 msgstr "剪贴板图像"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:57
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:62
 msgid "Saved favorite"
 msgstr "已保存的收藏"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:59
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:64
 msgid "Raw text"
 msgstr "原始文本"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:64
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:69
 msgid "QR &1 source:"
 msgstr "二维码 &1 来源："
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:76
 msgid "QR &2 source:"
 msgstr "二维码 &2 来源："
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:86
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:91
 msgid "Comparison &report:"
 msgstr "对比报告(&R)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:40
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:45
 msgid "NVDA QR Kit — Compare Two QRs"
 msgstr "NVDA QR Kit — 对比两个二维码"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:78
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:83
 msgid "C&ompare QRs"
 msgstr "对比二维码(&O)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:94
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:99
 msgid "&Copy report"
 msgstr "复制报告(&C)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:124
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:129
 msgid "QR 1 file path or text"
 msgstr "二维码 1 文件路径或文本"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:124
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:129
 msgid "QR 2 file path or text"
 msgstr "二维码 2 文件路径或文本"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:126
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:401
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:406
 msgid "Browse..."
 msgstr "浏览..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:128
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:133
 msgid "(No favorites saved)"
 msgstr "（暂无保存的收藏）"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:130
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:135
 msgid "QR 1 favorite"
 msgstr "二维码 1 收藏项"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:130
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:135
 msgid "QR 2 favorite"
 msgstr "二维码 2 收藏项"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:155
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:160
 msgid "Select QR image file"
 msgstr "选择二维码图像文件"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:258
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:266
 msgid "Comparison report copied to clipboard."
 msgstr "已将对比报告复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:234
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:242
 msgid "Differences:"
 msgstr "差异："
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:195
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:201
 msgid "{side}: please select an image file."
 msgstr "{side}：请选择一个图像文件。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:177
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:182
 msgid "{side}: please enter text to compare."
 msgstr "{side}：请输入要对比的文本。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:182
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:188
 msgid "{side}: no saved favorite available."
 msgstr "{side}：没有可用的已保存收藏。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:189
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:195
 msgid "{side}: clipboard does not contain an image or image file."
 msgstr "{side}：剪贴板中不包含图像或图像文件。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:217
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:223
 msgid "No QR code found in {label}."
 msgstr "在 {label} 中未找到二维码。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:104
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:111
 msgid "&Structured summary:"
 msgstr "结构化摘要(&S)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:126
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:133
 msgid "Full &raw content:"
 msgstr "完整原始内容(&R)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:178
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:185
 msgid "Safe"
 msgstr "安全"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:180
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:187
 msgid "Warning"
 msgstr "警告"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:182
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:189
 msgid "Sensitive"
 msgstr "敏感"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:184
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:191
 msgid "Blocked"
 msgstr "已阻止"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:45
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:50
 msgid "NVDA QR Kit — Decoded QR Result"
 msgstr "NVDA QR Kit — 二维码解码结果"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:59
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:64
 msgid ""
 "Source: {source} ({width} x {height} px) — {count} QR code(s) found in {ms} "
 "ms."
 msgstr "来源：{source}（{width} × {height} 像素）— 用时 {ms} 毫秒，找到 {count} 个二维码。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:75
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:80
 msgid "Detected &QR codes:"
 msgstr "检测到的二维码(&Q)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:81
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:86
 msgid "#"
 msgstr "#"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:85
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:281
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:90
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:287
 msgid "Summary"
 msgstr "摘要"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:87
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:92
 msgid "Position"
 msgstr "位置"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:89
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:738
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:94
 msgid "Security"
 msgstr "安全性"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:120
 msgid "Show &hidden secret on screen"
 msgstr "在屏幕上显示隐藏的密钥(&H)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:117
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:124
 msgid "Copy &key/secret"
 msgstr "复制密钥/密码(&K)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:135
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:65
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:285
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:142
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:291
 msgid "&Copy content"
 msgstr "复制内容(&C)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:141
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:223
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:148
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:232
 msgid "&Open in browser..."
 msgstr "在浏览器中打开(&O)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:146
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:153
 msgid "Save to fa&vorites..."
 msgstr "保存到收藏夹(&V)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:254
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:263
 msgid "QR content copied to clipboard."
 msgstr "已将二维码内容复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:257
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:266
 msgid "Could not copy to clipboard."
 msgstr "无法复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:302
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:311
 msgid "Confirm opening web link"
 msgstr "确认打开网页链接"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:227
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:236
 msgid "Opening blocked for security"
 msgstr "出于安全考虑已阻止打开"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:232
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:241
 msgid "Copy &Pix Copy and Paste"
 msgstr "复制 &Pix 复制粘贴码"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:274
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:283
 msgid "Pix Copy and Paste code copied to clipboard."
 msgstr "已将 Pix 复制粘贴码复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:281
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:290
 msgid "Opening this link is blocked for security."
 msgstr "出于安全考虑，已阻止打开此链接。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:287
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:296
 msgid ""
 "Open this web link in your default browser?\n"
 "\n"
@@ -584,268 +586,270 @@ msgstr ""
 "目标域名：{domain}\n"
 "完整链接：{url}{warnings}"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:313
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:322
 msgid "Opening link in browser."
 msgstr "正在浏览器中打开链接。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:316
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:325
 msgid "Could not open link in browser."
 msgstr "无法在浏览器中打开链接。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:43
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:49
 msgid "Saved &favorites:"
 msgstr "已保存的收藏(&F)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:49
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:838
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:872
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:55
 msgid "Name"
 msgstr "名称"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:53
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:59
 msgid "ECC"
 msgstr "容错"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:55
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:61
 msgid "Preset"
 msgstr "预设"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:57
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:63
 msgid "Created"
 msgstr "创建时间"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:150
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:156
 msgid "New name for favorite:"
 msgstr "收藏项的新名称："
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:150
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:156
 msgid "Rename favorite"
 msgstr "重命名收藏项"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:171
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:177
 msgid "Confirm delete"
 msgstr "确认删除"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:269
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:275
 msgid "Recent QR &history:"
 msgstr "最近的二维码历史记录(&H)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:275
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:281
 msgid "Timestamp"
 msgstr "时间戳"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:277
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:283
 msgid "Action"
 msgstr "操作"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:359
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:371
 msgid "History item removed."
 msgstr "已删除历史记录项。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:365
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:377
 msgid "Permanently delete all saved QR history?"
 msgstr "确定要永久删除所有已保存的二维码历史记录吗？"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:366
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:378
 msgid "Confirm clear history"
 msgstr "确认清空历史记录"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:31
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:37
 msgid "NVDA QR Kit — Favorites"
 msgstr "NVDA QR Kit — 收藏夹"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:61
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:222
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:67
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:227
 msgid "&Generate QR"
 msgstr "生成二维码(&G)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:68
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:74
 msgid "&Rename..."
 msgstr "重命名(&R)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:77
 msgid "&Delete"
 msgstr "删除(&D)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:74
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:80
 msgid "E&xport JSON..."
 msgstr "导出 JSON(&X)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:77
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:83
 msgid "&Import JSON..."
 msgstr "导入 JSON(&I)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:143
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:149
 msgid "Favorite content copied to clipboard."
 msgstr "已将收藏内容复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:183
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:189
 msgid "Favorite deleted."
 msgstr "已删除收藏项。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:191
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:197
 msgid "Export favorites backup"
 msgstr "导出收藏夹备份"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:210
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:216
 msgid "Import favorites backup"
 msgstr "导入收藏夹备份"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:257
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:263
 msgid "NVDA QR Kit — History"
 msgstr "NVDA QR Kit — 历史记录"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:289
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:295
 msgid "&Regenerate QR"
 msgstr "重新生成二维码(&R)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:292
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:298
 msgid "&Delete item"
 msgstr "删除此项(&D)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:295
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:301
 msgid "C&lear all history"
 msgstr "清空所有历史记录(&L)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:343
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:355
 msgid "History content copied to clipboard."
 msgstr "已将历史记录内容复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:378
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:390
 msgid "All QR history cleared."
 msgstr "已清空所有二维码历史记录。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:170
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:176
 msgid "Delete favorite '{name}'?"
 msgstr "确定要删除收藏项“{name}”吗？"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:161
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:167
 msgid "Favorite renamed to '{name}'."
 msgstr "已将收藏项重命名为“{name}”。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:200
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:206
 msgid "Exported {count} favorite(s)."
 msgstr "已导出 {count} 个收藏项。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:220
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:226
 msgid "Imported {count} favorite(s)."
 msgstr "已导入 {count} 个收藏项。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:118
 msgid "Free text"
 msgstr "自由文本"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:115
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:120
 msgid "Web link (URL)"
 msgstr "网页链接 (URL)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:117
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:122
 msgid "Wi-Fi network"
 msgstr "Wi-Fi 网络"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:119
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:124
 msgid "Pix static (BR Code)"
 msgstr "静态 Pix 收款码 (BR Code)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:121
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:126
 msgid "Contact (vCard 3.0)"
 msgstr "联系人 (vCard 3.0)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:123
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:128
 msgid "Location (Geo)"
 msgstr "地理位置 (Geo)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:125
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:130
 msgid "Email (mailto)"
 msgstr "电子邮件 (mailto)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:127
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:132
 msgid "Phone number (tel)"
 msgstr "电话号码 (tel)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:129
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:134
 msgid "SMS message"
 msgstr "短信消息"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:136
 msgid "Calendar event (iCalendar)"
 msgstr "日历事件 (iCalendar)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:135
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:140
 msgid "Content &type:"
 msgstr "内容类型(&T)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:171
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:176
 msgid "&Content:"
 msgstr "内容(&C)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:188
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:193
 msgid "Appearance preset"
 msgstr "外观预设"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:237
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:242
 msgid "Generated image summary"
 msgstr "已生成图像摘要"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:299
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:304
 msgid "Error correction level:"
 msgstr "容错级别："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:311
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:316
 msgid "Scale (pixels per module):"
 msgstr "缩放比例（每模块像素数）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:319
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:324
 msgid "Quiet zone (modules, recommended 4+):"
 msgstr "静区边距（模块数，建议 4 及以上）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:328
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:333
 msgid "QR version:"
 msgstr "QR 版本："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:345
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:350
 msgid "Module color (hex)"
 msgstr "模块颜色（十六进制）"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:351
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:356
 msgid "Background color (hex)"
 msgstr "背景颜色（十六进制）"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:363
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:368
 msgid "Module shape:"
 msgstr "模块形状："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:381
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:386
 msgid "Corner eye style:"
 msgstr "定位角样式："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:399
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:404
 msgid "Central logo file path"
 msgstr "中心徽标文件路径"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:413
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:418
 msgid "Logo coverage percentage (8 to 22%, ECC H enforced):"
 msgstr "徽标覆盖比例（8% 至 22%，强制使用 H 级容错）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:718
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:724
 msgid "Enter a name for this custom preset:"
 msgstr "请输入此自定义预设的名称："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:718
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:724
 msgid "Save custom preset"
 msgstr "保存自定义预设"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:943
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:949
 msgid "Copy Unicode half-block text to clipboard"
 msgstr "将 Unicode 半块字符文本复制到剪贴板"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:944
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:950
 msgid "Copy Unicode Braille pattern (U+2800-U+28FF) to clipboard"
 msgstr "将 Unicode 盲文点阵 (U+2800-U+28FF) 复制到剪贴板"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:945
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:951
 msgid "Save Unicode text / Braille to .txt file..."
 msgstr "将 Unicode 文本 / 盲文保存到 .txt 文件..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:949
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:955
 msgid ""
 "Choose tactile or text export format. Note: Unicode Braille is intended for "
 "tactile exploration or embossing; a single-line Braille display shows one "
@@ -854,519 +858,520 @@ msgstr ""
 "请选择触觉或文本导出格式。注意：Unicode 盲文适用于触觉探索或盲文压印；单行盲文点显器每次仅能显示一行，不能替代供手机摄像头扫描的 PNG/SVG"
 " 图像。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:954
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:960
 msgid "Export text or Braille QR"
 msgstr "导出文本或盲文二维码"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:998
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1004
 msgid "Add to favorites"
 msgstr "添加到收藏夹"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:83
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:88
 msgid "NVDA QR Kit — Generate QR Code"
 msgstr "NVDA QR Kit — 生成二维码"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:152
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:157
 msgid "Fill from se&lection"
 msgstr "从选中文本填充(&L)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:156
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:161
 msgid "Fill from clipb&oard"
 msgstr "从剪贴板填充(&O)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:160
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:165
 msgid "Fill from &navigator object"
 msgstr "从浏览对象填充(&N)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:186
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:191
 msgid "Appearance &preset:"
 msgstr "外观预设(&P)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:196
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:201
 msgid "Save c&ustom preset..."
 msgstr "保存自定义预设(&U)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:206
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:211
 msgid "&Advanced appearance and error options..."
 msgstr "高级外观与容错选项(&A)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:248
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:253
 msgid "Copy &image"
 msgstr "复制图像(&I)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:251
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:256
 msgid "Save PNG &file..."
 msgstr "保存 PNG 文件(&F)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:254
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:259
 msgid "Save &SVG..."
 msgstr "保存 &SVG..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:257
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:262
 msgid "Export text / &Braille..."
 msgstr "导出文本 / 盲文(&B)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:260
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:265
 msgid "Add to fa&vorites..."
 msgstr "添加到收藏夹(&V)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:404
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:409
 msgid "Clear"
 msgstr "清除"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:456
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:461
 msgid "Wi-Fi network name (SSID):"
 msgstr "Wi-Fi 网络名称 (SSID)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:459
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:464
 msgid "Security:"
 msgstr "加密方式："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:466
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:471
 msgid "Password:"
 msgstr "密码："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:531
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:536
 msgid "Build content from &wizard fields"
 msgstr "根据向导字段生成内容(&W)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:617
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:622
 msgid "Structured QR content built and verified."
 msgstr "已构建并验证结构化二维码内容。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:692
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:698
 msgid "Advanced options shown."
 msgstr "已显示高级选项。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:696
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:702
 msgid "Advanced options hidden."
 msgstr "已隐藏高级选项。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:704
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:710
 msgid "Select central logo image (PNG, JPEG, BMP, or WebP)"
 msgstr "选择中心徽标图像（PNG、JPEG、BMP 或 WebP）"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:767
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:773
 msgid "Please enter or fill some content before generating a QR code."
 msgstr "请先输入或填充内容，然后再生成二维码。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:889
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:895
 msgid "QR image copied to clipboard."
 msgstr "已将二维码图像复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:892
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:898
 msgid "Could not copy QR image to clipboard."
 msgstr "无法将二维码图像复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:900
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:906
 msgid "Save QR Code as PNG"
 msgstr "将二维码保存为 PNG"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:922
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:928
 msgid "Save QR Code as SVG"
 msgstr "将二维码保存为 SVG"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:967
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:973
 msgid "Unicode text QR copied to clipboard."
 msgstr "已将 Unicode 文本二维码复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:154
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:159
 msgid "Selection"
 msgstr "选中文本"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:158
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:163
 msgid "Clipboard"
 msgstr "剪贴板"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:162
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:167
 msgid "Navigator object"
 msgstr "浏览对象"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:231
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:236
 msgid "Generated image su&mmary:"
 msgstr "已生成图像摘要(&M)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:336
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:341
 msgid "Use explicit UTF-8 ECI encoding for international text"
 msgstr "对多语言文本显式启用 UTF-8 ECI 编码"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:343
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:348
 msgid "Module color (hex):"
 msgstr "模块颜色（十六进制）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:349
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:354
 msgid "Background color (hex):"
 msgstr "背景颜色（十六进制）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:367
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:372
 msgid "Square (standard)"
 msgstr "方形（标准）"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:369
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:387
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:374
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:392
 msgid "Rounded"
 msgstr "圆角"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:371
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:376
 msgid "Dots / Circles"
 msgstr "圆点 / 圆形"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:373
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:378
 msgid "Diamonds"
 msgstr "菱形"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:385
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:390
 msgid "Square"
 msgstr "方形"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:389
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:394
 msgid "Circular"
 msgstr "圆形"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:397
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:402
 msgid "Central logo (PNG/JPG/BMP/WebP):"
 msgstr "中心徽标 (PNG/JPG/BMP/WebP)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:433
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:438
 msgid "Content type set to {mode}."
 msgstr "内容类型已设为：{mode}。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:472
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:477
 msgid "Pix key (CPF, CNPJ, email, +55 phone, or UUID):"
 msgstr "Pix 密钥（CPF、CNPJ、电子邮箱、+55 手机号或 UUID）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:474
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:479
 msgid "Recipient name (max 25 ASCII chars):"
 msgstr "收款人姓名（最多 25 个 ASCII 字符）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:476
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:481
 msgid "City (max 15 ASCII chars):"
 msgstr "城市（最多 15 个 ASCII 字符）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:478
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:483
 msgid "Amount in BRL (optional, e.g. 24.50):"
 msgstr "金额（巴西雷亚尔 BRL，可选，例如 24.50）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:480
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:485
 msgid "Transaction ID / TxID (optional, default ***):"
 msgstr "交易编号 / TxID（可选，默认为 ***）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:482
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:528
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:487
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:533
 msgid "Description (optional):"
 msgstr "备注描述（可选）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:627
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:632
 msgid "Filled content from {source} ({count} characters)."
 msgstr "已从{source}填充内容（共 {count} 个字符）。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:641
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:646
 msgid "{used} of {limit} bytes available at error correction level {ecc}"
 msgstr "当前容错级别 {ecc} 下已使用 {used} / {limit} 字节"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:650
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:655
 msgid "Contrast ratio: {ratio:.2f}:1 ({rating})"
 msgstr "对比度：{ratio:.2f}:1（{rating}）"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:655
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:661
 msgid "inverted polarity"
 msgstr "反相极性"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:659
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:665
 msgid "Enter valid hex colors such as #000000 and #FFFFFF."
 msgstr "请输入有效的十六进制颜色值，例如 #000000 和 #FFFFFF。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:745
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:751
 msgid "Custom preset '{name}' saved."
 msgstr "已保存自定义预设“{name}”。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:833
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:839
 msgid ""
 "Warning: generated QR failed local readability verification. Reduce logo "
 "size or improve contrast before sharing."
 msgstr "警告：生成的二维码未通过本地可读性验证。请在分享前缩小徽标尺寸或提高对比度。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:909
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:915
 msgid "PNG file saved."
 msgstr "PNG 文件已保存。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:912
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:918
 msgid "Could not save PNG file."
 msgstr "无法保存 PNG 文件。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:931
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:937
 msgid "SVG vector file saved."
 msgstr "SVG 矢量文件已保存。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:934
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:940
 msgid "Could not save SVG file."
 msgstr "无法保存 SVG 文件。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:971
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:977
 msgid "Unicode Braille QR copied to clipboard."
 msgstr "已将 Unicode 盲文二维码复制到剪贴板。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:330
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:335
 msgid "Auto"
 msgstr "自动"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:468
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:739
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:473
 msgid "Hidden network"
 msgstr "隐藏网络"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:485
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:490
 msgid "Full name:"
 msgstr "姓名："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:487
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:515
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:492
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:520
 msgid "Phone number:"
 msgstr "电话号码："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:489
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:494
 msgid "Email address:"
 msgstr "电子邮箱："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:491
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:496
 msgid "Company / Organization:"
 msgstr "公司 / 机构："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:493
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:498
 msgid "Website URL:"
 msgstr "网站网址："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:495
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:500
 msgid "Note:"
 msgstr "备注："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:683
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:689
 msgid "Preset applied: {name}. {desc}"
 msgstr "已应用预设：{name}。{desc}"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:871
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:877
 msgid "Generating and verifying QR code..."
 msgstr "正在生成并验证二维码..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:498
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:503
 msgid "Latitude (e.g. -22.9068):"
 msgstr "纬度（例如 -22.9068）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:500
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:505
 msgid "Longitude (e.g. -43.1729):"
 msgstr "经度（例如 -43.1729）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:502
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:507
 msgid "Place label (optional):"
 msgstr "地点名称（可选）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:975
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:981
 msgid "Save text and Braille QR"
 msgstr "保存文本与盲文二维码"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:505
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:510
 msgid "Recipient email address:"
 msgstr "收件人电子邮箱："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:507
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:512
 msgid "Subject (optional):"
 msgstr "主题（可选）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:509
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:514
 msgid "Message body (optional):"
 msgstr "正文内容（可选）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:842
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:848
 msgid ""
 "QR generated with low contrast warning ({ratio:.1f} to 1). Scanners may "
 "fail."
 msgstr "二维码已生成，但存在低对比度警告（{ratio:.1f} 比 1）。扫码设备可能无法识别。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:850
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:856
 msgid ""
 "QR generated and verified. Version {ver}, {w} by {h} pixels, contrast "
 "{ratio:.1f} to 1."
 msgstr "二维码已生成并通过验证。版本 {ver}，{w} × {h} 像素，对比度 {ratio:.1f} 比 1。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:990
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:996
 msgid "Text and Braille QR file saved."
 msgstr "文本与盲文二维码文件已保存。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:512
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:517
 msgid "Telephone number (e.g. +5521999999999):"
 msgstr "电话号码（例如 +5521999999999）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:517
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:522
 msgid "SMS message text:"
 msgstr "短信内容："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:520
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:525
 msgid "Event title:"
 msgstr "事件标题："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:522
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:527
 msgid "Start date/time (YYYYMMDD or YYYYMMDDTHHMMSS):"
 msgstr "开始日期/时间（YYYYMMDD 或 YYYYMMDDTHHMMSS）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:524
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:529
 msgid "End date/time (optional):"
 msgstr "结束日期/时间（可选）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:526
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:531
 msgid "Location (optional):"
 msgstr "地点（可选）："
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:61
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:66
 msgid "Read QR from c&lipboard — image detected (L)"
 msgstr "从剪贴板读取二维码 — 检测到图像(&L)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:64
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:69
 msgid "Read QR from c&lipboard (L)"
 msgstr "从剪贴板读取二维码(&L)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:38
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:43
 msgid "NVDA QR Kit — Hub"
 msgstr "NVDA QR Kit — 中心"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:52
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:57
 msgid ""
 "Choose an action below, press its shortcut letter directly, press Ctrl+V to "
 "read a QR code from the clipboard, or press F1 for the manual."
 msgstr "请选择下方操作，或直接按对应的快捷键字母；按 Ctrl+V 可立即从剪贴板读取二维码，按 F1 查看使用手册。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:68
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:73
 msgid "&Generate QR... (G)"
 msgstr "生成二维码(&G)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:70
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:75
 msgid "Read QR from &file... (F)"
 msgstr "从文件读取二维码(&F)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:73
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:78
 msgid "Scan previous &window (W)"
 msgstr "扫描上一个窗口(&W)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:75
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:80
 msgid "Scan entire &screen (S)"
 msgstr "扫描整个屏幕(&S)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:77
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:82
 msgid "Scan navigator &object (O)"
 msgstr "扫描浏览对象(&O)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:79
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:84
 msgid "&Batch scan folder or files... (B)"
 msgstr "批量扫描文件夹或文件(&B)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:81
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:86
 msgid "&Compare two QRs... (C)"
 msgstr "对比两个二维码(&C)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:83
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:88
 msgid "Fa&vorites... (V)"
 msgstr "收藏夹(&V)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:118
 msgid "Clos&e (Esc)"
 msgstr "关闭(&E) (Esc)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:87
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:92
 msgid "&History... (H)"
 msgstr "历史记录(&H)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:92
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:97
 msgid "&Repeat last result (R)"
 msgstr "重复上次结果(&R)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:94
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:99
 msgid "&Preferences... (P)"
 msgstr "首选项(&P)..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:32
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:37
 msgid "Default &error correction level:"
 msgstr "默认容错级别(&E)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:53
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:58
 msgid "Default module &scale (pixels per module):"
 msgstr "默认模块缩放比例（每模块像素数）(&S)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:62
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:67
 msgid "Default &quiet zone (modules, ISO minimum 4):"
 msgstr "默认静区边距（模块数，ISO 最低标准为 4）(&Q)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:72
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:77
 msgid "Default appearance &preset:"
 msgstr "默认外观预设(&P)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:99
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:104
 msgid "&Maximum image file size to decode (MB):"
 msgstr "允许解码的最大图像文件大小 (MB)(&M)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:108
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:113
 msgid ""
 "Auto-clear copied se&crets from clipboard after (seconds, 0 to disable):"
 msgstr "复制的密钥从剪贴板自动清除的等待时间（秒，设为 0 则禁用）(&C)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:138
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:143
 msgid "Maximum history &items to keep:"
 msgstr "保留的最大历史记录条数(&I)："
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:163
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:168
 msgid "Saved QR history deleted."
 msgstr "已删除保存的二维码历史记录。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:166
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:171
 msgid "No saved QR history file was found."
 msgstr "未找到已保存的二维码历史记录文件。"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:194
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:199
 msgid ""
 "You disabled QR history, but an existing history file is still on disk. Do "
 "you want to delete it permanently now?"
 msgstr "您已禁用二维码历史记录，但磁盘上仍保留着现有的历史记录文件。是否立即将其永久删除？"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:198
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:203
 msgid "Delete existing QR history?"
 msgstr "是否删除现有的二维码历史记录？"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:36
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:41
 msgid "L — Low (7% recovery)"
 msgstr "L — 低（7% 容错恢复）"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:38
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:43
 msgid "M — Medium (15% recovery, recommended)"
 msgstr "M — 中（15% 容错恢复，推荐）"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:40
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:45
 msgid "Q — Quartile (25% recovery)"
 msgstr "Q — 较高（25% 容错恢复）"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:42
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:47
 msgid "H — High (30% recovery, best for logos)"
 msgstr "H — 高（30% 容错恢复，最适合含徽标二维码）"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:86
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:91
 msgid "&Automatically verify generated QR codes locally"
 msgstr "自动在本地验证生成的二维码(&A)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:93
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:98
 msgid "Play subtle progress &tones"
 msgstr "播放柔和的进度提示音(&T)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:119
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:124
 msgid ""
 "Use &layered Q-key command mode on NVDA+Control+Shift+Q (instead of opening "
 "the Hub immediately)"
 msgstr "按 NVDA+Control+Shift+Q 时使用分层 Q 键命令模式（而非直接打开中心）(&L)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:136
 msgid "Enable local QR &history (off by default for privacy)"
 msgstr "启用本地二维码历史记录（出于隐私保护默认关闭）(&H)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:149
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:154
 msgid "E&xclude sensitive codes (Wi-Fi passwords, 2FA) from history"
 msgstr "从历史记录中排除敏感二维码（Wi-Fi 密码、双重验证 2FA）(&X)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:156
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:161
 msgid "Clear sa&ved history now"
 msgstr "立即清除已保存的历史记录(&V)"
 
@@ -1406,3 +1411,1100 @@ msgstr ""
 "- 强大的离线解码能力，支持从文件、剪贴板图像/文件、拖放、活动窗口（兼容屏幕黑幕）、整个屏幕、浏览对象以及批量文件夹读取（支持导出 TXT/CSV/JSON 报告）。\n"
 "- 严格的安全防护：默认拒绝的 URL 白名单机制、Punycode/同形异义域名/短链接警告、离线 Pix EMV+CRC16 校验、Wi-Fi/2FA 敏感密钥隐藏、定时自动清除剪贴板、脱敏日志以及默认关闭的可选历史记录。\n"
 "- 内置二维码对比工具、支持便携 JSON 备份的收藏夹，以及 17 种语言的完整本地化。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:610
+msgid "clipboard"
+msgstr "剪贴板"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:91
+msgid "excellent"
+msgstr "极佳"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:92
+msgid "good"
+msgstr "良好"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:93
+msgid "low"
+msgstr "较低"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:94
+msgid "poor"
+msgstr "较差"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:37
+msgid "Color value cannot be empty."
+msgstr "颜色值不能为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:138
+msgid ""
+"Inverted polarity detected (light modules on dark background). Some older "
+"camera scanners require dark modules on a light background."
+msgstr "检测到反相极性（深色背景配浅色模块）。部分较旧的摄像头扫码设备要求浅色背景配深色模块。"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:49
+msgid "Invalid color '{value}'. Expected hex format such as #000000."
+msgstr "无效的颜色“{value}”。应为十六进制格式，例如 #000000。"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:132
+msgid ""
+"Low contrast ratio ({ratio:.2f}:1). Recommended minimum is 4.5:1 for "
+"reliable scanning."
+msgstr "对比度较低（{ratio:.2f}:1）。建议至少达到 4.5:1 以确保稳定扫码。"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:74
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:98
+msgid "Center"
+msgstr "中央"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:94
+msgid "Top-left"
+msgstr "左上"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:95
+msgid "Top-center"
+msgstr "中上"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:96
+msgid "Top-right"
+msgstr "右上"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:97
+msgid "Middle-left"
+msgstr "左中"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:99
+msgid "Middle-right"
+msgstr "右中"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:100
+msgid "Bottom-left"
+msgstr "左下"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:101
+msgid "Bottom-center"
+msgstr "中下"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:102
+msgid "Bottom-right"
+msgstr "右下"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:136
+msgid "SVG vector files cannot be decoded directly as raster images."
+msgstr "SVG 矢量文件无法作为位图图像直接解码。"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:139
+msgid "Unsupported or corrupted image file format."
+msgstr "不支持或已损坏的图像文件格式。"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:426
+msgid "Operation cancelled."
+msgstr "操作已取消。"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:45
+msgid "Pillow image library is not available; image decoding cannot run."
+msgstr "Pillow 图像库不可用，无法执行图像解码。"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:56
+msgid ""
+"zxing-cpp native decoder is not available on this system. QR generation via "
+"Segno remains fully operational."
+msgstr "此系统上无法使用 zxing-cpp 原生解码器。通过 Segno 生成二维码的功能仍可正常使用。"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:131
+msgid "Unsupported image input type."
+msgstr "不支持的图像输入类型。"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:124
+msgid "Image data is empty."
+msgstr "图像数据为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:158
+msgid ""
+"Image rejected by decompression-bomb protection (dimensions too large)."
+msgstr "图像被解压炸弹防护机制拒绝（尺寸过大）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:128
+msgid "Image data exceeds the {max_mb} MB safety limit."
+msgstr "图像数据超过 {max_mb} MB 的安全上限。"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:151
+msgid ""
+"Image dimensions ({width}x{height}) exceed the safe {max_pixels}-pixel "
+"limit."
+msgstr "图像尺寸（{width}×{height}）超过 {max_pixels} 像素的安全上限。"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:164
+msgid "Could not read image data: {error}"
+msgstr "无法读取图像数据：{error}"
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:64
+msgid "Cannot generate a QR Code from empty text."
+msgstr "无法从空文本生成二维码。"
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:70
+msgid "Scale must be between 1 and 64 pixels per module."
+msgstr "缩放比例必须在每模块 1 至 64 像素之间。"
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:72
+msgid "Quiet zone must be between 0 and 32 modules."
+msgstr "静区边距必须在 0 至 32 个模块之间。"
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:74
+msgid "Fixed QR version must be between 1 and 40."
+msgstr "固定 QR 版本必须在 1 至 40 之间。"
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:37
+msgid "The Segno QR generation library is not available in vendor/."
+msgstr "vendor/ 目录中未找到 Segno 二维码生成库。"
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:68
+msgid "Invalid error correction level: {ecc}"
+msgstr "无效的容错级别：{ecc}"
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:96
+msgid "Failed to encode QR matrix: {error}"
+msgstr "编码二维码矩阵失败：{error}"
+
+#: addon/globalPlugins/nvdaQrKit/core/models.py:51
+msgid ""
+"Content ({byte_length} bytes) does not fit in fixed QR version {version} at "
+"error correction level {ecc}. Choose Auto version or a higher version."
+msgstr ""
+"内容（{byte_length} 字节）无法容纳在容错级别 {ecc} 的固定 QR 版本 {version} 中。请选择“自动”版本或更高的版本号。"
+
+#: addon/globalPlugins/nvdaQrKit/core/models.py:57
+msgid ""
+"Content is {byte_length} bytes, exceeding the {max_bytes}-byte limit for "
+"error correction level {ecc} by {excess} bytes."
+msgstr "内容共 {byte_length} 字节，超出容错级别 {ecc} 的 {max_bytes} 字节上限 {excess} 字节。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:259
+msgid ""
+"Invalid Pix key format. Expected a valid CPF (11 digits), CNPJ (14 digits), "
+"email address, E.164 phone (+5511999999999), or UUID."
+msgstr ""
+"无效的 Pix 密钥格式。应为有效的 CPF（11 位数字）、CNPJ（14 位数字）、电子邮箱、E.164 电话号码（+5511999999999）或"
+" UUID。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:640
+msgid "URL"
+msgstr "URL"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:641
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:642
+msgid "Pix"
+msgstr "Pix"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:643
+msgid "vCard"
+msgstr "vCard"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:644
+msgid "MECARD"
+msgstr "MECARD"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:645
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:916
+msgid "Location"
+msgstr "位置"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:646
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:883
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:852
+msgid "Email"
+msgstr "电子邮件"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:647
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:881
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:850
+msgid "Phone"
+msgstr "电话"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:648
+msgid "SMS"
+msgstr "短信"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:649
+msgid "Calendar event"
+msgstr "日历事件"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:650
+msgid "2FA (OTPAuth)"
+msgstr "2FA (OTPAuth)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:651
+msgid "Plain text"
+msgstr "纯文本"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:699
+msgid "Secret"
+msgstr "密钥"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:735
+msgid "Password"
+msgstr "密码"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:837
+msgid "Full name"
+msgstr "姓名"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:903
+msgid "Title"
+msgstr "标题"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:974
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:958
+msgid "Address"
+msgstr "地址"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:121
+msgid "Missing or invalid EMV Payload Format Indicator (tag 00 != '01')."
+msgstr "缺少或无效的 EMV 负载格式指示符（标签 00 != '01'）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:139
+msgid "Missing or malformed trailing CRC16 tag (6304)."
+msgstr "缺少尾部 CRC16 标签（6304）或其格式错误。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:160
+msgid ""
+"Pix GUI identifier (br.gov.bcb.pix) not found in merchant account info."
+msgstr "商户账户信息中未找到 Pix GUI 标识符（br.gov.bcb.pix）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:177
+msgid "Merchant name (tag 59) is missing."
+msgstr "缺少商户名称（标签 59）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:179
+msgid "Merchant city (tag 60) is missing."
+msgstr "缺少商户城市（标签 60）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:243
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:280
+msgid "Pix key cannot be empty."
+msgstr "Pix 密钥不能为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:245
+msgid "Pix key exceeds the 77-character BACEN limit."
+msgstr "Pix 密钥超出了 BACEN 的 77 个字符限制。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:285
+msgid "Merchant name cannot be empty."
+msgstr "商户名称不能为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:287
+msgid "Merchant city cannot be empty."
+msgstr "商户城市不能为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:300
+msgid "Pix key and description exceed EMV tag 26 length limit."
+msgstr "Pix 密钥与备注描述的总长度超出了 EMV 标签 26 的限制。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:373
+msgid "Wi-Fi network name (SSID) cannot be empty."
+msgstr "Wi-Fi 网络名称 (SSID) 不能为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:385
+msgid "Password is required for WPA/WEP Wi-Fi networks."
+msgstr "WPA/WEP 加密的 Wi-Fi 网络必须提供密码。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:455
+msgid "Full name is required for a vCard."
+msgstr "vCard 联系人必须填写姓名。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:498
+msgid ""
+"Latitude must be between -90 and 90, and longitude between -180 and 180."
+msgstr "纬度必须在 -90 至 90 之间，经度必须在 -180 至 180 之间。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:512
+msgid "Please enter a valid email address."
+msgstr "请输入有效的电子邮箱地址。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:537
+msgid "Please enter a valid telephone number."
+msgstr "请输入有效的电话号码。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:546
+msgid "Please enter a valid SMS phone number."
+msgstr "请输入有效的短信电话号码。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:562
+msgid "Event title cannot be empty."
+msgstr "事件标题不能为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:567
+msgid ""
+"Start date/time must use format YYYYMMDD or YYYYMMDDTHHMMSS (optional "
+"trailing Z)."
+msgstr "开始日期/时间必须采用 YYYYMMDD 或 YYYYMMDDTHHMMSS 格式（末尾可选 Z）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:702
+msgid "Issuer"
+msgstr "发行方"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:703
+msgid "Account"
+msgstr "账户"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:704
+msgid "Algorithm"
+msgstr "算法"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:705
+msgid "Digits"
+msgstr "位数"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:706
+msgid "Period/Counter"
+msgstr "周期/计数器"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:707
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:740
+msgid "Hidden for security (use Show or Copy secret)"
+msgstr "出于安全考虑已隐藏（请使用“显示”或“复制密钥”）"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:710
+msgid "2FA account"
+msgstr "2FA 账户"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:729
+msgid "(unnamed)"
+msgstr "（未命名）"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:731
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:466
+msgid "Open (no password)"
+msgstr "开放网络（无密码）"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:737
+msgid "Network (SSID)"
+msgstr "网络名称 (SSID)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:769
+msgid "Valid EMV structure, CRC16 verified"
+msgstr "EMV 结构有效，CRC16 校验通过"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:771
+msgid "INVALID EMV/CRC16 structure"
+msgstr "无效的 EMV/CRC16 结构"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:773
+msgid "Dynamic"
+msgstr "动态"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:773
+msgid "Static"
+msgstr "静态"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:777
+msgid "No fixed amount"
+msgstr "无固定金额"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:780
+msgid "Validation"
+msgstr "验证状态"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:781
+msgid "Pix type"
+msgstr "Pix 类型"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:782
+msgid "Recipient"
+msgstr "收款人"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:783
+msgid "City"
+msgstr "城市"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:784
+msgid "Amount"
+msgstr "金额"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:785
+msgid "Currency"
+msgstr "货币"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:786
+msgid "Pix key"
+msgstr "Pix 密钥"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:787
+msgid "TxID"
+msgstr "TxID"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:793
+msgid "CRC16"
+msgstr "CRC16"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:859
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:890
+msgid "contact"
+msgstr "联系人"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:919
+msgid "calendar event"
+msgstr "日历事件"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:937
+msgid "Latitude"
+msgstr "纬度"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:938
+msgid "Longitude"
+msgstr "经度"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:985
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:818
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1051
+msgid "unknown"
+msgstr "未知"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1012
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1002
+msgid "Phone number"
+msgstr "电话号码"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1028
+msgid "Scheme"
+msgstr "协议"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1029
+msgid "Domain"
+msgstr "域名"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1030
+msgid "Path"
+msgstr "路径"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1138
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:472
+msgid "Warnings:"
+msgstr "警告："
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1257
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1258
+msgid "(absent)"
+msgstr "（缺失）"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1273
+msgid "Raw payload bytes differ (e.g., whitespace or encoding difference)."
+msgstr "原始负载字节不同（例如空白字符或编码差异）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1275
+msgid "Different: {count} difference(s) found between {left} and {right}."
+msgstr "不一致：在 {left} 与 {right} 之间发现 {count} 处差异。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:317
+msgid "Pix amount must be greater than zero."
+msgstr "Pix 金额必须大于零。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:495
+msgid "Latitude and longitude must be valid numbers."
+msgstr "纬度和经度必须是有效的数字。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:574
+msgid ""
+"End date/time must use format YYYYMMDD or YYYYMMDDTHHMMSS (optional trailing"
+" Z)."
+msgstr "结束日期/时间必须采用 YYYYMMDD 或 YYYYMMDDTHHMMSS 格式（末尾可选 Z）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:702
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:703
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:782
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:783
+msgid "(not specified)"
+msgstr "（未指定）"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:739
+msgid "Yes"
+msgstr "是"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:739
+msgid "No"
+msgstr "否"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:740
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:787
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1029
+msgid "(none)"
+msgstr "（无）"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:786
+msgid "(none — dynamic URL)"
+msgstr "（无 — 动态 URL）"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:790
+msgid "Dynamic URL"
+msgstr "动态 URL"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:792
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:918
+msgid "Description"
+msgstr "备注描述"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:793
+msgid "{actual} (expected {expected})"
+msgstr "{actual}（预期 {expected}）"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:941
+msgid "Query"
+msgstr "查询"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:960
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:982
+msgid "Subject"
+msgstr "主题"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:962
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:984
+msgid "Body"
+msgstr "正文"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1014
+msgid "Message"
+msgstr "消息"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1028
+msgid "(unknown)"
+msgstr "（未知）"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1033
+msgid "Port"
+msgstr "端口"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1035
+msgid "Parameters"
+msgstr "参数"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1037
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1041
+msgid "Security status"
+msgstr "安全状态"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1041
+msgid "HTTPS web link (review domain before opening)"
+msgstr "HTTPS 网页链接（打开前请核对域名）"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1046
+msgid "Raw URL with credentials"
+msgstr "包含凭据的原始 URL"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1094
+msgid "Characters"
+msgstr "字符数"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1095
+msgid "UTF-8 bytes"
+msgstr "UTF-8 字节数"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1123
+msgid "Type: {kind}"
+msgstr "类型：{kind}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1206
+msgid "Query parameters differ."
+msgstr "查询参数不同。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:315
+msgid "Pix amount must be a valid number."
+msgstr "Pix 金额必须是有效的数字。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:721
+msgid "Contains a two-factor authentication secret. Keep it private."
+msgstr "包含双重验证 (2FA) 密钥，请妥善保密。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:744
+msgid "Wi-Fi network {ssid}, security {security}. Password hidden."
+msgstr "Wi-Fi 网络 {ssid}，加密方式 {security}。密码已隐藏。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:748
+msgid "Open Wi-Fi network {ssid}."
+msgstr "开放 Wi-Fi 网络 {ssid}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:775
+msgid "BRL {amount}"
+msgstr "BRL {amount}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:816
+msgid ""
+"Invalid Pix BR Code (CRC16 or EMV error). Recipient field: {recipient}."
+msgstr "无效的 Pix BR Code（CRC16 或 EMV 错误）。收款人字段：{recipient}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1039
+msgid "Security warnings"
+msgstr "安全警告"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1050
+msgid "Blocked link ({scheme}): opening disabled for security."
+msgstr "已阻止的链接（{scheme}）：出于安全考虑已禁止打开。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1090
+msgid "Plain text ({count} characters): {preview}"
+msgstr "纯文本（{count} 个字符）：{preview}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1178
+msgid "Content type differs: {left} is {left_kind}, {right} is {right_kind}."
+msgstr "内容类型不同：{left} 为 {left_kind}，{right} 为 {right_kind}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1260
+msgid "Field '{field}' differs: '{left}' vs '{right}'."
+msgstr "字段“{field}”不同：“{left}”与“{right}”。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1268
+msgid "Length differs: {left} vs {right} characters."
+msgstr "长度不同：{left} 个字符与 {right} 个字符。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:71
+msgid "Truncated TLV header at position {pos}."
+msgstr "位置 {pos} 处的 TLV 标头被截断。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:76
+msgid "Non-numeric TLV tag/length at position {pos}."
+msgstr "位置 {pos} 处存在非数字的 TLV 标签或长度。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:83
+msgid "Tag {tag} declares length {length} exceeding payload size."
+msgstr "标签 {tag} 声明的长度 {length} 超出了负载大小。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:134
+msgid "CRC16 checksum mismatch: payload has {actual}, expected {expected}."
+msgstr "CRC16 校验和不匹配：负载为 {actual}，预期为 {expected}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:714
+msgid "2FA authentication code ({otp_type}) for {target}. Secret hidden."
+msgstr "{target} 的双重验证 (2FA) 验证码（{otp_type}）。密钥已隐藏。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:758
+msgid "Contains Wi-Fi credentials. Password is hidden by default."
+msgstr "包含 Wi-Fi 凭据。密码默认处于隐藏状态。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:800
+msgid "Valid Pix ({pix_type}), recipient {recipient}, amount BRL {amount}."
+msgstr "有效的 Pix（{pix_type}），收款人 {recipient}，金额 BRL {amount}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:808
+msgid "Valid Pix ({pix_type}), recipient {recipient}, no fixed amount."
+msgstr "有效的 Pix（{pix_type}），收款人 {recipient}，无固定金额。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:863
+msgid "Contact card (vCard): {person}."
+msgstr "联系人名片 (vCard)：{person}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:894
+msgid "Contact card (MECARD): {person}."
+msgstr "联系人名片 (MECARD)：{person}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:912
+msgid "Start"
+msgstr "开始"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:923
+msgid "Calendar event: {title}."
+msgstr "日历事件：{title}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:945
+msgid "Geographic coordinates: {lat}, {lon}."
+msgstr "地理坐标：{lat}，{lon}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:966
+msgid "Email address: {address}."
+msgstr "电子邮箱：{address}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:989
+msgid "Email message to {address}."
+msgstr "发送给 {address} 的电子邮件。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1001
+msgid "Telephone number: {number}."
+msgstr "电话号码：{number}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1018
+msgid "SMS to {number}."
+msgstr "发送给 {number} 的短信。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1055
+msgid "{scheme} link to {domain} with embedded credentials (warning)."
+msgstr "指向 {domain} 的 {scheme} 链接，内嵌了登录凭据（警告）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1166
+msgid "Identical: {left} and {right} contain the exact same content ({kind})."
+msgstr "完全一致：{left} 与 {right} 包含完全相同的内容（{kind}）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1189
+msgid "Scheme differs: {left} vs {right}."
+msgstr "协议不同：{left} 与 {right}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1195
+msgid "Domain differs: {left} vs {right}."
+msgstr "域名不同：{left} 与 {right}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1201
+msgid "Path differs: {left} vs {right}."
+msgstr "路径不同：{left} 与 {right}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1212
+msgid "Pix recipient differs: '{left}' vs '{right}'."
+msgstr "Pix 收款人不同：“{left}”与“{right}”。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1218
+msgid "Pix key differs: '{left}' vs '{right}'."
+msgstr "Pix 密钥不同：“{left}”与“{right}”。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1224
+msgid "Pix amount differs: '{left}' vs '{right}'."
+msgstr "Pix 金额不同：“{left}”与“{right}”。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1230
+msgid "Pix TxID differs: '{left}' vs '{right}'."
+msgstr "Pix TxID 不同：“{left}”与“{right}”。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1236
+msgid "Pix CRC16 validity differs: {left} vs {right}."
+msgstr "Pix CRC16 校验结果不同：{left} 与 {right}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:381
+msgid "Unsupported Wi-Fi security type: {security}"
+msgstr "不支持的 Wi-Fi 加密方式：{security}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:914
+msgid "End"
+msgstr "结束"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1060
+msgid "{scheme} link to {domain} (review security warnings)."
+msgstr "指向 {domain} 的 {scheme} 链接（请查看安全警告）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1065
+msgid "{scheme} link to {domain}."
+msgstr "指向 {domain} 的 {scheme} 链接。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1225
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1225
+msgid "none"
+msgstr "无"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1237
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1238
+msgid "Valid"
+msgstr "有效"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1237
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1238
+msgid "Invalid"
+msgstr "无效"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1250
+msgid "Sensitive field '{field}' differs ({left} vs {right})."
+msgstr "敏感字段“{field}”不同（{left} 与 {right}）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:885
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:854
+msgid "Organization"
+msgstr "机构"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:887
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:856
+msgid "Website"
+msgstr "网站"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:889
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:858
+msgid "Note"
+msgstr "备注"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:348
+msgid "Local verification was skipped."
+msgstr "已跳过本地验证。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:406
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:412
+msgid "square"
+msgstr "方形"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:407
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:413
+msgid "rounded"
+msgstr "圆角"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:408
+msgid "dots"
+msgstr "圆点"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:409
+msgid "diamond"
+msgstr "菱形"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:414
+msgid "circle"
+msgstr "圆形"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:172
+msgid "Selected logo file does not exist."
+msgstr "所选徽标文件不存在。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:178
+msgid "Logo coverage fraction must be greater than zero."
+msgstr "徽标覆盖比例必须大于零。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:300
+msgid ""
+"Error correction level was automatically raised to H (30%) to protect "
+"central logo readability."
+msgstr "已自动将容错级别提升至 H 级（30%），以确保中心徽标不影响扫码识别。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:41
+msgid "Pillow is not available for styled QR rendering."
+msgstr "Pillow 不可用，无法渲染自定义样式二维码。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:358
+msgid ""
+"Verified locally: decoded successfully and matches the original content "
+"100%."
+msgstr "本地验证通过：已成功解码，且与原始内容 100% 一致。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:363
+msgid ""
+"Verification FAILED: local decoder could not read back the exact original "
+"content. Reduce logo size, increase contrast, or switch to square modules "
+"before sharing."
+msgstr "验证失败：本地解码器无法准确还原原始内容。分享前请缩小徽标尺寸、提高对比度或改用方形模块。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:371
+msgid ""
+"Local verification unavailable (native decoder not loaded); QR image was "
+"still generated."
+msgstr "本地验证不可用（未加载原生解码器）；二维码图像仍已生成。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:419
+msgid ""
+"Colors and contrast: modules {dark} on background {light}. WCAG contrast "
+"ratio {ratio:.2f}:1 ({rating}) — inverted polarity."
+msgstr "颜色与对比度：背景 {light} 配模块 {dark}。WCAG 对比度 {ratio:.2f}:1（{rating}）— 反相极性。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:424
+msgid ""
+"Colors and contrast: modules {dark} on background {light}. WCAG contrast "
+"ratio {ratio:.2f}:1 ({rating})."
+msgstr "颜色与对比度：背景 {light} 配模块 {dark}。WCAG 对比度 {ratio:.2f}:1（{rating}）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:430
+msgid "Verification: {message}"
+msgstr "验证结果：{message}"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:431
+msgid ""
+"Dimensions: {width} by {height} pixels (version {version}, matrix {modules} "
+"by {modules} modules, scale {scale}, quiet zone {quiet_zone} modules)."
+msgstr ""
+"尺寸：{width} × {height} 像素（版本 {version}，矩阵 {modules} × {modules} 模块，缩放比例 "
+"{scale}，静区边距 {quiet_zone} 模块）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:443
+msgid ""
+"Print estimate: {cm:.2f} by {cm:.2f} cm at 300 DPI (recommended scan "
+"distance up to {dist:.0f} cm)."
+msgstr "打印预估：300 DPI 下为 {cm:.2f} × {cm:.2f} 厘米（建议扫码距离不超过 {dist:.0f} 厘米）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:447
+msgid ""
+"Error correction and encoding: level {ecc} ({ecc_pct}), mode {mode}, {used} "
+"of {max_bytes} bytes used."
+msgstr "容错与编码：级别 {ecc}（{ecc_pct}），模式 {mode}，已使用 {used} / {max_bytes} 字节。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:458
+msgid "Visual style: module shape {module_shape}, eye shape {eye_shape}."
+msgstr "视觉样式：模块形状为{module_shape}，定位角形状为{eye_shape}。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:183
+msgid ""
+"Requested logo coverage ({requested_pct:.1f}%) exceeds the {cap_pct:.0f}% "
+"hard safety limit for ECC H."
+msgstr "请求的徽标覆盖比例（{requested_pct:.1f}%）超出了 H 级容错下 {cap_pct:.0f}% 的硬性安全上限。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:224
+msgid ""
+"Logo plus protective margin covers {coverage_pct:.1f}% of the QR matrix, "
+"exceeding the {cap_pct:.0f}% hard safety limit."
+msgstr "含保护边距的徽标覆盖了二维码矩阵的 {coverage_pct:.1f}%，超出了 {cap_pct:.0f}% 的硬性安全上限。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:283
+msgid "Quiet zone is {modules} modules (ISO/IEC 18004 recommends at least 4)."
+msgstr "静区边距为 {modules} 个模块（ISO/IEC 18004 标准建议至少为 4）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:465
+msgid ""
+"Central logo: covers {coverage_pct:.1f}% of the matrix (safe limit is 22% "
+"with ECC H)."
+msgstr "中心徽标：覆盖矩阵的 {coverage_pct:.1f}%（H 级容错下的安全上限为 22%）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:318
+msgid ""
+"Central logo covers {coverage_pct:.1f}% of the matrix (above 18% warning "
+"threshold)."
+msgstr "中心徽标覆盖了矩阵的 {coverage_pct:.1f}%（超过 18% 的警告阈值）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:602
+msgid "(empty)"
+msgstr "（空）"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:175
+msgid "The selected image file does not exist."
+msgstr "所选图像文件不存在。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:178
+msgid "The selected image file is empty."
+msgstr "所选图像文件为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:194
+msgid "Logo file is empty."
+msgstr "徽标文件为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:202
+msgid ""
+"SVG logos are blocked for security reasons. Please use PNG, JPEG, BMP, or "
+"WebP."
+msgstr "出于安全考虑，已禁止使用 SVG 徽标。请使用 PNG、JPEG、BMP 或 WebP 格式。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:206
+msgid "Unsupported logo format. Please use PNG, JPEG, BMP, or WebP."
+msgstr "不支持的徽标格式。请使用 PNG、JPEG、BMP 或 WebP 格式。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:338
+msgid ""
+"Hidden control or bidirectional override characters were detected in this "
+"link."
+msgstr "在此链接中检测到隐藏的控制字符或双向文本覆盖字符。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:548
+msgid "Unencrypted HTTP connection (not HTTPS)."
+msgstr "未加密的 HTTP 连接（非 HTTPS）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:565
+msgid ""
+"Mixed alphabet characters detected in domain name (possible homograph "
+"spoofing)."
+msgstr "域名中检测到混合文字字符（可能存在同形异义域名欺骗风险）。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:569
+msgid ""
+"Known URL shortener: the final destination cannot be inspected offline."
+msgstr "已知的短链接服务：无法在离线状态下检查最终目标地址。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:603
+msgid "******** ({count} characters hidden)"
+msgstr "********（已隐藏 {count} 个字符）"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:359
+msgid "Opening local file paths from QR codes is blocked for security."
+msgstr "出于安全考虑，已阻止从二维码打开本地文件路径。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:380
+msgid "Opening network UNC paths from QR codes is blocked for security."
+msgstr "出于安全考虑，已阻止从二维码打开网络 UNC 路径。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:402
+msgid "Missing or invalid URL scheme."
+msgstr "缺少 URL 协议或协议无效。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:479
+msgid "Obfuscated characters detected inside the URL scheme."
+msgstr "在 URL 协议中检测到混淆字符。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:500
+msgid "Malformed web link: missing '//' host separator."
+msgstr "网页链接格式错误：缺少主机分隔符“//”。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:524
+msgid "Malformed web link: domain name is empty."
+msgstr "网页链接格式错误：域名为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:182
+msgid ""
+"Image file is {size_mb:.1f} MB, exceeding the {max_mb} MB safety limit."
+msgstr "图像文件大小为 {size_mb:.1f} MB，超出了 {max_mb} MB 的安全上限。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:197
+msgid "Logo file exceeds the {max_mb} MB safety limit."
+msgstr "徽标文件超出了 {max_mb} MB 的安全上限。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:551
+msgid ""
+"Embedded credentials detected before '@'. The actual destination domain is "
+"'{host}'."
+msgstr "在“@”之前检测到内嵌凭据。实际目标域名为“{host}”。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:558
+msgid ""
+"Internationalized domain (punycode): {host}. Verify carefully against look-"
+"alike domains."
+msgstr "国际化域名（Punycode）：{host}。请仔细核对以防仿冒域名。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:426
+msgid "Blocked dangerous scheme '{scheme}:'. Opening is permanently disabled."
+msgstr "已阻止危险协议“{scheme}:”，已永久禁止打开。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:451
+msgid ""
+"Unsupported scheme '{scheme}:'. Only https and http links can be opened."
+msgstr "不支持的协议“{scheme}:”。仅允许打开 https 和 http 链接。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:360
+msgid "Blocked local filesystem path."
+msgstr "已阻止本地文件系统路径。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:381
+msgid "Blocked UNC network share path."
+msgstr "已阻止 UNC 网络共享路径。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:403
+msgid "Unrecognized URL format."
+msgstr "无法识别的 URL 格式。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:480
+msgid "Blocked obfuscated URL scheme."
+msgstr "已阻止混淆的 URL 协议。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:501
+msgid "Malformed URL without host."
+msgstr "URL 格式错误，缺少主机名。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:525
+msgid "Missing domain name in URL."
+msgstr "URL 中缺少域名。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:430
+msgid "Dangerous URI scheme blocked: {scheme}:."
+msgstr "已阻止危险的 URI 协议：{scheme}:。"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:456
+msgid "Unknown or non-web scheme blocked: {scheme}:."
+msgstr "已阻止未知或非网页协议：{scheme}:。"
+
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:127
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:152
+msgid "Favorite name cannot be empty."
+msgstr "收藏名称不能为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:129
+msgid "Favorite content cannot be empty."
+msgstr "收藏内容不能为空。"
+
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:215
+msgid "Selected file is not a valid NVDA QR Kit favorites backup."
+msgstr "所选文件不是有效的 NVDA QR Kit 收藏夹备份。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:184
+msgid "{side} (text)"
+msgstr "{side}（文本）"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:330
+msgid "Generated"
+msgstr "已生成"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:332
+msgid "Decoded"
+msgstr "已解码"

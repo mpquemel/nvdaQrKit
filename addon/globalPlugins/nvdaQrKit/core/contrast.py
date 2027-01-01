@@ -3,8 +3,9 @@
 from __future__ import annotations
 
 import re
-from typing import Dict, List, Tuple
+from typing import Dict, List, Optional, Tuple
 
+from .i18n import TranslatorLike, resolve_translator
 from .models import ContrastReport, QrKitError
 
 NAMED_COLORS: Dict[str, str] = {
@@ -30,9 +31,10 @@ _HEX3_RE = re.compile(r"^#?([0-9a-fA-F]{3})$")
 
 def normalize_hex_color(value: str) -> str:
     """Normalize a hex or basic named color to uppercase #RRGGBB format."""
+    _ = resolve_translator()
     cleaned = value.strip()
     if not cleaned:
-        raise QrKitError("Color value cannot be empty.")
+        raise QrKitError(_("Color value cannot be empty."))
     lower = cleaned.lower()
     if lower in NAMED_COLORS:
         return NAMED_COLORS[lower]
@@ -43,7 +45,9 @@ def normalize_hex_color(value: str) -> str:
     if m3:
         h = m3.group(1).upper()
         return f"#{h[0]*2}{h[1]*2}{h[2]*2}"
-    raise QrKitError(f"Invalid color '{value}'. Expected hex format such as #000000.")
+    raise QrKitError(
+        _("Invalid color '{value}'. Expected hex format such as #000000.").format(value=value)
+    )
 
 
 def hex_to_rgb(hex_color: str) -> Tuple[int, int, int]:
@@ -76,8 +80,30 @@ def contrast_ratio(dark_hex: str, light_hex: str) -> float:
     return (brighter + 0.05) / (darker + 0.05)
 
 
-def evaluate_contrast(dark_color: str, light_color: str) -> ContrastReport:
+def contrast_rating_label(
+    rating: str,
+    *,
+    translate: Optional[TranslatorLike] = None,
+) -> str:
+    """Return a localized label for a WCAG contrast rating identifier."""
+    _ = resolve_translator(translate)
+    labels = {
+        "excellent": _("excellent"),
+        "good": _("good"),
+        "low": _("low"),
+        "poor": _("poor"),
+    }
+    return labels.get(rating, rating)
+
+
+def evaluate_contrast(
+    dark_color: str,
+    light_color: str,
+    *,
+    translate: Optional[TranslatorLike] = None,
+) -> ContrastReport:
     """Evaluate QR module/background contrast and polarity."""
+    _ = resolve_translator(translate)
     dark_hex = normalize_hex_color(dark_color)
     light_hex = normalize_hex_color(light_color)
     dark_lum = relative_luminance(hex_to_rgb(dark_hex))
@@ -103,12 +129,16 @@ def evaluate_contrast(dark_color: str, light_color: str) -> ContrastReport:
     warnings: List[str] = []
     if ratio < 4.5:
         warnings.append(
-            f"Low contrast ratio ({ratio:.2f}:1). Recommended minimum is 4.5:1 for reliable scanning."
+            _(
+                "Low contrast ratio ({ratio:.2f}:1). Recommended minimum is 4.5:1 for reliable scanning."
+            ).format(ratio=ratio)
         )
     if is_inverted:
         warnings.append(
-            "Inverted polarity detected (light modules on dark background). "
-            "Some older camera scanners require dark modules on a light background."
+            _(
+                "Inverted polarity detected (light modules on dark background). "
+                "Some older camera scanners require dark modules on a light background."
+            )
         )
 
     return ContrastReport(

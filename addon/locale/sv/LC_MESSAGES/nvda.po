@@ -13,12 +13,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:67
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:22 buildVars.py:15
+#: addon/globalPlugins/nvdaQrKit/__init__.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:27 buildVars.py:15
 msgid "NVDA QR Kit"
 msgstr "NVDA QR Kit"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:235
+#: addon/globalPlugins/nvdaQrKit/__init__.py:241
 msgid ""
 "NVDA QR Kit command mode. Press Q for Hub, G generate, L clipboard, F file, "
 "W window, S screen, O object, B batch, C compare, V favorites, H history, R "
@@ -29,155 +29,155 @@ msgstr ""
 "favoriter, H historik, R upprepa, P inställningar eller Escape för att "
 "avbryta."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:321
+#: addon/globalPlugins/nvdaQrKit/__init__.py:327
 msgid ""
 "Open the NVDA QR Kit Hub (or enter layered Q-key command mode if enabled)"
 msgstr ""
 "Öppna NVDA QR Kit-hubben (eller aktivera lagrat Q-tangentkommandoläge om det"
 " är påslaget)"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:335
+#: addon/globalPlugins/nvdaQrKit/__init__.py:341
 msgid "Enter NVDA QR Kit layered Q-key command mode"
 msgstr "Aktivera lagrat Q-tangentkommandoläge för NVDA QR Kit"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:345
+#: addon/globalPlugins/nvdaQrKit/__init__.py:351
 msgid "Open Generate QR Code dialog prefilled from current context"
 msgstr "Öppna dialogrutan Generera QR-kod förifylld från aktuell kontext"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:356
+#: addon/globalPlugins/nvdaQrKit/__init__.py:362
 msgid "Quickly generate QR from selected text and copy image to clipboard"
 msgstr ""
 "Generera snabbt en QR-kod från markerad text och kopiera bilden till urklipp"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:370
+#: addon/globalPlugins/nvdaQrKit/__init__.py:376
 msgid "Quickly generate QR from clipboard text and copy image to clipboard"
 msgstr ""
 "Generera snabbt en QR-kod från text i urklipp och kopiera bilden till "
 "urklipp"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:384
+#: addon/globalPlugins/nvdaQrKit/__init__.py:390
 msgid ""
 "Quickly generate QR from navigator object text and copy image to clipboard"
 msgstr ""
 "Generera snabbt en QR-kod från texten i navigatorobjektet och kopiera bilden"
 " till urklipp"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:398
+#: addon/globalPlugins/nvdaQrKit/__init__.py:404
 msgid "Read QR code from clipboard image or copied image file"
 msgstr "Läs QR-kod från bild i urklipp eller kopierad bildfil"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:407
+#: addon/globalPlugins/nvdaQrKit/__init__.py:413
 msgid "Read QR code from an image file"
 msgstr "Läs QR-kod från en bildfil"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:416
+#: addon/globalPlugins/nvdaQrKit/__init__.py:422
 msgid "Scan active window for QR codes"
 msgstr "Skanna aktivt fönster efter QR-koder"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:426
+#: addon/globalPlugins/nvdaQrKit/__init__.py:432
 msgid "Scan entire screen for QR codes"
 msgstr "Skanna hela skärmen efter QR-koder"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:435
+#: addon/globalPlugins/nvdaQrKit/__init__.py:441
 msgid "Scan current navigator object for QR codes"
 msgstr "Skanna aktuellt navigatorobjekt efter QR-koder"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:445
+#: addon/globalPlugins/nvdaQrKit/__init__.py:451
 msgid "Open Batch QR Scan dialog"
 msgstr "Öppna dialogrutan för satsvis QR-skanning"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:454
+#: addon/globalPlugins/nvdaQrKit/__init__.py:460
 msgid "Open Compare Two QRs dialog"
 msgstr "Öppna dialogrutan Jämför två QR-koder"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:463
+#: addon/globalPlugins/nvdaQrKit/__init__.py:469
 msgid "Open NVDA QR Kit Favorites"
 msgstr "Öppna favoriter i NVDA QR Kit"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:472
+#: addon/globalPlugins/nvdaQrKit/__init__.py:478
 msgid "Open NVDA QR Kit History"
 msgstr "Öppna historik i NVDA QR Kit"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:481
+#: addon/globalPlugins/nvdaQrKit/__init__.py:487
 msgid "Repeat the last decoded QR code summary"
 msgstr "Upprepa sammanfattningen för den senast avkodade QR-koden"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:490
+#: addon/globalPlugins/nvdaQrKit/__init__.py:496
 msgid "Copy the last decoded QR code content to clipboard"
 msgstr "Kopiera innehållet från den senast avkodade QR-koden till urklipp"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:660
+#: addon/globalPlugins/nvdaQrKit/__init__.py:668
 msgid "active window"
 msgstr "aktivt fönster"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:673
+#: addon/globalPlugins/nvdaQrKit/__init__.py:681
 msgid "screen"
 msgstr "skärm"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:691
+#: addon/globalPlugins/nvdaQrKit/__init__.py:699
 msgid "navigator object"
 msgstr "navigatorobjekt"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:800
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:998
+#: addon/globalPlugins/nvdaQrKit/__init__.py:808
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1004
 msgid "Enter a name for this favorite QR:"
 msgstr "Ange ett namn för denna favorit-QR:"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:801
+#: addon/globalPlugins/nvdaQrKit/__init__.py:809
 msgid "Save to favorites"
 msgstr "Spara i favoriter"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:117
+#: addon/globalPlugins/nvdaQrKit/__init__.py:122
 msgid "NVDA &QR Kit..."
 msgstr "NVDA &QR Kit..."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:267
+#: addon/globalPlugins/nvdaQrKit/__init__.py:273
 msgid "NVDA QR Kit command mode cancelled."
 msgstr "Kommandoläge för NVDA QR Kit avbröts."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:364
+#: addon/globalPlugins/nvdaQrKit/__init__.py:370
 msgid "No selected text found."
 msgstr "Ingen markerad text hittades."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:378
+#: addon/globalPlugins/nvdaQrKit/__init__.py:384
 msgid "No text found on the clipboard."
 msgstr "Ingen text hittades i urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:392
+#: addon/globalPlugins/nvdaQrKit/__init__.py:398
 msgid "Navigator object contains no text."
 msgstr "Navigatorobjektet innehåller ingen text."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:599
+#: addon/globalPlugins/nvdaQrKit/__init__.py:605
 msgid "The clipboard does not contain an image or an image file."
 msgstr "Urklipp innehåller ingen bild eller bildfil."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:608
+#: addon/globalPlugins/nvdaQrKit/__init__.py:616
 msgid "File dialogs are unavailable on the secure desktop."
 msgstr "Fildialogrutor är inte tillgängliga på det säkra skrivbordet."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:613
+#: addon/globalPlugins/nvdaQrKit/__init__.py:621
 msgid "Select an image file containing a QR code"
 msgstr "Välj en bildfil som innehåller en QR-kod"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:651
-#: addon/globalPlugins/nvdaQrKit/__init__.py:664
-#: addon/globalPlugins/nvdaQrKit/__init__.py:677
+#: addon/globalPlugins/nvdaQrKit/__init__.py:659
+#: addon/globalPlugins/nvdaQrKit/__init__.py:672
+#: addon/globalPlugins/nvdaQrKit/__init__.py:685
 msgid "Screen scanning is disabled on the secure desktop."
 msgstr "Skärmskanning är inaktiverad på det säkra skrivbordet."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:683
+#: addon/globalPlugins/nvdaQrKit/__init__.py:691
 msgid "The current navigator object has no visible screen coordinates."
 msgstr "Det aktuella navigatorobjektet har inga synliga skärmkoordinater."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:775
+#: addon/globalPlugins/nvdaQrKit/__init__.py:783
 msgid "Could not copy secret to clipboard."
 msgstr "Det gick inte att kopiera hemligheten till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:793
+#: addon/globalPlugins/nvdaQrKit/__init__.py:801
 msgid "Secret copied to clipboard."
 msgstr "Hemligheten kopierades till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:863
+#: addon/globalPlugins/nvdaQrKit/__init__.py:871
 msgid ""
 "QR history is disabled by default for privacy. You can enable it in NVDA "
 "Settings under NVDA QR Kit."
@@ -185,32 +185,32 @@ msgstr ""
 "QR-historik är inaktiverad som standard av integritetsskäl. Du kan aktivera "
 "den i NVDA-inställningar under NVDA QR Kit."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:892
-#: addon/globalPlugins/nvdaQrKit/__init__.py:909
+#: addon/globalPlugins/nvdaQrKit/__init__.py:900
+#: addon/globalPlugins/nvdaQrKit/__init__.py:917
 msgid "No QR code has been read in this session yet."
 msgstr "Ingen QR-kod har lästs under denna session ännu."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:585
+#: addon/globalPlugins/nvdaQrKit/__init__.py:591
 msgid "QR generated, but could not copy image to clipboard."
 msgstr "QR-kod genererad, men det gick inte att kopiera bilden till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:783
+#: addon/globalPlugins/nvdaQrKit/__init__.py:791
 msgid "Sensitive QR secret cleared from clipboard."
 msgstr "Känslig QR-hemlighet rensades från urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:915
+#: addon/globalPlugins/nvdaQrKit/__init__.py:923
 msgid "Last decoded QR content copied to clipboard."
 msgstr "Innehållet från den senast avkodade QR-koden kopierades till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:645
+#: addon/globalPlugins/nvdaQrKit/__init__.py:653
 msgid "Processing image..."
 msgstr "Bearbetar bild..."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:703
+#: addon/globalPlugins/nvdaQrKit/__init__.py:711
 msgid "Scanning captured image for QR codes..."
 msgstr "Skannar fångad bild efter QR-koder..."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:727
+#: addon/globalPlugins/nvdaQrKit/__init__.py:735
 msgid ""
 "No QR code found in the {w} by {h} pixel image. Check that the code is not "
 "cropped or heavily blurred."
@@ -218,15 +218,15 @@ msgstr ""
 "Ingen QR-kod hittades i bilden på {w} gånger {h} pixlar. Kontrollera att "
 "koden inte är beskuren eller kraftigt suddig."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:742
+#: addon/globalPlugins/nvdaQrKit/__init__.py:750
 msgid "1 QR code read: {summary} Opening details."
 msgstr "1 QR-kod läst: {summary} Öppnar detaljer."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:749
+#: addon/globalPlugins/nvdaQrKit/__init__.py:757
 msgid "{count} QR codes found in the image. Opening results list."
 msgstr "{count} QR-koder hittades i bilden. Öppnar resultatlistan."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:787
+#: addon/globalPlugins/nvdaQrKit/__init__.py:795
 msgid ""
 "Secret copied to clipboard. It will be cleared automatically in {sec} "
 "seconds."
@@ -234,123 +234,124 @@ msgstr ""
 "Hemligheten kopierades till urklipp. Den rensas automatiskt om {sec} "
 "sekunder."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:812
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1014
+#: addon/globalPlugins/nvdaQrKit/__init__.py:820
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1020
 msgid "Saved '{name}' to favorites."
 msgstr "Sparade '{name}' i favoriter."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:902
+#: addon/globalPlugins/nvdaQrKit/__init__.py:910
 msgid "{count} QR codes: {details}"
 msgstr "{count} QR-koder: {details}"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:577
+#: addon/globalPlugins/nvdaQrKit/__init__.py:583
 msgid ""
 "QR generated and copied to clipboard. Version {ver}, {w} by {h} pixels."
 msgstr ""
 "QR-kod genererad och kopierad till urklipp. Version {ver}, {w} gånger {h} "
 "pixlar."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:98
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:103
 msgid "Batch &results:"
 msgstr "Satsvisa &resultat:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:104
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:109
 msgid "File"
 msgstr "Fil"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:106
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:111
 msgid "QRs"
 msgstr "QR-koder"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:108
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:83
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:51
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:279
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:701
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:88
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:57
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:285
 msgid "Type"
 msgstr "Typ"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:110
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:115
 msgid "Summary / Status"
 msgstr "Sammanfattning / Status"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:194
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:199
 msgid "Batch queue cleared."
 msgstr "Satskön rensades."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:47
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:52
 msgid "NVDA QR Kit — Batch Scan"
 msgstr "NVDA QR Kit — Satsvis skanning"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:61
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:66
 msgid "Add &files..."
 msgstr "Lägg till &filer..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:64
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:69
 msgid "Select f&older..."
 msgstr "Välj &mapp..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:67
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:72
 msgid "Clear &queue"
 msgstr "Rensa &kö"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:85
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:90
 msgid "&Start batch scan"
 msgstr "&Starta satsvis skanning"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:89
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:94
 msgid "C&ancel scan"
 msgstr "&Avbryt skanning"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:114
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:119
 msgid "&Inspect selected"
 msgstr "&Inspektera markerad"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:117
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:122
 msgid "Export &TXT..."
 msgstr "Exportera &TXT..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:120
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:125
 msgid "Export &CSV..."
 msgstr "Exportera &CSV..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:123
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:128
 msgid "Export &JSON..."
 msgstr "Exportera &JSON..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:126
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:98
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:151
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:80
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:298
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:263
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:103
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:158
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:86
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:304
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:268
 msgid "Clos&e"
 msgstr "Stä&ng"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:163
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:168
 msgid "Select image files to scan"
 msgstr "Välj bildfiler att skanna"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:180
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:185
 msgid "Select folder containing QR images"
 msgstr "Välj mapp som innehåller QR-bilder"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:297
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:304
 msgid "Scanning image {idx} of {total}..."
 msgstr "Skannar bild {idx} av {total}..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:306
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:313
 msgid "Cancelling batch scan..."
 msgstr "Avbryter satsvis skanning..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:76
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:81
 msgid "Include su&bfolders"
 msgstr "Inkludera &undermappar"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:153
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:158
 msgid "Queued paths: {count}"
 msgstr "Köade sökvägar: {count}"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:269
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:276
 msgid ""
 "Batch scan finished: {files} file(s) processed, {qrs} QR code(s) decoded, "
 "{errors} error(s)."
@@ -358,160 +359,160 @@ msgstr ""
 "Satsvis skanning slutförd: {files} fil(er) bearbetade, {qrs} QR-kod(er) "
 "avkodade, {errors} fel."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:316
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:323
 msgid "No QR codes were decoded from the selected file."
 msgstr "Inga QR-koder avkodades från den valda filen."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:239
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:244
 msgid "Error"
 msgstr "Fel"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:330
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:337
 msgid "Export batch report ({fmt})"
 msgstr "Exportera satsrapport ({fmt})"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:172
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:177
 msgid "{count} path(s) queued for batch scan."
 msgstr "{count} sökväg(ar) köade för satsvis skanning."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:186
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:191
 msgid "Folder queued. {count} path(s) in queue."
 msgstr "Mapp tillagd i kön. {count} sökväg(ar) i kön."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:244
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:249
 msgid "No QR found"
 msgstr "Ingen QR hittades"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:340
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:347
 msgid "Batch report saved ({fmt})."
 msgstr "Satsrapport sparad ({fmt})."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:53
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:58
 msgid "Image file"
 msgstr "Bildfil"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:55
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:60
 msgid "Clipboard image"
 msgstr "Bild i urklipp"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:57
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:62
 msgid "Saved favorite"
 msgstr "Sparad favorit"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:59
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:64
 msgid "Raw text"
 msgstr "Oformaterad text"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:64
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:69
 msgid "QR &1 source:"
 msgstr "Källa för QR &1:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:76
 msgid "QR &2 source:"
 msgstr "Källa för QR &2:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:86
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:91
 msgid "Comparison &report:"
 msgstr "Jämförelse&rapport:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:40
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:45
 msgid "NVDA QR Kit — Compare Two QRs"
 msgstr "NVDA QR Kit — Jämför två QR-koder"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:78
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:83
 msgid "C&ompare QRs"
 msgstr "&Jämför QR-koder"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:94
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:99
 msgid "&Copy report"
 msgstr "&Kopiera rapport"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:124
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:129
 msgid "QR 1 file path or text"
 msgstr "Filsökväg eller text för QR 1"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:124
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:129
 msgid "QR 2 file path or text"
 msgstr "Filsökväg eller text för QR 2"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:126
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:401
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:406
 msgid "Browse..."
 msgstr "Bläddra..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:128
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:133
 msgid "(No favorites saved)"
 msgstr "(Inga favoriter sparade)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:130
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:135
 msgid "QR 1 favorite"
 msgstr "Favorit för QR 1"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:130
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:135
 msgid "QR 2 favorite"
 msgstr "Favorit för QR 2"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:155
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:160
 msgid "Select QR image file"
 msgstr "Välj QR-bildfil"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:258
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:266
 msgid "Comparison report copied to clipboard."
 msgstr "Jämförelserapporten kopierades till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:234
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:242
 msgid "Differences:"
 msgstr "Skillnader:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:195
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:201
 msgid "{side}: please select an image file."
 msgstr "{side}: välj en bildfil."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:177
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:182
 msgid "{side}: please enter text to compare."
 msgstr "{side}: ange text att jämföra."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:182
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:188
 msgid "{side}: no saved favorite available."
 msgstr "{side}: ingen sparad favorit är tillgänglig."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:189
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:195
 msgid "{side}: clipboard does not contain an image or image file."
 msgstr "{side}: urklipp innehåller ingen bild eller bildfil."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:217
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:223
 msgid "No QR code found in {label}."
 msgstr "Ingen QR-kod hittades i {label}."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:104
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:111
 msgid "&Structured summary:"
 msgstr "&Strukturerad sammanfattning:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:126
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:133
 msgid "Full &raw content:"
 msgstr "Fullständigt &råinnehåll:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:178
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:185
 msgid "Safe"
 msgstr "Säker"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:180
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:187
 msgid "Warning"
 msgstr "Varning"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:182
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:189
 msgid "Sensitive"
 msgstr "Känslig"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:184
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:191
 msgid "Blocked"
 msgstr "Blockerad"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:45
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:50
 msgid "NVDA QR Kit — Decoded QR Result"
 msgstr "NVDA QR Kit — Avkodat QR-resultat"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:59
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:64
 msgid ""
 "Source: {source} ({width} x {height} px) — {count} QR code(s) found in {ms} "
 "ms."
@@ -519,79 +520,80 @@ msgstr ""
 "Källa: {source} ({width} x {height} px) — {count} QR-kod(er) hittades på "
 "{ms} ms."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:75
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:80
 msgid "Detected &QR codes:"
 msgstr "Hittade &QR-koder:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:81
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:86
 msgid "#"
 msgstr "#"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:85
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:281
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:90
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:287
 msgid "Summary"
 msgstr "Sammanfattning"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:87
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:92
 msgid "Position"
 msgstr "Position"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:89
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:738
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:94
 msgid "Security"
 msgstr "Säkerhet"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:120
 msgid "Show &hidden secret on screen"
 msgstr "Visa &dold hemlighet på skärmen"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:117
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:124
 msgid "Copy &key/secret"
 msgstr "Kopiera nyckel/&hemlighet"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:135
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:65
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:285
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:142
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:291
 msgid "&Copy content"
 msgstr "&Kopiera innehåll"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:141
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:223
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:148
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:232
 msgid "&Open in browser..."
 msgstr "Öppna i &webbläsare..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:146
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:153
 msgid "Save to fa&vorites..."
 msgstr "Spara i &favoriter..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:254
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:263
 msgid "QR content copied to clipboard."
 msgstr "QR-innehållet kopierades till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:257
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:266
 msgid "Could not copy to clipboard."
 msgstr "Det gick inte att kopiera till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:302
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:311
 msgid "Confirm opening web link"
 msgstr "Bekräfta öppning av webblänk"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:227
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:236
 msgid "Opening blocked for security"
 msgstr "Öppning blockerad av säkerhetsskäl"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:232
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:241
 msgid "Copy &Pix Copy and Paste"
 msgstr "Kopiera &Pix-kod (Kopiera och klistra in)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:274
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:283
 msgid "Pix Copy and Paste code copied to clipboard."
 msgstr "Pix-kod (Kopiera och klistra in) kopierades till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:281
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:290
 msgid "Opening this link is blocked for security."
 msgstr "Öppning av denna länk är blockerad av säkerhetsskäl."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:287
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:296
 msgid ""
 "Open this web link in your default browser?\n"
 "\n"
@@ -605,268 +607,270 @@ msgstr ""
 "Måldomän: {domain}\n"
 "Fullständig länk: {url}{warnings}"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:313
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:322
 msgid "Opening link in browser."
 msgstr "Öppnar länk i webbläsaren."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:316
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:325
 msgid "Could not open link in browser."
 msgstr "Det gick inte att öppna länken i webbläsaren."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:43
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:49
 msgid "Saved &favorites:"
 msgstr "Sparade &favoriter:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:49
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:838
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:872
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:55
 msgid "Name"
 msgstr "Namn"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:53
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:59
 msgid "ECC"
 msgstr "ECC"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:55
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:61
 msgid "Preset"
 msgstr "Förinställning"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:57
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:63
 msgid "Created"
 msgstr "Skapad"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:150
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:156
 msgid "New name for favorite:"
 msgstr "Nytt namn på favorit:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:150
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:156
 msgid "Rename favorite"
 msgstr "Byt namn på favorit"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:171
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:177
 msgid "Confirm delete"
 msgstr "Bekräfta borttagning"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:269
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:275
 msgid "Recent QR &history:"
 msgstr "Senaste QR-&historik:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:275
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:281
 msgid "Timestamp"
 msgstr "Tidsstämpel"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:277
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:283
 msgid "Action"
 msgstr "Åtgärd"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:359
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:371
 msgid "History item removed."
 msgstr "Historikobjekt borttaget."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:365
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:377
 msgid "Permanently delete all saved QR history?"
 msgstr "Vill du radera all sparad QR-historik permanent?"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:366
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:378
 msgid "Confirm clear history"
 msgstr "Bekräfta rensning av historik"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:31
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:37
 msgid "NVDA QR Kit — Favorites"
 msgstr "NVDA QR Kit — Favoriter"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:61
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:222
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:67
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:227
 msgid "&Generate QR"
 msgstr "&Generera QR"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:68
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:74
 msgid "&Rename..."
 msgstr "&Byt namn..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:77
 msgid "&Delete"
 msgstr "&Ta bort"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:74
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:80
 msgid "E&xport JSON..."
 msgstr "E&xportera JSON..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:77
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:83
 msgid "&Import JSON..."
 msgstr "&Importera JSON..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:143
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:149
 msgid "Favorite content copied to clipboard."
 msgstr "Favoritens innehåll kopierades till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:183
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:189
 msgid "Favorite deleted."
 msgstr "Favoriten togs bort."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:191
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:197
 msgid "Export favorites backup"
 msgstr "Exportera säkerhetskopia av favoriter"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:210
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:216
 msgid "Import favorites backup"
 msgstr "Importera säkerhetskopia av favoriter"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:257
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:263
 msgid "NVDA QR Kit — History"
 msgstr "NVDA QR Kit — Historik"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:289
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:295
 msgid "&Regenerate QR"
 msgstr "&Generera QR igen"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:292
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:298
 msgid "&Delete item"
 msgstr "&Ta bort objekt"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:295
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:301
 msgid "C&lear all history"
 msgstr "&Rensa all historik"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:343
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:355
 msgid "History content copied to clipboard."
 msgstr "Historikinnehållet kopierades till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:378
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:390
 msgid "All QR history cleared."
 msgstr "All QR-historik rensades."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:170
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:176
 msgid "Delete favorite '{name}'?"
 msgstr "Ta bort favoriten '{name}'?"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:161
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:167
 msgid "Favorite renamed to '{name}'."
 msgstr "Favoriten bytte namn till '{name}'."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:200
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:206
 msgid "Exported {count} favorite(s)."
 msgstr "Exporterade {count} favorit(er)."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:220
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:226
 msgid "Imported {count} favorite(s)."
 msgstr "Importerade {count} favorit(er)."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:118
 msgid "Free text"
 msgstr "Fritext"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:115
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:120
 msgid "Web link (URL)"
 msgstr "Webblänk (URL)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:117
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:122
 msgid "Wi-Fi network"
 msgstr "Wi-Fi-nätverk"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:119
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:124
 msgid "Pix static (BR Code)"
 msgstr "Statisk Pix (BR Code)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:121
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:126
 msgid "Contact (vCard 3.0)"
 msgstr "Kontakt (vCard 3.0)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:123
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:128
 msgid "Location (Geo)"
 msgstr "Plats (Geo)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:125
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:130
 msgid "Email (mailto)"
 msgstr "E-post (mailto)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:127
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:132
 msgid "Phone number (tel)"
 msgstr "Telefonnummer (tel)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:129
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:134
 msgid "SMS message"
 msgstr "SMS-meddelande"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:136
 msgid "Calendar event (iCalendar)"
 msgstr "Kalenderhändelse (iCalendar)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:135
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:140
 msgid "Content &type:"
 msgstr "Innehålls&typ:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:171
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:176
 msgid "&Content:"
 msgstr "&Innehåll:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:188
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:193
 msgid "Appearance preset"
 msgstr "Utseendeförinställning"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:237
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:242
 msgid "Generated image summary"
 msgstr "Sammanfattning av genererad bild"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:299
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:304
 msgid "Error correction level:"
 msgstr "Felkorrigeringsnivå:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:311
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:316
 msgid "Scale (pixels per module):"
 msgstr "Skala (pixlar per modul):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:319
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:324
 msgid "Quiet zone (modules, recommended 4+):"
 msgstr "Tyst zon (moduler, rekommenderat 4+):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:328
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:333
 msgid "QR version:"
 msgstr "QR-version:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:345
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:350
 msgid "Module color (hex)"
 msgstr "Modulfärg (hex)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:351
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:356
 msgid "Background color (hex)"
 msgstr "Bakgrundsfärg (hex)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:363
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:368
 msgid "Module shape:"
 msgstr "Modulform:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:381
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:386
 msgid "Corner eye style:"
 msgstr "Stil på hörnmarkeringar:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:399
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:404
 msgid "Central logo file path"
 msgstr "Filsökväg för central logotyp"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:413
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:418
 msgid "Logo coverage percentage (8 to 22%, ECC H enforced):"
 msgstr "Logotypens täckningsgrad i procent (8 till 22 %, ECC H tillämpas):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:718
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:724
 msgid "Enter a name for this custom preset:"
 msgstr "Ange ett namn för denna egna förinställning:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:718
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:724
 msgid "Save custom preset"
 msgstr "Spara egen förinställning"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:943
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:949
 msgid "Copy Unicode half-block text to clipboard"
 msgstr "Kopiera Unicode-halvblockstext till urklipp"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:944
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:950
 msgid "Copy Unicode Braille pattern (U+2800-U+28FF) to clipboard"
 msgstr "Kopiera Unicode-punktskriftsmönster (U+2800-U+28FF) till urklipp"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:945
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:951
 msgid "Save Unicode text / Braille to .txt file..."
 msgstr "Spara Unicode-text / punktskrift till .txt-fil..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:949
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:955
 msgid ""
 "Choose tactile or text export format. Note: Unicode Braille is intended for "
 "tactile exploration or embossing; a single-line Braille display shows one "
@@ -877,233 +881,233 @@ msgstr ""
 "punktskriftsskärm visar en rad åt gången och ersätter inte en PNG/SVG-bild "
 "för mobilkameror."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:954
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:960
 msgid "Export text or Braille QR"
 msgstr "Exportera QR som text eller punktskrift"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:998
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1004
 msgid "Add to favorites"
 msgstr "Lägg till i favoriter"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:83
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:88
 msgid "NVDA QR Kit — Generate QR Code"
 msgstr "NVDA QR Kit — Generera QR-kod"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:152
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:157
 msgid "Fill from se&lection"
 msgstr "Fyll från &markering"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:156
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:161
 msgid "Fill from clipb&oard"
 msgstr "Fyll från &urklipp"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:160
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:165
 msgid "Fill from &navigator object"
 msgstr "Fyll från navigator&objekt"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:186
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:191
 msgid "Appearance &preset:"
 msgstr "Utseende&förinställning:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:196
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:201
 msgid "Save c&ustom preset..."
 msgstr "Spara &egen förinställning..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:206
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:211
 msgid "&Advanced appearance and error options..."
 msgstr "&Avancerade utseende- och felalternativ..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:248
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:253
 msgid "Copy &image"
 msgstr "&Kopiera bild"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:251
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:256
 msgid "Save PNG &file..."
 msgstr "Spara &PNG-fil..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:254
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:259
 msgid "Save &SVG..."
 msgstr "Spara &SVG..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:257
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:262
 msgid "Export text / &Braille..."
 msgstr "E&xportera text / punktskrift..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:260
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:265
 msgid "Add to fa&vorites..."
 msgstr "Lägg till i fa&voriter..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:404
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:409
 msgid "Clear"
 msgstr "Rensa"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:456
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:461
 msgid "Wi-Fi network name (SSID):"
 msgstr "Namn på Wi-Fi-nätverk (SSID):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:459
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:464
 msgid "Security:"
 msgstr "Säkerhet:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:466
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:471
 msgid "Password:"
 msgstr "Lösenord:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:531
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:536
 msgid "Build content from &wizard fields"
 msgstr "Skapa innehåll från guidefä&lt"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:617
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:622
 msgid "Structured QR content built and verified."
 msgstr "Strukturerat QR-innehåll skapat och verifierat."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:692
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:698
 msgid "Advanced options shown."
 msgstr "Avancerade alternativ visas."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:696
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:702
 msgid "Advanced options hidden."
 msgstr "Avancerade alternativ döljs."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:704
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:710
 msgid "Select central logo image (PNG, JPEG, BMP, or WebP)"
 msgstr "Välj bild för central logotyp (PNG, JPEG, BMP eller WebP)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:767
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:773
 msgid "Please enter or fill some content before generating a QR code."
 msgstr "Ange eller fyll i innehåll innan du genererar en QR-kod."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:889
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:895
 msgid "QR image copied to clipboard."
 msgstr "QR-bilden kopierades till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:892
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:898
 msgid "Could not copy QR image to clipboard."
 msgstr "Det gick inte att kopiera QR-bilden till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:900
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:906
 msgid "Save QR Code as PNG"
 msgstr "Spara QR-kod som PNG"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:922
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:928
 msgid "Save QR Code as SVG"
 msgstr "Spara QR-kod som SVG"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:967
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:973
 msgid "Unicode text QR copied to clipboard."
 msgstr "QR som Unicode-text kopierades till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:154
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:159
 msgid "Selection"
 msgstr "Markering"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:158
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:163
 msgid "Clipboard"
 msgstr "Urklipp"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:162
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:167
 msgid "Navigator object"
 msgstr "Navigatorobjekt"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:231
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:236
 msgid "Generated image su&mmary:"
 msgstr "Sammanfattning av gene&rerad bild:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:336
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:341
 msgid "Use explicit UTF-8 ECI encoding for international text"
 msgstr "Använd explicit UTF-8 ECI-kodning för internationell text"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:343
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:348
 msgid "Module color (hex):"
 msgstr "Modulfärg (hex):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:349
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:354
 msgid "Background color (hex):"
 msgstr "Bakgrundsfärg (hex):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:367
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:372
 msgid "Square (standard)"
 msgstr "Kvadratisk (standard)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:369
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:387
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:374
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:392
 msgid "Rounded"
 msgstr "Rundad"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:371
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:376
 msgid "Dots / Circles"
 msgstr "Prickar / Cirklar"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:373
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:378
 msgid "Diamonds"
 msgstr "Rombformade"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:385
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:390
 msgid "Square"
 msgstr "Kvadratisk"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:389
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:394
 msgid "Circular"
 msgstr "Cirkulär"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:397
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:402
 msgid "Central logo (PNG/JPG/BMP/WebP):"
 msgstr "Central logotyp (PNG/JPG/BMP/WebP):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:433
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:438
 msgid "Content type set to {mode}."
 msgstr "Innehållstyp inställd på {mode}."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:472
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:477
 msgid "Pix key (CPF, CNPJ, email, +55 phone, or UUID):"
 msgstr "Pix-nyckel (CPF, CNPJ, e-post, +55-telefonnummer eller UUID):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:474
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:479
 msgid "Recipient name (max 25 ASCII chars):"
 msgstr "Mottagarens namn (max 25 ASCII-tecken):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:476
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:481
 msgid "City (max 15 ASCII chars):"
 msgstr "Stad (max 15 ASCII-tecken):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:478
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:483
 msgid "Amount in BRL (optional, e.g. 24.50):"
 msgstr "Belopp i BRL (valfritt, t.ex. 24.50):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:480
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:485
 msgid "Transaction ID / TxID (optional, default ***):"
 msgstr "Transaktions-ID / TxID (valfritt, standard ***):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:482
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:528
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:487
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:533
 msgid "Description (optional):"
 msgstr "Beskrivning (valfritt):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:627
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:632
 msgid "Filled content from {source} ({count} characters)."
 msgstr "Innehåll ifyllt från {source} ({count} tecken)."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:641
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:646
 msgid "{used} of {limit} bytes available at error correction level {ecc}"
 msgstr "{used} av {limit} tillgängliga byte vid felkorrigeringsnivå {ecc}"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:650
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:655
 msgid "Contrast ratio: {ratio:.2f}:1 ({rating})"
 msgstr "Kontrastförhållande: {ratio:.2f}:1 ({rating})"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:655
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:661
 msgid "inverted polarity"
 msgstr "omvänd polaritet"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:659
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:665
 msgid "Enter valid hex colors such as #000000 and #FFFFFF."
 msgstr "Ange giltiga hexfärger som #000000 och #FFFFFF."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:745
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:751
 msgid "Custom preset '{name}' saved."
 msgstr "Egen förinställning '{name}' sparad."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:833
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:839
 msgid ""
 "Warning: generated QR failed local readability verification. Reduce logo "
 "size or improve contrast before sharing."
@@ -1112,96 +1116,97 @@ msgstr ""
 "läsbarhetsverifieringen. Minska logotypens storlek eller förbättra "
 "kontrasten innan du delar den."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:909
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:915
 msgid "PNG file saved."
 msgstr "PNG-fil sparad."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:912
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:918
 msgid "Could not save PNG file."
 msgstr "Det gick inte att spara PNG-filen."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:931
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:937
 msgid "SVG vector file saved."
 msgstr "SVG-vektorfil sparad."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:934
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:940
 msgid "Could not save SVG file."
 msgstr "Det gick inte att spara SVG-filen."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:971
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:977
 msgid "Unicode Braille QR copied to clipboard."
 msgstr "QR som Unicode-punktskrift kopierades till urklipp."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:330
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:335
 msgid "Auto"
 msgstr "Automatisk"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:468
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:739
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:473
 msgid "Hidden network"
 msgstr "Dolt nätverk"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:485
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:490
 msgid "Full name:"
 msgstr "Fullständigt namn:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:487
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:515
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:492
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:520
 msgid "Phone number:"
 msgstr "Telefonnummer:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:489
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:494
 msgid "Email address:"
 msgstr "E-postadress:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:491
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:496
 msgid "Company / Organization:"
 msgstr "Företag / Organisation:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:493
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:498
 msgid "Website URL:"
 msgstr "Webbplatsadress (URL):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:495
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:500
 msgid "Note:"
 msgstr "Anteckning:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:683
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:689
 msgid "Preset applied: {name}. {desc}"
 msgstr "Förinställning tillämpad: {name}. {desc}"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:871
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:877
 msgid "Generating and verifying QR code..."
 msgstr "Genererar och verifierar QR-kod..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:498
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:503
 msgid "Latitude (e.g. -22.9068):"
 msgstr "Latitud (t.ex. -22.9068):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:500
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:505
 msgid "Longitude (e.g. -43.1729):"
 msgstr "Longitud (t.ex. -43.1729):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:502
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:507
 msgid "Place label (optional):"
 msgstr "Platsetikett (valfritt):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:975
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:981
 msgid "Save text and Braille QR"
 msgstr "Spara QR som text och punktskrift"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:505
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:510
 msgid "Recipient email address:"
 msgstr "Mottagarens e-postadress:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:507
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:512
 msgid "Subject (optional):"
 msgstr "Ämne (valfritt):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:509
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:514
 msgid "Message body (optional):"
 msgstr "Meddelandetext (valfritt):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:842
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:848
 msgid ""
 "QR generated with low contrast warning ({ratio:.1f} to 1). Scanners may "
 "fail."
@@ -1209,7 +1214,7 @@ msgstr ""
 "QR-kod genererad med varning om låg kontrast ({ratio:.1f} till 1). Skannrar "
 "kan misslyckas."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:850
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:856
 msgid ""
 "QR generated and verified. Version {ver}, {w} by {h} pixels, contrast "
 "{ratio:.1f} to 1."
@@ -1217,47 +1222,47 @@ msgstr ""
 "QR-kod genererad och verifierad. Version {ver}, {w} gånger {h} pixlar, "
 "kontrast {ratio:.1f} till 1."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:990
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:996
 msgid "Text and Braille QR file saved."
 msgstr "QR-fil med text och punktskrift sparad."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:512
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:517
 msgid "Telephone number (e.g. +5521999999999):"
 msgstr "Telefonnummer (t.ex. +5521999999999):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:517
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:522
 msgid "SMS message text:"
 msgstr "SMS-meddelandetext:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:520
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:525
 msgid "Event title:"
 msgstr "Händelsens titel:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:522
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:527
 msgid "Start date/time (YYYYMMDD or YYYYMMDDTHHMMSS):"
 msgstr "Startdatum/-tid (YYYYMMDD eller YYYYMMDDTHHMMSS):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:524
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:529
 msgid "End date/time (optional):"
 msgstr "Slutdatum/-tid (valfritt):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:526
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:531
 msgid "Location (optional):"
 msgstr "Plats (valfritt):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:61
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:66
 msgid "Read QR from c&lipboard — image detected (L)"
 msgstr "Läs QR från urk&lipp — bild upptäckt (L)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:64
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:69
 msgid "Read QR from c&lipboard (L)"
 msgstr "Läs QR från urk&lipp (L)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:38
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:43
 msgid "NVDA QR Kit — Hub"
 msgstr "NVDA QR Kit — Hubb"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:52
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:57
 msgid ""
 "Choose an action below, press its shortcut letter directly, press Ctrl+V to "
 "read a QR code from the clipboard, or press F1 for the manual."
@@ -1265,94 +1270,94 @@ msgstr ""
 "Välj en åtgärd nedan, tryck direkt på dess genvägsbokstav, tryck Ctrl+V för "
 "att läsa en QR-kod från urklipp eller tryck F1 för användarhandboken."
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:68
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:73
 msgid "&Generate QR... (G)"
 msgstr "&Generera QR... (G)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:70
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:75
 msgid "Read QR from &file... (F)"
 msgstr "Läs QR från &fil... (F)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:73
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:78
 msgid "Scan previous &window (W)"
 msgstr "Skanna föregående fönster (&W)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:75
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:80
 msgid "Scan entire &screen (S)"
 msgstr "Skanna hela &skärmen (S)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:77
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:82
 msgid "Scan navigator &object (O)"
 msgstr "Skanna navigator&objekt (O)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:79
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:84
 msgid "&Batch scan folder or files... (B)"
 msgstr "Satsvis skanning av mapp eller filer... (&B)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:81
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:86
 msgid "&Compare two QRs... (C)"
 msgstr "Jämför två QR-koder... (&C)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:83
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:88
 msgid "Fa&vorites... (V)"
 msgstr "Fa&voriter... (V)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:118
 msgid "Clos&e (Esc)"
 msgstr "Stä&ng (Esc)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:87
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:92
 msgid "&History... (H)"
 msgstr "&Historik... (H)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:92
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:97
 msgid "&Repeat last result (R)"
 msgstr "Upp&repa senaste resultat (R)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:94
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:99
 msgid "&Preferences... (P)"
 msgstr "Inställningar... (&P)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:32
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:37
 msgid "Default &error correction level:"
 msgstr "Standard&felkorrigeringsnivå:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:53
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:58
 msgid "Default module &scale (pixels per module):"
 msgstr "Standardmodul&skala (pixlar per modul):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:62
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:67
 msgid "Default &quiet zone (modules, ISO minimum 4):"
 msgstr "Standard&tyst zon (moduler, ISO-minimum 4):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:72
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:77
 msgid "Default appearance &preset:"
 msgstr "Standardförinställning för &utseende:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:99
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:104
 msgid "&Maximum image file size to decode (MB):"
 msgstr "&Maximal bildfilsstorlek att avkoda (MB):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:108
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:113
 msgid ""
 "Auto-clear copied se&crets from clipboard after (seconds, 0 to disable):"
 msgstr ""
 "Rensa &kopierade hemligheter från urklipp automatiskt efter (sekunder, 0 för"
 " att inaktivera):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:138
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:143
 msgid "Maximum history &items to keep:"
 msgstr "Högsta antal historik&objekt att behålla:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:163
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:168
 msgid "Saved QR history deleted."
 msgstr "Sparad QR-historik raderades."
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:166
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:171
 msgid "No saved QR history file was found."
 msgstr "Ingen sparad fil för QR-historik hittades."
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:194
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:199
 msgid ""
 "You disabled QR history, but an existing history file is still on disk. Do "
 "you want to delete it permanently now?"
@@ -1360,35 +1365,35 @@ msgstr ""
 "Du inaktiverade QR-historiken, men en befintlig historikfil finns "
 "fortfarande kvar på disken. Vill du radera den permanent nu?"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:198
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:203
 msgid "Delete existing QR history?"
 msgstr "Radera befintlig QR-historik?"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:36
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:41
 msgid "L — Low (7% recovery)"
 msgstr "L — Låg (7 % återställning)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:38
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:43
 msgid "M — Medium (15% recovery, recommended)"
 msgstr "M — Medel (15 % återställning, rekommenderas)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:40
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:45
 msgid "Q — Quartile (25% recovery)"
 msgstr "Q — Kvartil (25 % återställning)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:42
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:47
 msgid "H — High (30% recovery, best for logos)"
 msgstr "H — Hög (30 % återställning, bäst för logotyper)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:86
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:91
 msgid "&Automatically verify generated QR codes locally"
 msgstr "&Verifiera genererade QR-koder automatiskt lokalt"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:93
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:98
 msgid "Play subtle progress &tones"
 msgstr "Spela &diskreta förloppstoner"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:119
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:124
 msgid ""
 "Use &layered Q-key command mode on NVDA+Control+Shift+Q (instead of opening "
 "the Hub immediately)"
@@ -1396,16 +1401,16 @@ msgstr ""
 "Använd &lagrat Q-tangentkommandoläge med NVDA+Control+Shift+Q (i stället för"
 " att öppna Hubben direkt)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:136
 msgid "Enable local QR &history (off by default for privacy)"
 msgstr ""
 "Aktivera lokal QR-&historik (avstängd som standard av integritetsskäl)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:149
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:154
 msgid "E&xclude sensitive codes (Wi-Fi passwords, 2FA) from history"
 msgstr "&Exkludera känsliga koder (Wi-Fi-lösenord, 2FA) från historik"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:156
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:161
 msgid "Clear sa&ved history now"
 msgstr "&Rensa sparad historik nu"
 
@@ -1451,3 +1456,1177 @@ msgstr ""
 "- Robust offlineavkodning från filer, bilder/filer i urklipp, dra-och-släpp, aktivt fönster (kompatibel med Skärmridå), skärm, navigatorobjekt och satsmappar (export till TXT/CSV/JSON).\n"
 "- Strikt säkerhet: fail-closed URL-tillåtelselista, varningar för punycode/homografer/länkförkortare, offlinevalidering av Pix EMV+CRC16, maskerade Wi-Fi-/2FA-hemligheter, tidsstyrd rensning av urklipp, sanerad loggning och frivillig historik.\n"
 "- Verktyg för QR-jämförelse, favoriter med portabel JSON-säkerhetskopiering och fullständig lokalisering på 17 språk."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:610
+msgid "clipboard"
+msgstr "urklipp"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:91
+msgid "excellent"
+msgstr "utmärkt"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:92
+msgid "good"
+msgstr "bra"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:93
+msgid "low"
+msgstr "låg"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:94
+msgid "poor"
+msgstr "dålig"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:37
+msgid "Color value cannot be empty."
+msgstr "Färgvärdet får inte vara tomt."
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:138
+msgid ""
+"Inverted polarity detected (light modules on dark background). Some older "
+"camera scanners require dark modules on a light background."
+msgstr ""
+"Omvänd polaritet upptäcktes (ljusa moduler på mörk bakgrund). Vissa äldre "
+"kameraskannrar kräver mörka moduler på ljus bakgrund."
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:49
+msgid "Invalid color '{value}'. Expected hex format such as #000000."
+msgstr "Ogiltig färg '{value}'. Hexformat som #000000 förväntades."
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:132
+msgid ""
+"Low contrast ratio ({ratio:.2f}:1). Recommended minimum is 4.5:1 for "
+"reliable scanning."
+msgstr ""
+"Lågt kontrastförhållande ({ratio:.2f}:1). Rekommenderat minimum för "
+"tillförlitlig skanning är 4.5:1."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:74
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:98
+msgid "Center"
+msgstr "Mitten"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:94
+msgid "Top-left"
+msgstr "Överst till vänster"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:95
+msgid "Top-center"
+msgstr "Överst i mitten"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:96
+msgid "Top-right"
+msgstr "Överst till höger"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:97
+msgid "Middle-left"
+msgstr "Mitten till vänster"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:99
+msgid "Middle-right"
+msgstr "Mitten till höger"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:100
+msgid "Bottom-left"
+msgstr "Nederst till vänster"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:101
+msgid "Bottom-center"
+msgstr "Nederst i mitten"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:102
+msgid "Bottom-right"
+msgstr "Nederst till höger"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:136
+msgid "SVG vector files cannot be decoded directly as raster images."
+msgstr "SVG-vektorfiler kan inte avkodas direkt som rasterbilder."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:139
+msgid "Unsupported or corrupted image file format."
+msgstr "Bildfilsformatet stöds inte eller är skadat."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:426
+msgid "Operation cancelled."
+msgstr "Åtgärden avbröts."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:45
+msgid "Pillow image library is not available; image decoding cannot run."
+msgstr ""
+"Bildbiblioteket Pillow är inte tillgängligt; bildavkodning kan inte köras."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:56
+msgid ""
+"zxing-cpp native decoder is not available on this system. QR generation via "
+"Segno remains fully operational."
+msgstr ""
+"Den inbyggda avkodaren zxing-cpp är inte tillgänglig på det här systemet. "
+"QR-generering via Segno fungerar fortfarande fullt ut."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:131
+msgid "Unsupported image input type."
+msgstr "Inmatningstypen för bild stöds inte."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:124
+msgid "Image data is empty."
+msgstr "Bilddata är tomt."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:158
+msgid ""
+"Image rejected by decompression-bomb protection (dimensions too large)."
+msgstr ""
+"Bilden avvisades av skyddet mot dekomprimeringsbomber (för stora "
+"dimensioner)."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:128
+msgid "Image data exceeds the {max_mb} MB safety limit."
+msgstr "Bilddata överskrider säkerhetsgränsen på {max_mb} MB."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:151
+msgid ""
+"Image dimensions ({width}x{height}) exceed the safe {max_pixels}-pixel "
+"limit."
+msgstr ""
+"Bilddimensionerna ({width}x{height}) överskrider den säkra gränsen på "
+"{max_pixels} pixlar."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:164
+msgid "Could not read image data: {error}"
+msgstr "Det gick inte att läsa bilddata: {error}"
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:64
+msgid "Cannot generate a QR Code from empty text."
+msgstr "Det går inte att generera en QR-kod från tom text."
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:70
+msgid "Scale must be between 1 and 64 pixels per module."
+msgstr "Skalan måste vara mellan 1 och 64 pixlar per modul."
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:72
+msgid "Quiet zone must be between 0 and 32 modules."
+msgstr "Den tysta zonen måste vara mellan 0 och 32 moduler."
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:74
+msgid "Fixed QR version must be between 1 and 40."
+msgstr "En fast QR-version måste vara mellan 1 och 40."
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:37
+msgid "The Segno QR generation library is not available in vendor/."
+msgstr "QR-genereringsbiblioteket Segno är inte tillgängligt i vendor/."
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:68
+msgid "Invalid error correction level: {ecc}"
+msgstr "Ogiltig felkorrigeringsnivå: {ecc}"
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:96
+msgid "Failed to encode QR matrix: {error}"
+msgstr "Det gick inte att koda QR-matrisen: {error}"
+
+#: addon/globalPlugins/nvdaQrKit/core/models.py:51
+msgid ""
+"Content ({byte_length} bytes) does not fit in fixed QR version {version} at "
+"error correction level {ecc}. Choose Auto version or a higher version."
+msgstr ""
+"Innehållet ({byte_length} byte) får inte plats i fast QR-version {version} "
+"vid felkorrigeringsnivå {ecc}. Välj Automatisk eller en högre version."
+
+#: addon/globalPlugins/nvdaQrKit/core/models.py:57
+msgid ""
+"Content is {byte_length} bytes, exceeding the {max_bytes}-byte limit for "
+"error correction level {ecc} by {excess} bytes."
+msgstr ""
+"Innehållet är {byte_length} byte, vilket överskrider gränsen på {max_bytes} "
+"byte för felkorrigeringsnivå {ecc} med {excess} byte."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:259
+msgid ""
+"Invalid Pix key format. Expected a valid CPF (11 digits), CNPJ (14 digits), "
+"email address, E.164 phone (+5511999999999), or UUID."
+msgstr ""
+"Ogiltigt format för Pix-nyckel. Förväntar ett giltigt CPF (11 siffror), CNPJ"
+" (14 siffror), en e-postadress, ett E.164-telefonnummer (+5511999999999) "
+"eller ett UUID."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:640
+msgid "URL"
+msgstr "URL"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:641
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:642
+msgid "Pix"
+msgstr "Pix"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:643
+msgid "vCard"
+msgstr "vCard"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:644
+msgid "MECARD"
+msgstr "MECARD"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:645
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:916
+msgid "Location"
+msgstr "Plats"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:646
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:883
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:852
+msgid "Email"
+msgstr "E-post"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:647
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:881
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:850
+msgid "Phone"
+msgstr "Telefon"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:648
+msgid "SMS"
+msgstr "SMS"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:649
+msgid "Calendar event"
+msgstr "Kalenderhändelse"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:650
+msgid "2FA (OTPAuth)"
+msgstr "2FA (OTPAuth)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:651
+msgid "Plain text"
+msgstr "Ren text"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:699
+msgid "Secret"
+msgstr "Hemlighet"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:735
+msgid "Password"
+msgstr "Lösenord"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:837
+msgid "Full name"
+msgstr "Fullständigt namn"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:903
+msgid "Title"
+msgstr "Titel"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:974
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:958
+msgid "Address"
+msgstr "Adress"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:121
+msgid "Missing or invalid EMV Payload Format Indicator (tag 00 != '01')."
+msgstr ""
+"Saknad eller ogiltig EMV-indikator för nyttolastformat (tagg 00 != '01')."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:139
+msgid "Missing or malformed trailing CRC16 tag (6304)."
+msgstr "Saknad eller felformaterad avslutande CRC16-tagg (6304)."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:160
+msgid ""
+"Pix GUI identifier (br.gov.bcb.pix) not found in merchant account info."
+msgstr ""
+"Pix GUI-identifierare (br.gov.bcb.pix) hittades inte i "
+"handlarkontouppgifterna."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:177
+msgid "Merchant name (tag 59) is missing."
+msgstr "Handlarens namn (tagg 59) saknas."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:179
+msgid "Merchant city (tag 60) is missing."
+msgstr "Handlarens stad (tagg 60) saknas."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:243
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:280
+msgid "Pix key cannot be empty."
+msgstr "Pix-nyckeln får inte vara tom."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:245
+msgid "Pix key exceeds the 77-character BACEN limit."
+msgstr "Pix-nyckeln överskrider BACEN-gränsen på 77 tecken."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:285
+msgid "Merchant name cannot be empty."
+msgstr "Handlarens namn får inte vara tomt."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:287
+msgid "Merchant city cannot be empty."
+msgstr "Handlarens stad får inte vara tom."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:300
+msgid "Pix key and description exceed EMV tag 26 length limit."
+msgstr "Pix-nyckel och beskrivning överskrider längdgränsen för EMV-tagg 26."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:373
+msgid "Wi-Fi network name (SSID) cannot be empty."
+msgstr "Namnet på Wi-Fi-nätverket (SSID) får inte vara tomt."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:385
+msgid "Password is required for WPA/WEP Wi-Fi networks."
+msgstr "Lösenord krävs för WPA/WEP Wi-Fi-nätverk."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:455
+msgid "Full name is required for a vCard."
+msgstr "Fullständigt namn krävs för ett vCard."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:498
+msgid ""
+"Latitude must be between -90 and 90, and longitude between -180 and 180."
+msgstr ""
+"Latitud måste vara mellan -90 och 90 och longitud mellan -180 och 180."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:512
+msgid "Please enter a valid email address."
+msgstr "Ange en giltig e-postadress."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:537
+msgid "Please enter a valid telephone number."
+msgstr "Ange ett giltigt telefonnummer."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:546
+msgid "Please enter a valid SMS phone number."
+msgstr "Ange ett giltigt SMS-telefonnummer."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:562
+msgid "Event title cannot be empty."
+msgstr "Händelsens titel får inte vara tom."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:567
+msgid ""
+"Start date/time must use format YYYYMMDD or YYYYMMDDTHHMMSS (optional "
+"trailing Z)."
+msgstr ""
+"Startdatum/-tid måste använda formatet YYYYMMDD eller YYYYMMDDTHHMMSS "
+"(valfritt avslutande Z)."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:702
+msgid "Issuer"
+msgstr "Utfärdare"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:703
+msgid "Account"
+msgstr "Konto"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:704
+msgid "Algorithm"
+msgstr "Algoritm"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:705
+msgid "Digits"
+msgstr "Siffror"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:706
+msgid "Period/Counter"
+msgstr "Period/Räknare"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:707
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:740
+msgid "Hidden for security (use Show or Copy secret)"
+msgstr "Dold av säkerhetsskäl (använd Visa eller Kopiera hemlighet)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:710
+msgid "2FA account"
+msgstr "2FA-konto"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:729
+msgid "(unnamed)"
+msgstr "(namnlös)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:731
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:466
+msgid "Open (no password)"
+msgstr "Öppet (inget lösenord)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:737
+msgid "Network (SSID)"
+msgstr "Nätverk (SSID)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:769
+msgid "Valid EMV structure, CRC16 verified"
+msgstr "Giltig EMV-struktur, CRC16 verifierad"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:771
+msgid "INVALID EMV/CRC16 structure"
+msgstr "OGILTIG EMV/CRC16-struktur"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:773
+msgid "Dynamic"
+msgstr "Dynamisk"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:773
+msgid "Static"
+msgstr "Statisk"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:777
+msgid "No fixed amount"
+msgstr "Inget fast belopp"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:780
+msgid "Validation"
+msgstr "Validering"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:781
+msgid "Pix type"
+msgstr "Pix-typ"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:782
+msgid "Recipient"
+msgstr "Mottagare"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:783
+msgid "City"
+msgstr "Stad"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:784
+msgid "Amount"
+msgstr "Belopp"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:785
+msgid "Currency"
+msgstr "Valuta"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:786
+msgid "Pix key"
+msgstr "Pix-nyckel"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:787
+msgid "TxID"
+msgstr "TxID"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:793
+msgid "CRC16"
+msgstr "CRC16"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:859
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:890
+msgid "contact"
+msgstr "kontakt"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:919
+msgid "calendar event"
+msgstr "kalenderhändelse"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:937
+msgid "Latitude"
+msgstr "Latitud"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:938
+msgid "Longitude"
+msgstr "Longitud"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:985
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:818
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1051
+msgid "unknown"
+msgstr "okänd"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1012
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1002
+msgid "Phone number"
+msgstr "Telefonnummer"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1028
+msgid "Scheme"
+msgstr "Schema"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1029
+msgid "Domain"
+msgstr "Domän"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1030
+msgid "Path"
+msgstr "Sökväg"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1138
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:472
+msgid "Warnings:"
+msgstr "Varningar:"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1257
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1258
+msgid "(absent)"
+msgstr "(saknas)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1273
+msgid "Raw payload bytes differ (e.g., whitespace or encoding difference)."
+msgstr ""
+"De råa nyttolastbyten skiljer sig åt (t.ex. blanksteg eller "
+"kodningsskillnad)."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1275
+msgid "Different: {count} difference(s) found between {left} and {right}."
+msgstr "Olika: {count} skillnad(er) hittades mellan {left} och {right}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:317
+msgid "Pix amount must be greater than zero."
+msgstr "Pix-beloppet måste vara större än noll."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:495
+msgid "Latitude and longitude must be valid numbers."
+msgstr "Latitud och longitud måste vara giltiga tal."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:574
+msgid ""
+"End date/time must use format YYYYMMDD or YYYYMMDDTHHMMSS (optional trailing"
+" Z)."
+msgstr ""
+"Slutdatum/-tid måste använda formatet YYYYMMDD eller YYYYMMDDTHHMMSS "
+"(valfritt avslutande Z)."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:702
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:703
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:782
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:783
+msgid "(not specified)"
+msgstr "(inte angivet)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:739
+msgid "Yes"
+msgstr "Ja"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:739
+msgid "No"
+msgstr "Nej"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:740
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:787
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1029
+msgid "(none)"
+msgstr "(ingen)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:786
+msgid "(none — dynamic URL)"
+msgstr "(ingen — dynamisk URL)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:790
+msgid "Dynamic URL"
+msgstr "Dynamisk URL"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:792
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:918
+msgid "Description"
+msgstr "Beskrivning"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:793
+msgid "{actual} (expected {expected})"
+msgstr "{actual} (förväntade {expected})"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:941
+msgid "Query"
+msgstr "Fråga"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:960
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:982
+msgid "Subject"
+msgstr "Ämne"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:962
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:984
+msgid "Body"
+msgstr "Meddelandetext"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1014
+msgid "Message"
+msgstr "Meddelande"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1028
+msgid "(unknown)"
+msgstr "(okänd)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1033
+msgid "Port"
+msgstr "Port"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1035
+msgid "Parameters"
+msgstr "Parametrar"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1037
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1041
+msgid "Security status"
+msgstr "Säkerhetsstatus"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1041
+msgid "HTTPS web link (review domain before opening)"
+msgstr "HTTPS-webblänk (granska domänen innan du öppnar)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1046
+msgid "Raw URL with credentials"
+msgstr "Rå URL med inloggningsuppgifter"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1094
+msgid "Characters"
+msgstr "Tecken"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1095
+msgid "UTF-8 bytes"
+msgstr "UTF-8-byte"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1123
+msgid "Type: {kind}"
+msgstr "Typ: {kind}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1206
+msgid "Query parameters differ."
+msgstr "Frågeparametrarna skiljer sig åt."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:315
+msgid "Pix amount must be a valid number."
+msgstr "Pix-beloppet måste vara ett giltigt tal."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:721
+msgid "Contains a two-factor authentication secret. Keep it private."
+msgstr "Innehåller en hemlighet för tvåfaktorsautentisering. Håll den privat."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:744
+msgid "Wi-Fi network {ssid}, security {security}. Password hidden."
+msgstr "Wi-Fi-nätverk {ssid}, säkerhet {security}. Lösenord dolt."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:748
+msgid "Open Wi-Fi network {ssid}."
+msgstr "Öppet Wi-Fi-nätverk {ssid}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:775
+msgid "BRL {amount}"
+msgstr "BRL {amount}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:816
+msgid ""
+"Invalid Pix BR Code (CRC16 or EMV error). Recipient field: {recipient}."
+msgstr ""
+"Ogiltig Pix BR Code (CRC16- eller EMV-fel). Mottagarfält: {recipient}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1039
+msgid "Security warnings"
+msgstr "Säkerhetsvarningar"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1050
+msgid "Blocked link ({scheme}): opening disabled for security."
+msgstr "Blockerad länk ({scheme}): öppning inaktiverad av säkerhetsskäl."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1090
+msgid "Plain text ({count} characters): {preview}"
+msgstr "Ren text ({count} tecken): {preview}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1178
+msgid "Content type differs: {left} is {left_kind}, {right} is {right_kind}."
+msgstr ""
+"Innehållstypen skiljer sig: {left} är {left_kind}, {right} är {right_kind}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1260
+msgid "Field '{field}' differs: '{left}' vs '{right}'."
+msgstr "Fältet '{field}' skiljer sig: '{left}' mot '{right}'."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1268
+msgid "Length differs: {left} vs {right} characters."
+msgstr "Längden skiljer sig: {left} mot {right} tecken."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:71
+msgid "Truncated TLV header at position {pos}."
+msgstr "Avhugget TLV-huvud vid position {pos}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:76
+msgid "Non-numeric TLV tag/length at position {pos}."
+msgstr "Icke-numerisk TLV-tagg/längd vid position {pos}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:83
+msgid "Tag {tag} declares length {length} exceeding payload size."
+msgstr ""
+"Tagg {tag} anger längden {length}, vilket överstiger nyttolastens storlek."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:134
+msgid "CRC16 checksum mismatch: payload has {actual}, expected {expected}."
+msgstr ""
+"Felaktig CRC16-kontrollsumma: nyttolasten har {actual}, förväntade "
+"{expected}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:714
+msgid "2FA authentication code ({otp_type}) for {target}. Secret hidden."
+msgstr "2FA-autentiseringskod ({otp_type}) för {target}. Hemlighet dold."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:758
+msgid "Contains Wi-Fi credentials. Password is hidden by default."
+msgstr "Innehåller Wi-Fi-uppgifter. Lösenordet är dolt som standard."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:800
+msgid "Valid Pix ({pix_type}), recipient {recipient}, amount BRL {amount}."
+msgstr "Giltig Pix ({pix_type}), mottagare {recipient}, belopp BRL {amount}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:808
+msgid "Valid Pix ({pix_type}), recipient {recipient}, no fixed amount."
+msgstr "Giltig Pix ({pix_type}), mottagare {recipient}, inget fast belopp."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:863
+msgid "Contact card (vCard): {person}."
+msgstr "Kontaktkort (vCard): {person}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:894
+msgid "Contact card (MECARD): {person}."
+msgstr "Kontaktkort (MECARD): {person}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:912
+msgid "Start"
+msgstr "Start"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:923
+msgid "Calendar event: {title}."
+msgstr "Kalenderhändelse: {title}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:945
+msgid "Geographic coordinates: {lat}, {lon}."
+msgstr "Geografiska koordinater: {lat}, {lon}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:966
+msgid "Email address: {address}."
+msgstr "E-postadress: {address}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:989
+msgid "Email message to {address}."
+msgstr "E-postmeddelande till {address}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1001
+msgid "Telephone number: {number}."
+msgstr "Telefonnummer: {number}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1018
+msgid "SMS to {number}."
+msgstr "SMS till {number}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1055
+msgid "{scheme} link to {domain} with embedded credentials (warning)."
+msgstr ""
+"{scheme}-länk till {domain} med inbäddade inloggningsuppgifter (varning)."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1166
+msgid "Identical: {left} and {right} contain the exact same content ({kind})."
+msgstr "Identiska: {left} och {right} innehåller exakt samma data ({kind})."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1189
+msgid "Scheme differs: {left} vs {right}."
+msgstr "Schemat skiljer sig: {left} mot {right}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1195
+msgid "Domain differs: {left} vs {right}."
+msgstr "Domänen skiljer sig: {left} mot {right}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1201
+msgid "Path differs: {left} vs {right}."
+msgstr "Sökvägen skiljer sig: {left} mot {right}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1212
+msgid "Pix recipient differs: '{left}' vs '{right}'."
+msgstr "Pix-mottagaren skiljer sig: '{left}' mot '{right}'."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1218
+msgid "Pix key differs: '{left}' vs '{right}'."
+msgstr "Pix-nyckeln skiljer sig: '{left}' mot '{right}'."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1224
+msgid "Pix amount differs: '{left}' vs '{right}'."
+msgstr "Pix-beloppet skiljer sig: '{left}' mot '{right}'."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1230
+msgid "Pix TxID differs: '{left}' vs '{right}'."
+msgstr "Pix TxID skiljer sig: '{left}' mot '{right}'."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1236
+msgid "Pix CRC16 validity differs: {left} vs {right}."
+msgstr "Giltigheten för Pix CRC16 skiljer sig: {left} mot {right}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:381
+msgid "Unsupported Wi-Fi security type: {security}"
+msgstr "Säkerhetstyp för Wi-Fi stöds inte: {security}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:914
+msgid "End"
+msgstr "Slut"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1060
+msgid "{scheme} link to {domain} (review security warnings)."
+msgstr "{scheme}-länk till {domain} (granska säkerhetsvarningar)."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1065
+msgid "{scheme} link to {domain}."
+msgstr "{scheme}-länk till {domain}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1225
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1225
+msgid "none"
+msgstr "ingen"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1237
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1238
+msgid "Valid"
+msgstr "Giltig"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1237
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1238
+msgid "Invalid"
+msgstr "Ogiltig"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1250
+msgid "Sensitive field '{field}' differs ({left} vs {right})."
+msgstr "Känsligt fält '{field}' skiljer sig ({left} mot {right})."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:885
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:854
+msgid "Organization"
+msgstr "Organisation"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:887
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:856
+msgid "Website"
+msgstr "Webbplats"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:889
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:858
+msgid "Note"
+msgstr "Anteckning"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:348
+msgid "Local verification was skipped."
+msgstr "Lokal verifiering hoppades över."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:406
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:412
+msgid "square"
+msgstr "kvadratisk"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:407
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:413
+msgid "rounded"
+msgstr "rundad"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:408
+msgid "dots"
+msgstr "prickar"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:409
+msgid "diamond"
+msgstr "rombformad"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:414
+msgid "circle"
+msgstr "cirkulär"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:172
+msgid "Selected logo file does not exist."
+msgstr "Den valda logotypfilen finns inte."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:178
+msgid "Logo coverage fraction must be greater than zero."
+msgstr "Logotypens täckningsandel måste vara större än noll."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:300
+msgid ""
+"Error correction level was automatically raised to H (30%) to protect "
+"central logo readability."
+msgstr ""
+"Felkorrigeringsnivån höjdes automatiskt till H (30 %) för att skydda "
+"läsbarheten med central logotyp."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:41
+msgid "Pillow is not available for styled QR rendering."
+msgstr "Pillow är inte tillgängligt för stiliserad QR-rendering."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:358
+msgid ""
+"Verified locally: decoded successfully and matches the original content "
+"100%."
+msgstr ""
+"Verifierad lokalt: avkodades utan fel och matchar det ursprungliga "
+"innehållet till 100 %."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:363
+msgid ""
+"Verification FAILED: local decoder could not read back the exact original "
+"content. Reduce logo size, increase contrast, or switch to square modules "
+"before sharing."
+msgstr ""
+"Verifiering MISSLYCKADES: den lokala avkodaren kunde inte läsa tillbaka "
+"exakt samma ursprungliga innehåll. Minska logotypens storlek, öka kontrasten"
+" eller byt till kvadratiska moduler innan du delar."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:371
+msgid ""
+"Local verification unavailable (native decoder not loaded); QR image was "
+"still generated."
+msgstr ""
+"Lokal verifiering är inte tillgänglig (inbyggd avkodare inte laddad); QR-"
+"bilden genererades ändå."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:419
+msgid ""
+"Colors and contrast: modules {dark} on background {light}. WCAG contrast "
+"ratio {ratio:.2f}:1 ({rating}) — inverted polarity."
+msgstr ""
+"Färger och kontrast: moduler {dark} på bakgrund {light}. WCAG-"
+"kontrastförhållande {ratio:.2f}:1 ({rating}) — omvänd polaritet."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:424
+msgid ""
+"Colors and contrast: modules {dark} on background {light}. WCAG contrast "
+"ratio {ratio:.2f}:1 ({rating})."
+msgstr ""
+"Färger och kontrast: moduler {dark} på bakgrund {light}. WCAG-"
+"kontrastförhållande {ratio:.2f}:1 ({rating})."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:430
+msgid "Verification: {message}"
+msgstr "Verifiering: {message}"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:431
+msgid ""
+"Dimensions: {width} by {height} pixels (version {version}, matrix {modules} "
+"by {modules} modules, scale {scale}, quiet zone {quiet_zone} modules)."
+msgstr ""
+"Dimensioner: {width} gånger {height} pixlar (version {version}, matris "
+"{modules} gånger {modules} moduler, skala {scale}, tyst zon {quiet_zone} "
+"moduler)."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:443
+msgid ""
+"Print estimate: {cm:.2f} by {cm:.2f} cm at 300 DPI (recommended scan "
+"distance up to {dist:.0f} cm)."
+msgstr ""
+"Utskriftsuppskattning: {cm:.2f} gånger {cm:.2f} cm vid 300 DPI "
+"(rekommenderat skanningsavstånd upp till {dist:.0f} cm)."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:447
+msgid ""
+"Error correction and encoding: level {ecc} ({ecc_pct}), mode {mode}, {used} "
+"of {max_bytes} bytes used."
+msgstr ""
+"Felkorrigering och kodning: nivå {ecc} ({ecc_pct}), läge {mode}, {used} av "
+"{max_bytes} byte använda."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:458
+msgid "Visual style: module shape {module_shape}, eye shape {eye_shape}."
+msgstr ""
+"Visuell stil: modulform {module_shape}, form på hörnmarkeringar {eye_shape}."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:183
+msgid ""
+"Requested logo coverage ({requested_pct:.1f}%) exceeds the {cap_pct:.0f}% "
+"hard safety limit for ECC H."
+msgstr ""
+"Begärd täckningsgrad för logotyp ({requested_pct:.1f} %) överskrider den "
+"hårda säkerhetsgränsen på {cap_pct:.0f} % för ECC H."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:224
+msgid ""
+"Logo plus protective margin covers {coverage_pct:.1f}% of the QR matrix, "
+"exceeding the {cap_pct:.0f}% hard safety limit."
+msgstr ""
+"Logotyp inklusive skyddsmarginal täcker {coverage_pct:.1f} % av QR-matrisen,"
+" vilket överskrider den hårda säkerhetsgränsen på {cap_pct:.0f} %."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:283
+msgid "Quiet zone is {modules} modules (ISO/IEC 18004 recommends at least 4)."
+msgstr ""
+"Den tysta zonen är {modules} moduler (ISO/IEC 18004 rekommenderar minst 4)."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:465
+msgid ""
+"Central logo: covers {coverage_pct:.1f}% of the matrix (safe limit is 22% "
+"with ECC H)."
+msgstr ""
+"Central logotyp: täcker {coverage_pct:.1f} % av matrisen (säker gräns är 22 "
+"% med ECC H)."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:318
+msgid ""
+"Central logo covers {coverage_pct:.1f}% of the matrix (above 18% warning "
+"threshold)."
+msgstr ""
+"Den centrala logotypen täcker {coverage_pct:.1f} % av matrisen (över "
+"varningsgränsen på 18 %)."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:602
+msgid "(empty)"
+msgstr "(tom)"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:175
+msgid "The selected image file does not exist."
+msgstr "Den valda bildfilen finns inte."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:178
+msgid "The selected image file is empty."
+msgstr "Den valda bildfilen är tom."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:194
+msgid "Logo file is empty."
+msgstr "Logotypfilen är tom."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:202
+msgid ""
+"SVG logos are blocked for security reasons. Please use PNG, JPEG, BMP, or "
+"WebP."
+msgstr ""
+"SVG-logotyper blockeras av säkerhetsskäl. Använd PNG, JPEG, BMP eller WebP."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:206
+msgid "Unsupported logo format. Please use PNG, JPEG, BMP, or WebP."
+msgstr "Logotypformatet stöds inte. Använd PNG, JPEG, BMP eller WebP."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:338
+msgid ""
+"Hidden control or bidirectional override characters were detected in this "
+"link."
+msgstr ""
+"Dolda styrtecken eller dubbelriktade åsidosättningstecken upptäcktes i denna"
+" länk."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:548
+msgid "Unencrypted HTTP connection (not HTTPS)."
+msgstr "Okrypterad HTTP-anslutning (inte HTTPS)."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:565
+msgid ""
+"Mixed alphabet characters detected in domain name (possible homograph "
+"spoofing)."
+msgstr ""
+"Tecken från blandade alfabet upptäcktes i domännamnet (möjlig "
+"homografförfalskning)."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:569
+msgid ""
+"Known URL shortener: the final destination cannot be inspected offline."
+msgstr "Känd URL-förkortare: slutdestinationen kan inte kontrolleras offline."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:603
+msgid "******** ({count} characters hidden)"
+msgstr "******** ({count} tecken dolda)"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:359
+msgid "Opening local file paths from QR codes is blocked for security."
+msgstr ""
+"Öppning av lokala filsökvägar från QR-koder är blockerad av säkerhetsskäl."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:380
+msgid "Opening network UNC paths from QR codes is blocked for security."
+msgstr ""
+"Öppning av nätverks-UNC-sökvägar från QR-koder är blockerad av "
+"säkerhetsskäl."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:402
+msgid "Missing or invalid URL scheme."
+msgstr "Saknat eller ogiltigt URL-schema."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:479
+msgid "Obfuscated characters detected inside the URL scheme."
+msgstr "Förvanskade tecken upptäcktes i URL-schemat."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:500
+msgid "Malformed web link: missing '//' host separator."
+msgstr "Felformaterad webblänk: värdavgränsaren '//' saknas."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:524
+msgid "Malformed web link: domain name is empty."
+msgstr "Felformaterad webblänk: domännamnet är tomt."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:182
+msgid ""
+"Image file is {size_mb:.1f} MB, exceeding the {max_mb} MB safety limit."
+msgstr ""
+"Bildfilen är {size_mb:.1f} MB, vilket överskrider säkerhetsgränsen på "
+"{max_mb} MB."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:197
+msgid "Logo file exceeds the {max_mb} MB safety limit."
+msgstr "Logotypfilen överskrider säkerhetsgränsen på {max_mb} MB."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:551
+msgid ""
+"Embedded credentials detected before '@'. The actual destination domain is "
+"'{host}'."
+msgstr ""
+"Inbäddade inloggningsuppgifter upptäcktes före '@'. Den faktiska måldomänen "
+"är '{host}'."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:558
+msgid ""
+"Internationalized domain (punycode): {host}. Verify carefully against look-"
+"alike domains."
+msgstr ""
+"Internationaliserad domän (punycode): {host}. Kontrollera noga mot "
+"förväxlingsbara domäner."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:426
+msgid "Blocked dangerous scheme '{scheme}:'. Opening is permanently disabled."
+msgstr ""
+"Farligt schema '{scheme}:' blockerades. Öppning är permanent inaktiverad."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:451
+msgid ""
+"Unsupported scheme '{scheme}:'. Only https and http links can be opened."
+msgstr ""
+"Schemat '{scheme}:' stöds inte. Endast https- och http-länkar kan öppnas."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:360
+msgid "Blocked local filesystem path."
+msgstr "Lokal filsystemsökväg blockerades."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:381
+msgid "Blocked UNC network share path."
+msgstr "UNC-sökväg till nätverksresurs blockerades."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:403
+msgid "Unrecognized URL format."
+msgstr "Okänt URL-format."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:480
+msgid "Blocked obfuscated URL scheme."
+msgstr "Förvanskat URL-schema blockerades."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:501
+msgid "Malformed URL without host."
+msgstr "Felformaterad URL utan värd."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:525
+msgid "Missing domain name in URL."
+msgstr "Domännamn saknas i URL."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:430
+msgid "Dangerous URI scheme blocked: {scheme}:."
+msgstr "Farligt URI-schema blockerat: {scheme}:."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:456
+msgid "Unknown or non-web scheme blocked: {scheme}:."
+msgstr "Okänt eller icke-webbschema blockerat: {scheme}:."
+
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:127
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:152
+msgid "Favorite name cannot be empty."
+msgstr "Favoritens namn får inte vara tomt."
+
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:129
+msgid "Favorite content cannot be empty."
+msgstr "Favoritens innehåll får inte vara tomt."
+
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:215
+msgid "Selected file is not a valid NVDA QR Kit favorites backup."
+msgstr ""
+"Den valda filen är inte en giltig säkerhetskopia av favoriter för NVDA QR "
+"Kit."
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:184
+msgid "{side} (text)"
+msgstr "{side} (text)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:330
+msgid "Generated"
+msgstr "Genererad"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:332
+msgid "Decoded"
+msgstr "Avkodad"

@@ -11,6 +11,7 @@ import unicodedata
 from pathlib import Path
 from typing import Any, Dict, FrozenSet, List, Optional, Tuple
 
+from .i18n import TranslatorLike, resolve_translator
 from .models import (
     ImageTooLargeError,
     InvalidImageError,
@@ -168,34 +169,41 @@ def detect_image_format(data: bytes) -> Optional[str]:
 
 def validate_image_file_size(path: str | Path, max_mb: int = 20) -> int:
     """Validate that an image file exists and does not exceed max_mb megabytes."""
+    _ = resolve_translator()
     p = Path(path)
     if not p.is_file():
-        raise InvalidImageError("The selected image file does not exist.")
+        raise InvalidImageError(_("The selected image file does not exist."))
     size = p.stat().st_size
     if size <= 0:
-        raise InvalidImageError("The selected image file is empty.")
+        raise InvalidImageError(_("The selected image file is empty."))
     limit_bytes = max(1, int(max_mb)) * 1024 * 1024
     if size > limit_bytes:
         raise ImageTooLargeError(
-            f"Image file is {size / (1024 * 1024):.1f} MB, exceeding the {max_mb} MB safety limit."
+            _("Image file is {size_mb:.1f} MB, exceeding the {max_mb} MB safety limit.").format(
+                size_mb=size / (1024 * 1024),
+                max_mb=max_mb,
+            )
         )
     return size
 
 
 def validate_logo_bytes(data: bytes, max_mb: int = 10) -> str:
     """Validate logo data: allow only raster PNG/JPEG/BMP/WebP; strictly reject SVG/XML."""
+    _ = resolve_translator()
     if not data:
-        raise InvalidImageError("Logo file is empty.")
+        raise InvalidImageError(_("Logo file is empty."))
     if len(data) > max_mb * 1024 * 1024:
-        raise ImageTooLargeError(f"Logo file exceeds the {max_mb} MB safety limit.")
+        raise ImageTooLargeError(
+            _("Logo file exceeds the {max_mb} MB safety limit.").format(max_mb=max_mb)
+        )
     fmt = detect_image_format(data)
     if fmt == "svg":
         raise UnsupportedLogoFormatError(
-            "SVG logos are blocked for security reasons. Please use PNG, JPEG, BMP, or WebP."
+            _("SVG logos are blocked for security reasons. Please use PNG, JPEG, BMP, or WebP.")
         )
     if fmt not in ALLOWED_LOGO_FORMATS:
         raise UnsupportedLogoFormatError(
-            "Unsupported logo format. Please use PNG, JPEG, BMP, or WebP."
+            _("Unsupported logo format. Please use PNG, JPEG, BMP, or WebP.")
         )
     return fmt
 
@@ -312,8 +320,13 @@ def looks_like_url_or_dangerous_uri(text: str) -> bool:
     return False
 
 
-def analyze_url(raw_text: str) -> UrlAnalysis:
+def analyze_url(
+    raw_text: str,
+    *,
+    translate: Optional[TranslatorLike] = None,
+) -> UrlAnalysis:
     """Apply fail-closed offline security analysis to a URL/URI or path string."""
+    _ = resolve_translator(translate)
     bidi_flag = has_bidi_or_invisible(raw_text)
     # Remove whitespace/control/invisible chars before scheme check to prevent obfuscation bypasses
     compact_for_scheme = re.sub(r"[\s\x00-\x1f\x7f]+", "", strip_control_and_invisible(raw_text))
@@ -322,7 +335,7 @@ def analyze_url(raw_text: str) -> UrlAnalysis:
 
     if bidi_flag:
         warnings.append(
-            "Hidden control or bidirectional override characters were detected in this link."
+            _("Hidden control or bidirectional override characters were detected in this link.")
         )
 
     # Reject Windows local paths and UNC network shares immediately
@@ -343,8 +356,8 @@ def analyze_url(raw_text: str) -> UrlAnalysis:
             is_shortener=False,
             is_http_unencrypted=False,
             allowed_to_open=False,
-            block_reason="Opening local file paths from QR codes is blocked for security.",
-            warnings=tuple(warnings + ["Blocked local filesystem path."]),
+            block_reason=_("Opening local file paths from QR codes is blocked for security."),
+            warnings=tuple(warnings + [_("Blocked local filesystem path.")]),
         )
 
     if _UNC_PATH_RE.match(normalized) or _UNC_PATH_RE.match(compact_for_scheme):
@@ -364,8 +377,8 @@ def analyze_url(raw_text: str) -> UrlAnalysis:
             is_shortener=False,
             is_http_unencrypted=False,
             allowed_to_open=False,
-            block_reason="Opening network UNC paths from QR codes is blocked for security.",
-            warnings=tuple(warnings + ["Blocked UNC network share path."]),
+            block_reason=_("Opening network UNC paths from QR codes is blocked for security."),
+            warnings=tuple(warnings + [_("Blocked UNC network share path.")]),
         )
 
     m = _SCHEME_RE.match(compact_for_scheme)
@@ -386,8 +399,8 @@ def analyze_url(raw_text: str) -> UrlAnalysis:
             is_shortener=False,
             is_http_unencrypted=False,
             allowed_to_open=False,
-            block_reason="Missing or invalid URL scheme.",
-            warnings=tuple(warnings + ["Unrecognized URL format."]),
+            block_reason=_("Missing or invalid URL scheme."),
+            warnings=tuple(warnings + [_("Unrecognized URL format.")]),
         )
 
     scheme = m.group(1).lower()
@@ -410,8 +423,12 @@ def analyze_url(raw_text: str) -> UrlAnalysis:
             is_shortener=False,
             is_http_unencrypted=False,
             allowed_to_open=False,
-            block_reason=f"Blocked dangerous scheme '{scheme}:'. Opening is permanently disabled.",
-            warnings=tuple(warnings + [f"Dangerous URI scheme blocked: {scheme}:."]),
+            block_reason=_(
+                "Blocked dangerous scheme '{scheme}:'. Opening is permanently disabled."
+            ).format(scheme=scheme),
+            warnings=tuple(
+                warnings + [_("Dangerous URI scheme blocked: {scheme}:.").format(scheme=scheme)]
+            ),
         )
 
     if scheme not in ALLOWED_URL_SCHEMES:
@@ -431,8 +448,13 @@ def analyze_url(raw_text: str) -> UrlAnalysis:
             is_shortener=False,
             is_http_unencrypted=False,
             allowed_to_open=False,
-            block_reason=f"Unsupported scheme '{scheme}:'. Only https and http links can be opened.",
-            warnings=tuple(warnings + [f"Unknown or non-web scheme blocked: {scheme}:."]),
+            block_reason=_(
+                "Unsupported scheme '{scheme}:'. Only https and http links can be opened."
+            ).format(scheme=scheme),
+            warnings=tuple(
+                warnings
+                + [_("Unknown or non-web scheme blocked: {scheme}:.").format(scheme=scheme)]
+            ),
         )
 
     # Reject if raw scheme had embedded whitespace/obfuscation (e.g. "ht tp://")
@@ -454,8 +476,8 @@ def analyze_url(raw_text: str) -> UrlAnalysis:
             is_shortener=False,
             is_http_unencrypted=(scheme == "http"),
             allowed_to_open=False,
-            block_reason="Obfuscated characters detected inside the URL scheme.",
-            warnings=tuple(warnings + ["Blocked obfuscated URL scheme."]),
+            block_reason=_("Obfuscated characters detected inside the URL scheme."),
+            warnings=tuple(warnings + [_("Blocked obfuscated URL scheme.")]),
         )
 
     if not after_scheme.startswith("//"):
@@ -475,8 +497,8 @@ def analyze_url(raw_text: str) -> UrlAnalysis:
             is_shortener=False,
             is_http_unencrypted=(scheme == "http"),
             allowed_to_open=False,
-            block_reason="Malformed web link: missing '//' host separator.",
-            warnings=tuple(warnings + ["Malformed URL without host."]),
+            block_reason=_("Malformed web link: missing '//' host separator."),
+            warnings=tuple(warnings + [_("Malformed URL without host.")]),
         )
 
     authority, path, query = _split_authority_and_rest(after_scheme)
@@ -499,8 +521,8 @@ def analyze_url(raw_text: str) -> UrlAnalysis:
             is_shortener=False,
             is_http_unencrypted=(scheme == "http"),
             allowed_to_open=False,
-            block_reason="Malformed web link: domain name is empty.",
-            warnings=tuple(warnings + ["Missing domain name in URL."]),
+            block_reason=_("Malformed web link: domain name is empty."),
+            warnings=tuple(warnings + [_("Missing domain name in URL.")]),
         )
 
     # Check IDN / punycode / homograph
@@ -523,22 +545,28 @@ def analyze_url(raw_text: str) -> UrlAnalysis:
     is_http = scheme == "http"
 
     if is_http:
-        warnings.append("Unencrypted HTTP connection (not HTTPS).")
+        warnings.append(_("Unencrypted HTTP connection (not HTTPS)."))
     if has_creds:
         warnings.append(
-            f"Embedded credentials detected before '@'. The actual destination domain is '{punycode_host}'."
+            _(
+                "Embedded credentials detected before '@'. "
+                "The actual destination domain is '{host}'."
+            ).format(host=punycode_host)
         )
     if is_punycode:
         warnings.append(
-            f"Internationalized domain (punycode): {punycode_host}. Verify carefully against look-alike domains."
+            _(
+                "Internationalized domain (punycode): {host}. "
+                "Verify carefully against look-alike domains."
+            ).format(host=punycode_host)
         )
     if has_homograph:
         warnings.append(
-            "Mixed alphabet characters detected in domain name (possible homograph spoofing)."
+            _("Mixed alphabet characters detected in domain name (possible homograph spoofing).")
         )
     if is_shortener:
         warnings.append(
-            "Known URL shortener: the final destination cannot be inspected offline."
+            _("Known URL shortener: the final destination cannot be inspected offline.")
         )
 
     # Build clean openable URL (strip control/bidi characters)
@@ -563,11 +591,16 @@ def analyze_url(raw_text: str) -> UrlAnalysis:
     )
 
 
-def mask_secret(secret: str) -> str:
+def mask_secret(
+    secret: str,
+    *,
+    translate: Optional[TranslatorLike] = None,
+) -> str:
     """Return a non-reversible masked placeholder without leaking characters."""
+    _ = resolve_translator(translate)
     if not secret:
-        return "(empty)"
-    return f"******** ({len(secret)} characters hidden)"
+        return _("(empty)")
+    return _("******** ({count} characters hidden)").format(count=len(secret))
 
 
 def mask_url_credentials(url: str) -> str:

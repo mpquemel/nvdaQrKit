@@ -7,6 +7,7 @@ import io
 from typing import Dict, List, Optional, Sequence, Tuple
 
 from .contrast import normalize_hex_color
+from .i18n import resolve_translator
 from .models import (
     CapacityExceededError,
     EccLevel,
@@ -28,11 +29,12 @@ MAX_BYTES_BY_ECC: Dict[EccLevel, int] = {
 
 
 def _import_segno():
+    _ = resolve_translator()
     try:
         import segno
     except ImportError as exc:
         raise QrKitError(
-            "The Segno QR generation library is not available in vendor/."
+            _("The Segno QR generation library is not available in vendor/.")
         ) from exc
     return segno
 
@@ -57,18 +59,19 @@ def is_finder_pattern_module(row: int, col: int, size: int) -> bool:
 
 def make_qr_matrix(spec: QrSpec):
     """Build a standard ISO/IEC 18004 QR Code (versions 1..40, never Micro QR) using Segno."""
+    _ = resolve_translator()
     if not spec.content:
-        raise EmptyContentError("Cannot generate a QR Code from empty text.")
+        raise EmptyContentError(_("Cannot generate a QR Code from empty text."))
 
     ecc = spec.ecc.upper()
     if ecc not in MAX_BYTES_BY_ECC:
-        raise QrKitError(f"Invalid error correction level: {spec.ecc}")
+        raise QrKitError(_("Invalid error correction level: {ecc}").format(ecc=spec.ecc))
     if spec.scale < 1 or spec.scale > 64:
-        raise QrKitError("Scale must be between 1 and 64 pixels per module.")
+        raise QrKitError(_("Scale must be between 1 and 64 pixels per module."))
     if spec.quiet_zone < 0 or spec.quiet_zone > 32:
-        raise QrKitError("Quiet zone must be between 0 and 32 modules.")
+        raise QrKitError(_("Quiet zone must be between 0 and 32 modules."))
     if spec.version is not None and not (1 <= spec.version <= 40):
-        raise QrKitError("Fixed QR version must be between 1 and 40.")
+        raise QrKitError(_("Fixed QR version must be between 1 and 40."))
 
     byte_len = len(spec.content.encode("utf-8"))
     max_bytes = MAX_BYTES_BY_ECC[ecc]  # type: ignore[index]
@@ -90,7 +93,7 @@ def make_qr_matrix(spec: QrSpec):
     except segno.DataOverflowError as exc:
         raise CapacityExceededError(byte_len, max_bytes, ecc, spec.version) from exc
     except Exception as exc:
-        raise QrKitError(f"Failed to encode QR matrix: {exc}") from exc
+        raise QrKitError(_("Failed to encode QR matrix: {error}").format(error=exc)) from exc
 
     module_count = len(qr.matrix)
     total_modules = module_count + 2 * spec.quiet_zone

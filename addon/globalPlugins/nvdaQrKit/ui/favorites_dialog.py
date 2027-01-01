@@ -10,6 +10,7 @@ import wx
 from gui import guiHelper
 
 from ..core.models import FavoriteEntry, HistoryEntry, QrKitError
+from ..core.payloads import payload_kind_label
 from ..core.storage import QrKitStorage
 from ..nvda_bridge.clipboard_media import copy_text_to_clipboard
 from ..nvda_bridge.speech import announce, can_write_to_disk, is_secure_desktop, open_addon_help
@@ -116,7 +117,7 @@ class FavoritesDialog(wx.Dialog):
         self._items = self._storage.load_favorites()
         for i, entry in enumerate(self._items):
             self._list.InsertItem(i, entry.name)
-            self._list.SetItem(i, 1, entry.payload_kind.upper())
+            self._list.SetItem(i, 1, payload_kind_label(entry.payload_kind, translate=_))
             self._list.SetItem(i, 2, entry.ecc)
             self._list.SetItem(i, 3, entry.preset_id)
             self._list.SetItem(i, 4, entry.created_at[:10])
@@ -175,7 +176,7 @@ class FavoritesDialog(wx.Dialog):
             _("Delete favorite '{name}'?").format(name=entry.name),
             _("Confirm delete"),
             gui.message.DialogType.WARNING,
-            gui.message.DefaultButtonSet.YES_NO,
+            buttons=gui.message.DefaultButtonSet.YES_NO,
         )
         try:
             res = dlg.ShowModal()
@@ -324,10 +325,16 @@ class HistoryDialog(wx.Dialog):
     def _reload(self) -> None:
         self._list.DeleteAllItems()
         self._items = self._storage.load_history()
+        action_labels = {
+            # Translators: History table action label for a generated QR code.
+            "generated": _("Generated"),
+            # Translators: History table action label for a decoded QR code.
+            "decoded": _("Decoded"),
+        }
         for i, entry in enumerate(self._items):
             self._list.InsertItem(i, entry.timestamp.replace("T", " ").replace("Z", ""))
-            self._list.SetItem(i, 1, entry.action)
-            self._list.SetItem(i, 2, entry.payload_kind.upper())
+            self._list.SetItem(i, 1, action_labels.get(entry.action, entry.action))
+            self._list.SetItem(i, 2, payload_kind_label(entry.payload_kind, translate=_))
             self._list.SetItem(i, 3, entry.summary)
         has_any = bool(self._items)
         if has_any:
@@ -370,7 +377,7 @@ class HistoryDialog(wx.Dialog):
             _("Permanently delete all saved QR history?"),
             _("Confirm clear history"),
             gui.message.DialogType.WARNING,
-            gui.message.DefaultButtonSet.YES_NO,
+            buttons=gui.message.DefaultButtonSet.YES_NO,
         )
         try:
             res = dlg.ShowModal()

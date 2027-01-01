@@ -1,6 +1,13 @@
 """Pure-Python core package for NVDA QR Kit (zero NVDA, wxPython, or network imports)."""
 
-from .contrast import contrast_ratio, evaluate_contrast, hex_to_rgb, normalize_hex_color
+from .contrast import (
+    contrast_rating_label,
+    contrast_ratio,
+    evaluate_contrast,
+    hex_to_rgb,
+    normalize_hex_color,
+)
+from .i18n import TranslatorFn, TranslatorLike, get_translator, set_translator, use_translator
 from .decoder import (
     DecoderBackend,
     ZxingCppBackend,
@@ -63,6 +70,7 @@ from .payloads import (
     crc16_ccitt,
     format_structured_summary,
     parse_pix_emv,
+    payload_kind_label,
     validate_pix_key,
 )
 from .presets import BUILTIN_PRESETS, get_preset, list_all_presets, style_from_preset
@@ -108,6 +116,8 @@ __all__ = [
     "QrSpec",
     "ScanReport",
     "StyleOptions",
+    "TranslatorFn",
+    "TranslatorLike",
     "UnsupportedLogoFormatError",
     "UrlAnalysis",
     "ZxingCppBackend",
@@ -123,6 +133,7 @@ __all__ = [
     "build_wifi_payload",
     "collect_batch_image_files",
     "compare_payloads",
+    "contrast_rating_label",
     "contrast_ratio",
     "crc16_ccitt",
     "decode_image",
@@ -141,6 +152,7 @@ __all__ = [
     "format_structured_summary",
     "generate_and_render",
     "get_preset",
+    "get_translator",
     "hex_to_rgb",
     "list_all_presets",
     "load_image_safely",
@@ -148,9 +160,12 @@ __all__ = [
     "mask_secret",
     "normalize_hex_color",
     "parse_pix_emv",
+    "payload_kind_label",
     "sanitize_error_message",
     "sanitize_log_metadata",
     "scan_batch",
+    "set_translator",
     "style_from_preset",
+    "use_translator",
     "validate_pix_key",
 ]

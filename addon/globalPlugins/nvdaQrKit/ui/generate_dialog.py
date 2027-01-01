@@ -13,7 +13,7 @@ import wx
 from gui import guiHelper
 
 from ..config_store import get_setting
-from ..core.contrast import evaluate_contrast
+from ..core.contrast import contrast_rating_label, evaluate_contrast
 from ..core.generator import estimate_byte_capacity
 from ..core.models import (
 
@@ -463,7 +463,7 @@ class GenerateQrDialog(wx.Dialog):
             sec = sh.addLabeledControl(
                 _("Security:"),
                 wx.Choice,
-                choices=["WPA/WPA2/WPA3", "WEP", "Open (no password)"],
+                choices=["WPA/WPA2/WPA3", "WEP", _("Open (no password)")],
             )
             sec.SetSelection(0)
             self._wizard_controls["security"] = sec
@@ -653,7 +653,8 @@ class GenerateQrDialog(wx.Dialog):
             rep = evaluate_contrast(self._dark_ctrl.GetValue(), self._light_ctrl.GetValue())
             # Translators: Live WCAG contrast readout in advanced options.
             msg = _("Contrast ratio: {ratio:.2f}:1 ({rating})").format(
-                ratio=rep.ratio, rating=rep.rating
+                ratio=rep.ratio,
+                rating=contrast_rating_label(rep.rating, translate=_),
             )
             if rep.is_inverted:
                 # Translators: Suffix added when QR module/background colors are inverted.
@@ -801,14 +802,14 @@ class GenerateQrDialog(wx.Dialog):
         self._generate_btn.Enable(False)
 
         def _task(_cancel):
-            return generate_and_render(spec, style, verify=verify)
+            return generate_and_render(spec, style, verify=verify, translate=_)
 
         def _on_ok(result: GenerationResult) -> None:
             if not self:
                 return
             self._generate_btn.Enable(True)
             self._result = result
-            self._summary_ctrl.SetValue(format_generation_summary(result))
+            self._summary_ctrl.SetValue(format_generation_summary(result, translate=_))
             self._update_preview(result.png_bytes)
             for b in (
                 self._copy_img_btn,

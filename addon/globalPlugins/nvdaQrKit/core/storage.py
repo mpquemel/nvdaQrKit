@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+from .i18n import resolve_translator
 from .models import FavoriteEntry, HistoryEntry, PayloadKind, QrKitError, QrPreset
 from .payloads import analyze_payload
 
@@ -120,11 +121,12 @@ class QrKitStorage:
         preset_id: str = "high_contrast",
         notes: str = "",
     ) -> FavoriteEntry:
+        _ = resolve_translator()
         clean_name = name.strip()
         if not clean_name:
-            raise QrKitError("Favorite name cannot be empty.")
+            raise QrKitError(_("Favorite name cannot be empty."))
         if not content:
-            raise QrKitError("Favorite content cannot be empty.")
+            raise QrKitError(_("Favorite content cannot be empty."))
         analysis = analyze_payload(content)
         now = _utc_now_iso()
         entry = FavoriteEntry(
@@ -144,9 +146,10 @@ class QrKitStorage:
         return entry
 
     def rename_favorite(self, entry_id: str, new_name: str) -> bool:
+        _ = resolve_translator()
         clean_name = new_name.strip()
         if not clean_name:
-            raise QrKitError("Favorite name cannot be empty.")
+            raise QrKitError(_("Favorite name cannot be empty."))
         items = self.load_favorites()
         changed = False
         updated: List[FavoriteEntry] = []
@@ -206,9 +209,10 @@ class QrKitStorage:
         return len(entries)
 
     def import_favorites(self, src_path: str | Path, *, merge: bool = True) -> int:
+        _ = resolve_translator()
         data = _safe_read_json(Path(src_path))
         if not data or not isinstance(data.get("items"), list):
-            raise QrKitError("Selected file is not a valid NVDA QR Kit favorites backup.")
+            raise QrKitError(_("Selected file is not a valid NVDA QR Kit favorites backup."))
         existing = self.load_favorites() if merge else []
         existing_ids = {e.id for e in existing}
         added = 0

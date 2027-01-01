@@ -24,10 +24,14 @@ addonHandler.initTranslation()
 
 from .config_store import get_data_dir, get_setting, init_config
 from .core.decoder import decode_image, decode_pil_image
+from .core.i18n import set_translator
 from .core.models import DecodedQr, FavoriteEntry, QrKitError, QrSpec, ScanReport, StyleOptions
+from .core.payloads import payload_kind_label
 from .core.presets import get_preset, style_from_preset
 from .core.renderer import generate_and_render
 from .core.storage import QrKitStorage
+
+set_translator(_)
 from .nvda_bridge.clipboard_media import (
     SecretClipboardCleaner,
     capture_rect_pil,
@@ -76,6 +80,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
     def __init__(self, *args, **kwargs) -> None:
         super().__init__(*args, **kwargs)
+        set_translator(_)
         self._terminated = False
         self._dialogs: Dict[str, wx.Dialog] = {}
         self._last_report: Optional[ScanReport] = None
@@ -155,6 +160,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
             self._tools_menu_item = None
 
         cleanup_vendor()
+        set_translator(None)
         safe_log("info", "plugin_terminated")
         super().terminate()
 
@@ -600,7 +606,9 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
             )
             return
         source, label = clip
-        self._run_decode_source(source, label)
+        # Translators: Source label shown when decoding an image from the clipboard.
+        display_label = _("clipboard") if label == "clipboard" else label
+        self._run_decode_source(source, display_label)
 
     def _decode_from_file_picker(self) -> None:
         if is_secure_desktop():
@@ -799,7 +807,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
             gui.mainFrame,
             _("Enter a name for this favorite QR:"),
             _("Save to favorites"),
-            value=item.analysis.kind.upper(),
+            value=payload_kind_label(item.analysis.kind, translate=_),
         )
         try:
             if dlg.ShowModal() != wx.ID_OK:

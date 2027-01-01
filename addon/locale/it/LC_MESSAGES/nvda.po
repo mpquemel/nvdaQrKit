@@ -13,12 +13,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:67
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:22 buildVars.py:15
+#: addon/globalPlugins/nvdaQrKit/__init__.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:27 buildVars.py:15
 msgid "NVDA QR Kit"
 msgstr "NVDA QR Kit"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:235
+#: addon/globalPlugins/nvdaQrKit/__init__.py:241
 msgid ""
 "NVDA QR Kit command mode. Press Q for Hub, G generate, L clipboard, F file, "
 "W window, S screen, O object, B batch, C compare, V favorites, H history, R "
@@ -29,159 +29,159 @@ msgstr ""
 " scansione batch, C per confrontare, V per i preferiti, H per la cronologia,"
 " R per ripetere, P per le preferenze o Esc per annullare."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:321
+#: addon/globalPlugins/nvdaQrKit/__init__.py:327
 msgid ""
 "Open the NVDA QR Kit Hub (or enter layered Q-key command mode if enabled)"
 msgstr ""
 "Apri l'Hub di NVDA QR Kit (o attiva la modalità comandi a livelli con tasto "
 "Q se abilitata)"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:335
+#: addon/globalPlugins/nvdaQrKit/__init__.py:341
 msgid "Enter NVDA QR Kit layered Q-key command mode"
 msgstr "Attiva la modalità comandi a livelli con tasto Q di NVDA QR Kit"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:345
+#: addon/globalPlugins/nvdaQrKit/__init__.py:351
 msgid "Open Generate QR Code dialog prefilled from current context"
 msgstr "Apri la finestra Genera codice QR precompilata dal contesto corrente"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:356
+#: addon/globalPlugins/nvdaQrKit/__init__.py:362
 msgid "Quickly generate QR from selected text and copy image to clipboard"
 msgstr ""
 "Genera rapidamente un QR dal testo selezionato e copia l'immagine negli "
 "appunti"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:370
+#: addon/globalPlugins/nvdaQrKit/__init__.py:376
 msgid "Quickly generate QR from clipboard text and copy image to clipboard"
 msgstr ""
 "Genera rapidamente un QR dal testo negli appunti e copia l'immagine negli "
 "appunti"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:384
+#: addon/globalPlugins/nvdaQrKit/__init__.py:390
 msgid ""
 "Quickly generate QR from navigator object text and copy image to clipboard"
 msgstr ""
 "Genera rapidamente un QR dal testo dell'oggetto navigatore e copia "
 "l'immagine negli appunti"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:398
+#: addon/globalPlugins/nvdaQrKit/__init__.py:404
 msgid "Read QR code from clipboard image or copied image file"
 msgstr ""
 "Leggi codice QR da un'immagine o da un file immagine copiato negli appunti"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:407
+#: addon/globalPlugins/nvdaQrKit/__init__.py:413
 msgid "Read QR code from an image file"
 msgstr "Leggi codice QR da un file immagine"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:416
+#: addon/globalPlugins/nvdaQrKit/__init__.py:422
 msgid "Scan active window for QR codes"
 msgstr "Scansiona la finestra attiva alla ricerca di codici QR"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:426
+#: addon/globalPlugins/nvdaQrKit/__init__.py:432
 msgid "Scan entire screen for QR codes"
 msgstr "Scansiona l'intero schermo alla ricerca di codici QR"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:435
+#: addon/globalPlugins/nvdaQrKit/__init__.py:441
 msgid "Scan current navigator object for QR codes"
 msgstr "Scansiona l'oggetto navigatore corrente alla ricerca di codici QR"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:445
+#: addon/globalPlugins/nvdaQrKit/__init__.py:451
 msgid "Open Batch QR Scan dialog"
 msgstr "Apri la finestra di scansione QR batch"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:454
+#: addon/globalPlugins/nvdaQrKit/__init__.py:460
 msgid "Open Compare Two QRs dialog"
 msgstr "Apri la finestra Confronta due codici QR"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:463
+#: addon/globalPlugins/nvdaQrKit/__init__.py:469
 msgid "Open NVDA QR Kit Favorites"
 msgstr "Apri i Preferiti di NVDA QR Kit"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:472
+#: addon/globalPlugins/nvdaQrKit/__init__.py:478
 msgid "Open NVDA QR Kit History"
 msgstr "Apri la Cronologia di NVDA QR Kit"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:481
+#: addon/globalPlugins/nvdaQrKit/__init__.py:487
 msgid "Repeat the last decoded QR code summary"
 msgstr "Ripeti il riepilogo dell'ultimo codice QR decodificato"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:490
+#: addon/globalPlugins/nvdaQrKit/__init__.py:496
 msgid "Copy the last decoded QR code content to clipboard"
 msgstr "Copia negli appunti il contenuto dell'ultimo codice QR decodificato"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:660
+#: addon/globalPlugins/nvdaQrKit/__init__.py:668
 msgid "active window"
 msgstr "finestra attiva"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:673
+#: addon/globalPlugins/nvdaQrKit/__init__.py:681
 msgid "screen"
 msgstr "schermo"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:691
+#: addon/globalPlugins/nvdaQrKit/__init__.py:699
 msgid "navigator object"
 msgstr "oggetto navigatore"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:800
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:998
+#: addon/globalPlugins/nvdaQrKit/__init__.py:808
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1004
 msgid "Enter a name for this favorite QR:"
 msgstr "Inserisci un nome per questo QR preferito:"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:801
+#: addon/globalPlugins/nvdaQrKit/__init__.py:809
 msgid "Save to favorites"
 msgstr "Salva nei preferiti"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:117
+#: addon/globalPlugins/nvdaQrKit/__init__.py:122
 msgid "NVDA &QR Kit..."
 msgstr "NVDA &QR Kit..."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:267
+#: addon/globalPlugins/nvdaQrKit/__init__.py:273
 msgid "NVDA QR Kit command mode cancelled."
 msgstr "Modalità comandi di NVDA QR Kit annullata."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:364
+#: addon/globalPlugins/nvdaQrKit/__init__.py:370
 msgid "No selected text found."
 msgstr "Nessun testo selezionato trovato."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:378
+#: addon/globalPlugins/nvdaQrKit/__init__.py:384
 msgid "No text found on the clipboard."
 msgstr "Nessun testo trovato negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:392
+#: addon/globalPlugins/nvdaQrKit/__init__.py:398
 msgid "Navigator object contains no text."
 msgstr "L'oggetto navigatore non contiene alcun testo."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:599
+#: addon/globalPlugins/nvdaQrKit/__init__.py:605
 msgid "The clipboard does not contain an image or an image file."
 msgstr "Gli appunti non contengono un'immagine né un file immagine."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:608
+#: addon/globalPlugins/nvdaQrKit/__init__.py:616
 msgid "File dialogs are unavailable on the secure desktop."
 msgstr ""
 "Le finestre di dialogo dei file non sono disponibili sul desktop sicuro."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:613
+#: addon/globalPlugins/nvdaQrKit/__init__.py:621
 msgid "Select an image file containing a QR code"
 msgstr "Seleziona un file immagine contenente un codice QR"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:651
-#: addon/globalPlugins/nvdaQrKit/__init__.py:664
-#: addon/globalPlugins/nvdaQrKit/__init__.py:677
+#: addon/globalPlugins/nvdaQrKit/__init__.py:659
+#: addon/globalPlugins/nvdaQrKit/__init__.py:672
+#: addon/globalPlugins/nvdaQrKit/__init__.py:685
 msgid "Screen scanning is disabled on the secure desktop."
 msgstr "La scansione dello schermo è disabilitata sul desktop sicuro."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:683
+#: addon/globalPlugins/nvdaQrKit/__init__.py:691
 msgid "The current navigator object has no visible screen coordinates."
 msgstr ""
 "L'oggetto navigatore corrente non ha coordinate visibili sullo schermo."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:775
+#: addon/globalPlugins/nvdaQrKit/__init__.py:783
 msgid "Could not copy secret to clipboard."
 msgstr "Impossibile copiare il segreto negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:793
+#: addon/globalPlugins/nvdaQrKit/__init__.py:801
 msgid "Secret copied to clipboard."
 msgstr "Segreto copiato negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:863
+#: addon/globalPlugins/nvdaQrKit/__init__.py:871
 msgid ""
 "QR history is disabled by default for privacy. You can enable it in NVDA "
 "Settings under NVDA QR Kit."
@@ -190,32 +190,32 @@ msgstr ""
 "privacy. Puoi abilitarla nelle Impostazioni di NVDA, nella categoria NVDA QR"
 " Kit."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:892
-#: addon/globalPlugins/nvdaQrKit/__init__.py:909
+#: addon/globalPlugins/nvdaQrKit/__init__.py:900
+#: addon/globalPlugins/nvdaQrKit/__init__.py:917
 msgid "No QR code has been read in this session yet."
 msgstr "Nessun codice QR è ancora stato letto in questa sessione."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:585
+#: addon/globalPlugins/nvdaQrKit/__init__.py:591
 msgid "QR generated, but could not copy image to clipboard."
 msgstr "QR generato, ma impossibile copiare l'immagine negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:783
+#: addon/globalPlugins/nvdaQrKit/__init__.py:791
 msgid "Sensitive QR secret cleared from clipboard."
 msgstr "Segreto sensibile del QR rimosso dagli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:915
+#: addon/globalPlugins/nvdaQrKit/__init__.py:923
 msgid "Last decoded QR content copied to clipboard."
 msgstr "Contenuto dell'ultimo QR decodificato copiato negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:645
+#: addon/globalPlugins/nvdaQrKit/__init__.py:653
 msgid "Processing image..."
 msgstr "Elaborazione dell'immagine..."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:703
+#: addon/globalPlugins/nvdaQrKit/__init__.py:711
 msgid "Scanning captured image for QR codes..."
 msgstr "Ricerca di codici QR nell'immagine acquisita..."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:727
+#: addon/globalPlugins/nvdaQrKit/__init__.py:735
 msgid ""
 "No QR code found in the {w} by {h} pixel image. Check that the code is not "
 "cropped or heavily blurred."
@@ -223,16 +223,16 @@ msgstr ""
 "Nessun codice QR trovato nell'immagine di {w} per {h} pixel. Verifica che il"
 " codice non sia ritagliato o molto sfocato."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:742
+#: addon/globalPlugins/nvdaQrKit/__init__.py:750
 msgid "1 QR code read: {summary} Opening details."
 msgstr "1 codice QR letto: {summary} Apertura dei dettagli."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:749
+#: addon/globalPlugins/nvdaQrKit/__init__.py:757
 msgid "{count} QR codes found in the image. Opening results list."
 msgstr ""
 "Trovati {count} codici QR nell'immagine. Apertura dell'elenco risultati."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:787
+#: addon/globalPlugins/nvdaQrKit/__init__.py:795
 msgid ""
 "Secret copied to clipboard. It will be cleared automatically in {sec} "
 "seconds."
@@ -240,122 +240,123 @@ msgstr ""
 "Segreto copiato negli appunti. Verrà cancellato automaticamente tra {sec} "
 "secondi."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:812
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1014
+#: addon/globalPlugins/nvdaQrKit/__init__.py:820
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1020
 msgid "Saved '{name}' to favorites."
 msgstr "«{name}» salvato nei preferiti."
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:902
+#: addon/globalPlugins/nvdaQrKit/__init__.py:910
 msgid "{count} QR codes: {details}"
 msgstr "{count} codici QR: {details}"
 
-#: addon/globalPlugins/nvdaQrKit/__init__.py:577
+#: addon/globalPlugins/nvdaQrKit/__init__.py:583
 msgid ""
 "QR generated and copied to clipboard. Version {ver}, {w} by {h} pixels."
 msgstr ""
 "QR generato e copiato negli appunti. Versione {ver}, {w} per {h} pixel."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:98
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:103
 msgid "Batch &results:"
 msgstr "&Risultati batch:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:104
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:109
 msgid "File"
 msgstr "File"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:106
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:111
 msgid "QRs"
 msgstr "Codici QR"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:108
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:83
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:51
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:279
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:701
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:88
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:57
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:285
 msgid "Type"
 msgstr "Tipo"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:110
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:115
 msgid "Summary / Status"
 msgstr "Riepilogo / Stato"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:194
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:199
 msgid "Batch queue cleared."
 msgstr "Coda batch svuotata."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:47
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:52
 msgid "NVDA QR Kit — Batch Scan"
 msgstr "NVDA QR Kit — Scansione batch"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:61
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:66
 msgid "Add &files..."
 msgstr "Aggiungi &file..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:64
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:69
 msgid "Select f&older..."
 msgstr "Se&leziona cartella..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:67
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:72
 msgid "Clear &queue"
 msgstr "S&vuota coda"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:85
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:90
 msgid "&Start batch scan"
 msgstr "&Avvia scansione batch"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:89
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:94
 msgid "C&ancel scan"
 msgstr "An&nulla scansione"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:114
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:119
 msgid "&Inspect selected"
 msgstr "&Ispeziona selezionato"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:117
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:122
 msgid "Export &TXT..."
 msgstr "Esporta &TXT..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:120
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:125
 msgid "Export &CSV..."
 msgstr "Esporta &CSV..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:123
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:128
 msgid "Export &JSON..."
 msgstr "Esporta &JSON..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:126
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:98
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:151
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:80
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:298
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:263
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:103
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:158
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:86
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:304
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:268
 msgid "Clos&e"
 msgstr "Chi&udi"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:163
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:168
 msgid "Select image files to scan"
 msgstr "Seleziona i file immagine da scansionare"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:180
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:185
 msgid "Select folder containing QR images"
 msgstr "Seleziona la cartella contenente le immagini QR"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:297
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:304
 msgid "Scanning image {idx} of {total}..."
 msgstr "Scansione immagine {idx} di {total}..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:306
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:313
 msgid "Cancelling batch scan..."
 msgstr "Annullamento della scansione batch..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:76
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:81
 msgid "Include su&bfolders"
 msgstr "Includi s&ottocartelle"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:153
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:158
 msgid "Queued paths: {count}"
 msgstr "Percorsi in coda: {count}"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:269
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:276
 msgid ""
 "Batch scan finished: {files} file(s) processed, {qrs} QR code(s) decoded, "
 "{errors} error(s)."
@@ -363,160 +364,160 @@ msgstr ""
 "Scansione batch completata: file elaborati {files}, codici QR decodificati "
 "{qrs}, errori {errors}."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:316
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:323
 msgid "No QR codes were decoded from the selected file."
 msgstr "Nessun codice QR è stato decodificato dal file selezionato."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:239
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:244
 msgid "Error"
 msgstr "Errore"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:330
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:337
 msgid "Export batch report ({fmt})"
 msgstr "Esporta report batch ({fmt})"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:172
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:177
 msgid "{count} path(s) queued for batch scan."
 msgstr "Percorsi in coda per la scansione batch: {count}."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:186
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:191
 msgid "Folder queued. {count} path(s) in queue."
 msgstr "Cartella aggiunta alla coda. Percorsi in coda: {count}."
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:244
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:249
 msgid "No QR found"
 msgstr "Nessun QR trovato"
 
-#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:340
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:347
 msgid "Batch report saved ({fmt})."
 msgstr "Report batch salvato ({fmt})."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:53
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:58
 msgid "Image file"
 msgstr "File immagine"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:55
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:60
 msgid "Clipboard image"
 msgstr "Immagine negli appunti"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:57
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:62
 msgid "Saved favorite"
 msgstr "Preferito salvato"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:59
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:64
 msgid "Raw text"
 msgstr "Testo grezzo"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:64
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:69
 msgid "QR &1 source:"
 msgstr "Origine QR &1:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:76
 msgid "QR &2 source:"
 msgstr "Origine QR &2:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:86
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:91
 msgid "Comparison &report:"
 msgstr "&Report di confronto:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:40
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:45
 msgid "NVDA QR Kit — Compare Two QRs"
 msgstr "NVDA QR Kit — Confronta due codici QR"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:78
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:83
 msgid "C&ompare QRs"
 msgstr "C&onfronta codici QR"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:94
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:99
 msgid "&Copy report"
 msgstr "&Copia report"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:124
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:129
 msgid "QR 1 file path or text"
 msgstr "Percorso file o testo del QR 1"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:124
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:129
 msgid "QR 2 file path or text"
 msgstr "Percorso file o testo del QR 2"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:126
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:401
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:406
 msgid "Browse..."
 msgstr "Sfoglia..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:128
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:133
 msgid "(No favorites saved)"
 msgstr "(Nessun preferito salvato)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:130
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:135
 msgid "QR 1 favorite"
 msgstr "Preferito QR 1"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:130
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:135
 msgid "QR 2 favorite"
 msgstr "Preferito QR 2"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:155
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:160
 msgid "Select QR image file"
 msgstr "Seleziona file immagine QR"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:258
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:266
 msgid "Comparison report copied to clipboard."
 msgstr "Report di confronto copiato negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:234
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:242
 msgid "Differences:"
 msgstr "Differenze:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:195
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:201
 msgid "{side}: please select an image file."
 msgstr "{side}: seleziona un file immagine."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:177
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:182
 msgid "{side}: please enter text to compare."
 msgstr "{side}: inserisci il testo da confrontare."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:182
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:188
 msgid "{side}: no saved favorite available."
 msgstr "{side}: nessun preferito salvato disponibile."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:189
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:195
 msgid "{side}: clipboard does not contain an image or image file."
 msgstr "{side}: gli appunti non contengono un'immagine né un file immagine."
 
-#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:217
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:223
 msgid "No QR code found in {label}."
 msgstr "Nessun codice QR trovato in {label}."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:104
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:111
 msgid "&Structured summary:"
 msgstr "Riepilogo &strutturato:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:126
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:133
 msgid "Full &raw content:"
 msgstr "Contenuto g&rezzo completo:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:178
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:185
 msgid "Safe"
 msgstr "Sicuro"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:180
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:187
 msgid "Warning"
 msgstr "Avviso"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:182
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:189
 msgid "Sensitive"
 msgstr "Sensibile"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:184
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:191
 msgid "Blocked"
 msgstr "Bloccato"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:45
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:50
 msgid "NVDA QR Kit — Decoded QR Result"
 msgstr "NVDA QR Kit — Risultato QR decodificato"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:59
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:64
 msgid ""
 "Source: {source} ({width} x {height} px) — {count} QR code(s) found in {ms} "
 "ms."
@@ -524,79 +525,80 @@ msgstr ""
 "Origine: {source} ({width} × {height} px) — Codici QR trovati: {count} (in "
 "{ms} ms)."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:75
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:80
 msgid "Detected &QR codes:"
 msgstr "Codici &QR rilevati:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:81
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:86
 msgid "#"
 msgstr "N."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:85
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:281
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:90
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:287
 msgid "Summary"
 msgstr "Riepilogo"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:87
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:92
 msgid "Position"
 msgstr "Posizione"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:89
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:738
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:94
 msgid "Security"
 msgstr "Sicurezza"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:120
 msgid "Show &hidden secret on screen"
 msgstr "Mostra segreto &nascosto sullo schermo"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:117
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:124
 msgid "Copy &key/secret"
 msgstr "Copia c&hiave/segreto"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:135
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:65
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:285
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:142
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:291
 msgid "&Copy content"
 msgstr "&Copia contenuto"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:141
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:223
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:148
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:232
 msgid "&Open in browser..."
 msgstr "&Apri nel browser..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:146
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:153
 msgid "Save to fa&vorites..."
 msgstr "Sal&va nei preferiti..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:254
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:263
 msgid "QR content copied to clipboard."
 msgstr "Contenuto QR copiato negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:257
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:266
 msgid "Could not copy to clipboard."
 msgstr "Impossibile copiare negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:302
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:311
 msgid "Confirm opening web link"
 msgstr "Conferma apertura collegamento web"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:227
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:236
 msgid "Opening blocked for security"
 msgstr "Apertura bloccata per sicurezza"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:232
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:241
 msgid "Copy &Pix Copy and Paste"
 msgstr "Copia &Pix Copia e Incolla"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:274
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:283
 msgid "Pix Copy and Paste code copied to clipboard."
 msgstr "Codice Pix Copia e Incolla copiato negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:281
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:290
 msgid "Opening this link is blocked for security."
 msgstr "L'apertura di questo collegamento è bloccata per motivi di sicurezza."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:287
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:296
 msgid ""
 "Open this web link in your default browser?\n"
 "\n"
@@ -610,268 +612,270 @@ msgstr ""
 "Dominio di destinazione: {domain}\n"
 "Collegamento completo: {url}{warnings}"
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:313
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:322
 msgid "Opening link in browser."
 msgstr "Apertura del collegamento nel browser."
 
-#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:316
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:325
 msgid "Could not open link in browser."
 msgstr "Impossibile aprire il collegamento nel browser."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:43
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:49
 msgid "Saved &favorites:"
 msgstr "Pre&feriti salvati:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:49
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:838
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:872
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:55
 msgid "Name"
 msgstr "Nome"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:53
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:59
 msgid "ECC"
 msgstr "ECC"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:55
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:61
 msgid "Preset"
 msgstr "Preimpostazione"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:57
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:63
 msgid "Created"
 msgstr "Creato"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:150
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:156
 msgid "New name for favorite:"
 msgstr "Nuovo nome per il preferito:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:150
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:156
 msgid "Rename favorite"
 msgstr "Rinomina preferito"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:171
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:177
 msgid "Confirm delete"
 msgstr "Conferma eliminazione"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:269
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:275
 msgid "Recent QR &history:"
 msgstr "Crono&logia QR recente:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:275
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:281
 msgid "Timestamp"
 msgstr "Data e ora"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:277
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:283
 msgid "Action"
 msgstr "Azione"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:359
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:371
 msgid "History item removed."
 msgstr "Voce della cronologia rimossa."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:365
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:377
 msgid "Permanently delete all saved QR history?"
 msgstr "Eliminare definitivamente tutta la cronologia QR salvata?"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:366
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:378
 msgid "Confirm clear history"
 msgstr "Conferma cancellazione cronologia"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:31
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:37
 msgid "NVDA QR Kit — Favorites"
 msgstr "NVDA QR Kit — Preferiti"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:61
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:222
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:67
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:227
 msgid "&Generate QR"
 msgstr "&Genera QR"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:68
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:74
 msgid "&Rename..."
 msgstr "&Rinomina..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:71
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:77
 msgid "&Delete"
 msgstr "&Elimina"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:74
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:80
 msgid "E&xport JSON..."
 msgstr "Es&porta JSON..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:77
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:83
 msgid "&Import JSON..."
 msgstr "&Importa JSON..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:143
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:149
 msgid "Favorite content copied to clipboard."
 msgstr "Contenuto del preferito copiato negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:183
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:189
 msgid "Favorite deleted."
 msgstr "Preferito eliminato."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:191
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:197
 msgid "Export favorites backup"
 msgstr "Esporta backup dei preferiti"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:210
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:216
 msgid "Import favorites backup"
 msgstr "Importa backup dei preferiti"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:257
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:263
 msgid "NVDA QR Kit — History"
 msgstr "NVDA QR Kit — Cronologia"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:289
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:295
 msgid "&Regenerate QR"
 msgstr "&Rigenera QR"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:292
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:298
 msgid "&Delete item"
 msgstr "&Elimina voce"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:295
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:301
 msgid "C&lear all history"
 msgstr "S&vuota tutta la cronologia"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:343
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:355
 msgid "History content copied to clipboard."
 msgstr "Contenuto della cronologia copiato negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:378
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:390
 msgid "All QR history cleared."
 msgstr "Tutta la cronologia QR è stata cancellata."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:170
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:176
 msgid "Delete favorite '{name}'?"
 msgstr "Eliminare il preferito «{name}»?"
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:161
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:167
 msgid "Favorite renamed to '{name}'."
 msgstr "Preferito rinominato in «{name}»."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:200
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:206
 msgid "Exported {count} favorite(s)."
 msgstr "Preferiti esportati: {count}."
 
-#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:220
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:226
 msgid "Imported {count} favorite(s)."
 msgstr "Preferiti importati: {count}."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:118
 msgid "Free text"
 msgstr "Testo libero"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:115
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:120
 msgid "Web link (URL)"
 msgstr "Collegamento web (URL)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:117
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:122
 msgid "Wi-Fi network"
 msgstr "Rete Wi-Fi"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:119
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:124
 msgid "Pix static (BR Code)"
 msgstr "Pix statico (BR Code)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:121
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:126
 msgid "Contact (vCard 3.0)"
 msgstr "Contatto (vCard 3.0)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:123
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:128
 msgid "Location (Geo)"
 msgstr "Posizione (Geo)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:125
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:130
 msgid "Email (mailto)"
 msgstr "Email (mailto)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:127
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:132
 msgid "Phone number (tel)"
 msgstr "Numero di telefono (tel)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:129
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:134
 msgid "SMS message"
 msgstr "Messaggio SMS"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:136
 msgid "Calendar event (iCalendar)"
 msgstr "Evento di calendario (iCalendar)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:135
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:140
 msgid "Content &type:"
 msgstr "&Tipo di contenuto:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:171
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:176
 msgid "&Content:"
 msgstr "&Contenuto:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:188
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:193
 msgid "Appearance preset"
 msgstr "Preimpostazione aspetto"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:237
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:242
 msgid "Generated image summary"
 msgstr "Riepilogo immagine generata"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:299
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:304
 msgid "Error correction level:"
 msgstr "Livello di correzione degli errori:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:311
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:316
 msgid "Scale (pixels per module):"
 msgstr "Scala (pixel per modulo):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:319
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:324
 msgid "Quiet zone (modules, recommended 4+):"
 msgstr "Zona di margine (moduli, consigliato 4+):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:328
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:333
 msgid "QR version:"
 msgstr "Versione QR:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:345
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:350
 msgid "Module color (hex)"
 msgstr "Colore dei moduli (hex)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:351
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:356
 msgid "Background color (hex)"
 msgstr "Colore di sfondo (hex)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:363
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:368
 msgid "Module shape:"
 msgstr "Forma dei moduli:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:381
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:386
 msgid "Corner eye style:"
 msgstr "Stile degli occhi agli angoli:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:399
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:404
 msgid "Central logo file path"
 msgstr "Percorso file del logo centrale"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:413
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:418
 msgid "Logo coverage percentage (8 to 22%, ECC H enforced):"
 msgstr "Percentuale di copertura del logo (da 8 a 22%, ECC H obbligatorio):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:718
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:724
 msgid "Enter a name for this custom preset:"
 msgstr "Inserisci un nome per questa preimpostazione personalizzata:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:718
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:724
 msgid "Save custom preset"
 msgstr "Salva preimpostazione personalizzata"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:943
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:949
 msgid "Copy Unicode half-block text to clipboard"
 msgstr "Copia testo Unicode a mezzi blocchi negli appunti"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:944
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:950
 msgid "Copy Unicode Braille pattern (U+2800-U+28FF) to clipboard"
 msgstr "Copia pattern Braille Unicode (U+2800-U+28FF) negli appunti"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:945
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:951
 msgid "Save Unicode text / Braille to .txt file..."
 msgstr "Salva testo Unicode / Braille in file .txt..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:949
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:955
 msgid ""
 "Choose tactile or text export format. Note: Unicode Braille is intended for "
 "tactile exploration or embossing; a single-line Braille display shows one "
@@ -882,235 +886,235 @@ msgstr ""
 "display Braille a riga singola mostra una sola riga alla volta e non "
 "sostituisce un'immagine PNG/SVG per le fotocamere degli smartphone."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:954
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:960
 msgid "Export text or Braille QR"
 msgstr "Esporta QR come testo o Braille"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:998
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1004
 msgid "Add to favorites"
 msgstr "Aggiungi ai preferiti"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:83
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:88
 msgid "NVDA QR Kit — Generate QR Code"
 msgstr "NVDA QR Kit — Genera codice QR"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:152
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:157
 msgid "Fill from se&lection"
 msgstr "Compila dalla se&lezione"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:156
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:161
 msgid "Fill from clipb&oard"
 msgstr "Compila &dagli appunti"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:160
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:165
 msgid "Fill from &navigator object"
 msgstr "Compila dall'oggetto &navigatore"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:186
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:191
 msgid "Appearance &preset:"
 msgstr "&Preimpostazione aspetto:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:196
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:201
 msgid "Save c&ustom preset..."
 msgstr "Salva preimp&ostazione personalizzata..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:206
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:211
 msgid "&Advanced appearance and error options..."
 msgstr "Opzioni &avanzate di aspetto ed errori..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:248
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:253
 msgid "Copy &image"
 msgstr "Copia &immagine"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:251
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:256
 msgid "Save PNG &file..."
 msgstr "Sal&va file PNG..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:254
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:259
 msgid "Save &SVG..."
 msgstr "Salva &SVG..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:257
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:262
 msgid "Export text / &Braille..."
 msgstr "Esporta testo / &Braille..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:260
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:265
 msgid "Add to fa&vorites..."
 msgstr "Aggiungi ai pre&feriti..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:404
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:409
 msgid "Clear"
 msgstr "Pulisci"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:456
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:461
 msgid "Wi-Fi network name (SSID):"
 msgstr "Nome rete Wi-Fi (SSID):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:459
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:464
 msgid "Security:"
 msgstr "Sicurezza:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:466
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:471
 msgid "Password:"
 msgstr "Password:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:531
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:536
 msgid "Build content from &wizard fields"
 msgstr "G&enera contenuto dai campi guidati"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:617
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:622
 msgid "Structured QR content built and verified."
 msgstr "Contenuto QR strutturato generato e verificato."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:692
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:698
 msgid "Advanced options shown."
 msgstr "Opzioni avanzate mostrate."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:696
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:702
 msgid "Advanced options hidden."
 msgstr "Opzioni avanzate nascoste."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:704
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:710
 msgid "Select central logo image (PNG, JPEG, BMP, or WebP)"
 msgstr "Seleziona immagine per il logo centrale (PNG, JPEG, BMP o WebP)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:767
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:773
 msgid "Please enter or fill some content before generating a QR code."
 msgstr "Inserisci o compila un contenuto prima di generare un codice QR."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:889
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:895
 msgid "QR image copied to clipboard."
 msgstr "Immagine QR copiata negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:892
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:898
 msgid "Could not copy QR image to clipboard."
 msgstr "Impossibile copiare l'immagine QR negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:900
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:906
 msgid "Save QR Code as PNG"
 msgstr "Salva codice QR come PNG"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:922
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:928
 msgid "Save QR Code as SVG"
 msgstr "Salva codice QR come SVG"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:967
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:973
 msgid "Unicode text QR copied to clipboard."
 msgstr "QR in testo Unicode copiato negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:154
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:159
 msgid "Selection"
 msgstr "Selezione"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:158
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:163
 msgid "Clipboard"
 msgstr "Appunti"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:162
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:167
 msgid "Navigator object"
 msgstr "Oggetto navigatore"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:231
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:236
 msgid "Generated image su&mmary:"
 msgstr "&Riepilogo immagine generata:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:336
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:341
 msgid "Use explicit UTF-8 ECI encoding for international text"
 msgstr "Usa codifica UTF-8 ECI esplicita per testo internazionale"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:343
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:348
 msgid "Module color (hex):"
 msgstr "Colore dei moduli (hex):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:349
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:354
 msgid "Background color (hex):"
 msgstr "Colore di sfondo (hex):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:367
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:372
 msgid "Square (standard)"
 msgstr "Quadrato (standard)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:369
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:387
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:374
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:392
 msgid "Rounded"
 msgstr "Arrotondato"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:371
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:376
 msgid "Dots / Circles"
 msgstr "Punti / Cerchi"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:373
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:378
 msgid "Diamonds"
 msgstr "Rombi"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:385
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:390
 msgid "Square"
 msgstr "Quadrato"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:389
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:394
 msgid "Circular"
 msgstr "Circolare"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:397
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:402
 msgid "Central logo (PNG/JPG/BMP/WebP):"
 msgstr "Logo centrale (PNG/JPG/BMP/WebP):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:433
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:438
 msgid "Content type set to {mode}."
 msgstr "Tipo di contenuto impostato su {mode}."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:472
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:477
 msgid "Pix key (CPF, CNPJ, email, +55 phone, or UUID):"
 msgstr "Chiave Pix (CPF, CNPJ, email, telefono +55 o UUID):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:474
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:479
 msgid "Recipient name (max 25 ASCII chars):"
 msgstr "Nome beneficiario (max 25 caratteri ASCII):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:476
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:481
 msgid "City (max 15 ASCII chars):"
 msgstr "Città (max 15 caratteri ASCII):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:478
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:483
 msgid "Amount in BRL (optional, e.g. 24.50):"
 msgstr "Importo in BRL (facoltativo, es. 24.50):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:480
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:485
 msgid "Transaction ID / TxID (optional, default ***):"
 msgstr "ID transazione / TxID (facoltativo, predefinito ***):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:482
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:528
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:487
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:533
 msgid "Description (optional):"
 msgstr "Descrizione (facoltativa):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:627
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:632
 msgid "Filled content from {source} ({count} characters)."
 msgstr "Contenuto compilato (origine: {source}, {count} caratteri)."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:641
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:646
 msgid "{used} of {limit} bytes available at error correction level {ecc}"
 msgstr ""
 "{used} di {limit} byte disponibili con livello di correzione degli errori "
 "{ecc}"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:650
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:655
 msgid "Contrast ratio: {ratio:.2f}:1 ({rating})"
 msgstr "Rapporto di contrasto: {ratio:.2f}:1 ({rating})"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:655
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:661
 msgid "inverted polarity"
 msgstr "polarità invertita"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:659
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:665
 msgid "Enter valid hex colors such as #000000 and #FFFFFF."
 msgstr "Inserisci colori esadecimali validi come #000000 e #FFFFFF."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:745
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:751
 msgid "Custom preset '{name}' saved."
 msgstr "Preimpostazione personalizzata «{name}» salvata."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:833
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:839
 msgid ""
 "Warning: generated QR failed local readability verification. Reduce logo "
 "size or improve contrast before sharing."
@@ -1118,96 +1122,97 @@ msgstr ""
 "Avviso: il QR generato non ha superato la verifica locale di leggibilità. "
 "Riduci le dimensioni del logo o migliora il contrasto prima di condividerlo."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:909
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:915
 msgid "PNG file saved."
 msgstr "File PNG salvato."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:912
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:918
 msgid "Could not save PNG file."
 msgstr "Impossibile salvare il file PNG."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:931
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:937
 msgid "SVG vector file saved."
 msgstr "File vettoriale SVG salvato."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:934
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:940
 msgid "Could not save SVG file."
 msgstr "Impossibile salvare il file SVG."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:971
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:977
 msgid "Unicode Braille QR copied to clipboard."
 msgstr "QR in Braille Unicode copiato negli appunti."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:330
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:335
 msgid "Auto"
 msgstr "Automatico"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:468
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:739
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:473
 msgid "Hidden network"
 msgstr "Rete nascosta"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:485
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:490
 msgid "Full name:"
 msgstr "Nome completo:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:487
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:515
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:492
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:520
 msgid "Phone number:"
 msgstr "Numero di telefono:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:489
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:494
 msgid "Email address:"
 msgstr "Indirizzo email:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:491
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:496
 msgid "Company / Organization:"
 msgstr "Azienda / Organizzazione:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:493
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:498
 msgid "Website URL:"
 msgstr "URL del sito web:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:495
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:500
 msgid "Note:"
 msgstr "Nota:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:683
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:689
 msgid "Preset applied: {name}. {desc}"
 msgstr "Preimpostazione applicata: {name}. {desc}"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:871
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:877
 msgid "Generating and verifying QR code..."
 msgstr "Generazione e verifica del codice QR in corso..."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:498
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:503
 msgid "Latitude (e.g. -22.9068):"
 msgstr "Latitudine (es. -22.9068):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:500
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:505
 msgid "Longitude (e.g. -43.1729):"
 msgstr "Longitudine (es. -43.1729):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:502
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:507
 msgid "Place label (optional):"
 msgstr "Etichetta luogo (facoltativa):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:975
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:981
 msgid "Save text and Braille QR"
 msgstr "Salva QR in testo e Braille"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:505
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:510
 msgid "Recipient email address:"
 msgstr "Indirizzo email destinatario:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:507
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:512
 msgid "Subject (optional):"
 msgstr "Oggetto (facoltativo):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:509
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:514
 msgid "Message body (optional):"
 msgstr "Corpo del messaggio (facoltativo):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:842
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:848
 msgid ""
 "QR generated with low contrast warning ({ratio:.1f} to 1). Scanners may "
 "fail."
@@ -1215,7 +1220,7 @@ msgstr ""
 "QR generato con avviso di basso contrasto ({ratio:.1f} a 1). I lettori "
 "potrebbero non riconoscerlo."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:850
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:856
 msgid ""
 "QR generated and verified. Version {ver}, {w} by {h} pixels, contrast "
 "{ratio:.1f} to 1."
@@ -1223,47 +1228,47 @@ msgstr ""
 "QR generato e verificato. Versione {ver}, {w} per {h} pixel, contrasto "
 "{ratio:.1f} a 1."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:990
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:996
 msgid "Text and Braille QR file saved."
 msgstr "File QR in testo e Braille salvato."
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:512
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:517
 msgid "Telephone number (e.g. +5521999999999):"
 msgstr "Numero di telefono (es. +5521999999999):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:517
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:522
 msgid "SMS message text:"
 msgstr "Testo del messaggio SMS:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:520
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:525
 msgid "Event title:"
 msgstr "Titolo evento:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:522
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:527
 msgid "Start date/time (YYYYMMDD or YYYYMMDDTHHMMSS):"
 msgstr "Data/ora inizio (AAAAMMGG o AAAAMMGGTHHMMSS):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:524
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:529
 msgid "End date/time (optional):"
 msgstr "Data/ora fine (facoltativa):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:526
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:531
 msgid "Location (optional):"
 msgstr "Luogo (facoltativo):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:61
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:66
 msgid "Read QR from c&lipboard — image detected (L)"
 msgstr "&Leggi QR dagli appunti — immagine rilevata (L)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:64
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:69
 msgid "Read QR from c&lipboard (L)"
 msgstr "&Leggi QR dagli appunti (L)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:38
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:43
 msgid "NVDA QR Kit — Hub"
 msgstr "NVDA QR Kit — Hub"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:52
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:57
 msgid ""
 "Choose an action below, press its shortcut letter directly, press Ctrl+V to "
 "read a QR code from the clipboard, or press F1 for the manual."
@@ -1272,94 +1277,94 @@ msgstr ""
 " rapida, premi Ctrl+V per leggere un codice QR dagli appunti oppure premi F1"
 " per il manuale."
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:68
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:73
 msgid "&Generate QR... (G)"
 msgstr "&Genera QR... (G)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:70
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:75
 msgid "Read QR from &file... (F)"
 msgstr "Leggi QR da &file... (F)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:73
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:78
 msgid "Scan previous &window (W)"
 msgstr "Scansiona finestra precedente (&W)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:75
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:80
 msgid "Scan entire &screen (S)"
 msgstr "&Scansiona intero schermo (S)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:77
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:82
 msgid "Scan navigator &object (O)"
 msgstr "Scansiona &oggetto navigatore (O)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:79
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:84
 msgid "&Batch scan folder or files... (B)"
 msgstr "Scansione &batch di cartella o file... (B)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:81
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:86
 msgid "&Compare two QRs... (C)"
 msgstr "&Confronta due codici QR... (C)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:83
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:88
 msgid "Fa&vorites... (V)"
 msgstr "Preferiti... (&V)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:113
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:118
 msgid "Clos&e (Esc)"
 msgstr "Chi&udi (Esc)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:87
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:92
 msgid "&History... (H)"
 msgstr "Cronologia... (&H)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:92
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:97
 msgid "&Repeat last result (R)"
 msgstr "&Ripeti ultimo risultato (R)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:94
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:99
 msgid "&Preferences... (P)"
 msgstr "&Preferenze... (P)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:32
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:37
 msgid "Default &error correction level:"
 msgstr "Livello di correzione degli &errori predefinito:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:53
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:58
 msgid "Default module &scale (pixels per module):"
 msgstr "&Scala modulo predefinita (pixel per modulo):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:62
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:67
 msgid "Default &quiet zone (modules, ISO minimum 4):"
 msgstr "&Zona di margine predefinita (moduli, minimo ISO 4):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:72
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:77
 msgid "Default appearance &preset:"
 msgstr "&Preimpostazione aspetto predefinita:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:99
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:104
 msgid "&Maximum image file size to decode (MB):"
 msgstr "Dimensione &massima del file immagine da decodificare (MB):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:108
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:113
 msgid ""
 "Auto-clear copied se&crets from clipboard after (seconds, 0 to disable):"
 msgstr ""
 "Cancella automaticamente i segreti &copiati dagli appunti dopo (secondi, 0 "
 "per disattivare):"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:138
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:143
 msgid "Maximum history &items to keep:"
 msgstr "Numero massimo di &voci della cronologia da conservare:"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:163
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:168
 msgid "Saved QR history deleted."
 msgstr "Cronologia QR salvata eliminata."
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:166
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:171
 msgid "No saved QR history file was found."
 msgstr "Nessun file di cronologia QR salvato trovato."
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:194
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:199
 msgid ""
 "You disabled QR history, but an existing history file is still on disk. Do "
 "you want to delete it permanently now?"
@@ -1367,35 +1372,35 @@ msgstr ""
 "Hai disattivato la cronologia QR, ma sul disco è ancora presente un file di "
 "cronologia. Vuoi eliminarlo definitivamente ora?"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:198
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:203
 msgid "Delete existing QR history?"
 msgstr "Eliminare la cronologia QR esistente?"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:36
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:41
 msgid "L — Low (7% recovery)"
 msgstr "L — Basso (7% di recupero)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:38
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:43
 msgid "M — Medium (15% recovery, recommended)"
 msgstr "M — Medio (15% di recupero, consigliato)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:40
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:45
 msgid "Q — Quartile (25% recovery)"
 msgstr "Q — Quartile (25% di recupero)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:42
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:47
 msgid "H — High (30% recovery, best for logos)"
 msgstr "H — Alto (30% di recupero, ideale per i loghi)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:86
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:91
 msgid "&Automatically verify generated QR codes locally"
 msgstr "Verifica &automaticamente in locale i codici QR generati"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:93
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:98
 msgid "Play subtle progress &tones"
 msgstr "Riproduci &toni discreti di avanzamento"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:119
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:124
 msgid ""
 "Use &layered Q-key command mode on NVDA+Control+Shift+Q (instead of opening "
 "the Hub immediately)"
@@ -1403,17 +1408,17 @@ msgstr ""
 "Usa modalità comandi a livelli con tasto &Q su NVDA+Control+Shift+Q (invece "
 "di aprire subito l'Hub)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:131
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:136
 msgid "Enable local QR &history (off by default for privacy)"
 msgstr ""
 "Abilita crono&logia QR locale (disattivata per impostazione predefinita per "
 "la privacy)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:149
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:154
 msgid "E&xclude sensitive codes (Wi-Fi passwords, 2FA) from history"
 msgstr "Escl&udi dalla cronologia i codici sensibili (password Wi-Fi, 2FA)"
 
-#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:156
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:161
 msgid "Clear sa&ved history now"
 msgstr "Cancella &ora la cronologia salvata"
 
@@ -1460,3 +1465,1205 @@ msgstr ""
 "- Decodifica offline affidabile da file, immagini/file negli appunti, trascinamento, finestra attiva (compatibile con Oscuramento schermo), schermo, oggetto navigatore e cartelle in batch (esportazione TXT/CSV/JSON).\n"
 "- Sicurezza rigorosa: lista consentita URL fail-closed, avvisi su punycode/omografi/abbreviatori di link, convalida offline Pix EMV+CRC16, mascheramento segreti Wi-Fi/2FA, cancellazione temporizzata degli appunti, log sanitizzati e cronologia opzionale.\n"
 "- Strumento di confronto QR, preferiti con backup JSON portatile e localizzazione completa in 17 lingue."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:610
+msgid "clipboard"
+msgstr "appunti"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:91
+msgid "excellent"
+msgstr "eccellente"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:92
+msgid "good"
+msgstr "buono"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:93
+msgid "low"
+msgstr "basso"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:94
+msgid "poor"
+msgstr "scarso"
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:37
+msgid "Color value cannot be empty."
+msgstr "Il valore del colore non può essere vuoto."
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:138
+msgid ""
+"Inverted polarity detected (light modules on dark background). Some older "
+"camera scanners require dark modules on a light background."
+msgstr ""
+"Rilevata polarità invertita (moduli chiari su sfondo scuro). Alcuni lettori "
+"con fotocamera più datati richiedono moduli scuri su sfondo chiaro."
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:49
+msgid "Invalid color '{value}'. Expected hex format such as #000000."
+msgstr ""
+"Colore non valido «{value}». È atteso un formato esadecimale come #000000."
+
+#: addon/globalPlugins/nvdaQrKit/core/contrast.py:132
+msgid ""
+"Low contrast ratio ({ratio:.2f}:1). Recommended minimum is 4.5:1 for "
+"reliable scanning."
+msgstr ""
+"Rapporto di contrasto basso ({ratio:.2f}:1). Per una scansione affidabile il"
+" minimo consigliato è 4,5:1."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:74
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:98
+msgid "Center"
+msgstr "Centro"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:94
+msgid "Top-left"
+msgstr "In alto a sinistra"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:95
+msgid "Top-center"
+msgstr "In alto al centro"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:96
+msgid "Top-right"
+msgstr "In alto a destra"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:97
+msgid "Middle-left"
+msgstr "Al centro a sinistra"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:99
+msgid "Middle-right"
+msgstr "Al centro a destra"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:100
+msgid "Bottom-left"
+msgstr "In basso a sinistra"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:101
+msgid "Bottom-center"
+msgstr "In basso al centro"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:102
+msgid "Bottom-right"
+msgstr "In basso a destra"
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:136
+msgid "SVG vector files cannot be decoded directly as raster images."
+msgstr ""
+"I file vettoriali SVG non possono essere decodificati direttamente come "
+"immagini raster."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:139
+msgid "Unsupported or corrupted image file format."
+msgstr "Formato di file immagine non supportato o danneggiato."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:426
+msgid "Operation cancelled."
+msgstr "Operazione annullata."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:45
+msgid "Pillow image library is not available; image decoding cannot run."
+msgstr ""
+"La libreria di immagini Pillow non è disponibile; impossibile eseguire la "
+"decodifica delle immagini."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:56
+msgid ""
+"zxing-cpp native decoder is not available on this system. QR generation via "
+"Segno remains fully operational."
+msgstr ""
+"Il decodificatore nativo zxing-cpp non è disponibile su questo sistema. La "
+"generazione di codici QR tramite Segno rimane pienamente operativa."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:131
+msgid "Unsupported image input type."
+msgstr "Tipo di input immagine non supportato."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:124
+msgid "Image data is empty."
+msgstr "I dati dell'immagine sono vuoti."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:158
+msgid ""
+"Image rejected by decompression-bomb protection (dimensions too large)."
+msgstr ""
+"Immagine rifiutata dalla protezione contro le bombe di decompressione "
+"(dimensioni troppo grandi)."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:128
+msgid "Image data exceeds the {max_mb} MB safety limit."
+msgstr "I dati dell'immagine superano il limite di sicurezza di {max_mb} MB."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:151
+msgid ""
+"Image dimensions ({width}x{height}) exceed the safe {max_pixels}-pixel "
+"limit."
+msgstr ""
+"Le dimensioni dell'immagine ({width}×{height}) superano il limite di "
+"sicurezza di {max_pixels} pixel."
+
+#: addon/globalPlugins/nvdaQrKit/core/decoder.py:164
+msgid "Could not read image data: {error}"
+msgstr "Impossibile leggere i dati dell'immagine: {error}"
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:64
+msgid "Cannot generate a QR Code from empty text."
+msgstr "Impossibile generare un codice QR da un testo vuoto."
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:70
+msgid "Scale must be between 1 and 64 pixels per module."
+msgstr "La scala deve essere compresa tra 1 e 64 pixel per modulo."
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:72
+msgid "Quiet zone must be between 0 and 32 modules."
+msgstr "La zona di margine deve essere compresa tra 0 e 32 moduli."
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:74
+msgid "Fixed QR version must be between 1 and 40."
+msgstr "La versione QR fissa deve essere compresa tra 1 e 40."
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:37
+msgid "The Segno QR generation library is not available in vendor/."
+msgstr "La libreria di generazione QR Segno non è disponibile in vendor/."
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:68
+msgid "Invalid error correction level: {ecc}"
+msgstr "Livello di correzione degli errori non valido: {ecc}"
+
+#: addon/globalPlugins/nvdaQrKit/core/generator.py:96
+msgid "Failed to encode QR matrix: {error}"
+msgstr "Impossibile codificare la matrice QR: {error}"
+
+#: addon/globalPlugins/nvdaQrKit/core/models.py:51
+msgid ""
+"Content ({byte_length} bytes) does not fit in fixed QR version {version} at "
+"error correction level {ecc}. Choose Auto version or a higher version."
+msgstr ""
+"Il contenuto ({byte_length} byte) non rientra nella versione QR fissa "
+"{version} con livello di correzione degli errori {ecc}. Scegli la versione "
+"Automatico o una versione superiore."
+
+#: addon/globalPlugins/nvdaQrKit/core/models.py:57
+msgid ""
+"Content is {byte_length} bytes, exceeding the {max_bytes}-byte limit for "
+"error correction level {ecc} by {excess} bytes."
+msgstr ""
+"Il contenuto è di {byte_length} byte e supera di {excess} byte il limite di "
+"{max_bytes} byte per il livello di correzione degli errori {ecc}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:259
+msgid ""
+"Invalid Pix key format. Expected a valid CPF (11 digits), CNPJ (14 digits), "
+"email address, E.164 phone (+5511999999999), or UUID."
+msgstr ""
+"Formato della chiave Pix non valido. È richiesto un CPF (11 cifre), un CNPJ "
+"(14 cifre), un indirizzo email, un numero di telefono E.164 (+5511999999999)"
+" o un UUID valido."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:640
+msgid "URL"
+msgstr "URL"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:641
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:642
+msgid "Pix"
+msgstr "Pix"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:643
+msgid "vCard"
+msgstr "vCard"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:644
+msgid "MECARD"
+msgstr "MECARD"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:645
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:916
+msgid "Location"
+msgstr "Posizione"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:646
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:883
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:852
+msgid "Email"
+msgstr "Email"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:647
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:881
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:850
+msgid "Phone"
+msgstr "Telefono"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:648
+msgid "SMS"
+msgstr "SMS"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:649
+msgid "Calendar event"
+msgstr "Evento di calendario"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:650
+msgid "2FA (OTPAuth)"
+msgstr "2FA (OTPAuth)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:651
+msgid "Plain text"
+msgstr "Testo semplice"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:699
+msgid "Secret"
+msgstr "Segreto"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:735
+msgid "Password"
+msgstr "Password"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:837
+msgid "Full name"
+msgstr "Nome completo"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:903
+msgid "Title"
+msgstr "Titolo"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:974
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:958
+msgid "Address"
+msgstr "Indirizzo"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:121
+msgid "Missing or invalid EMV Payload Format Indicator (tag 00 != '01')."
+msgstr ""
+"Indicatore di formato del payload EMV mancante o non valido (tag 00 != "
+"'01')."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:139
+msgid "Missing or malformed trailing CRC16 tag (6304)."
+msgstr "Tag finale CRC16 (6304) mancante o non valido."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:160
+msgid ""
+"Pix GUI identifier (br.gov.bcb.pix) not found in merchant account info."
+msgstr ""
+"Identificatore GUI Pix (br.gov.bcb.pix) non trovato nelle informazioni "
+"dell'account esercente."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:177
+msgid "Merchant name (tag 59) is missing."
+msgstr "Il nome dell'esercente (tag 59) è mancante."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:179
+msgid "Merchant city (tag 60) is missing."
+msgstr "La città dell'esercente (tag 60) è mancante."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:243
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:280
+msgid "Pix key cannot be empty."
+msgstr "La chiave Pix non può essere vuota."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:245
+msgid "Pix key exceeds the 77-character BACEN limit."
+msgstr "La chiave Pix supera il limite BACEN di 77 caratteri."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:285
+msgid "Merchant name cannot be empty."
+msgstr "Il nome dell'esercente non può essere vuoto."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:287
+msgid "Merchant city cannot be empty."
+msgstr "La città dell'esercente non può essere vuota."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:300
+msgid "Pix key and description exceed EMV tag 26 length limit."
+msgstr ""
+"La chiave Pix e la descrizione superano il limite di lunghezza del tag EMV "
+"26."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:373
+msgid "Wi-Fi network name (SSID) cannot be empty."
+msgstr "Il nome della rete Wi-Fi (SSID) non può essere vuoto."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:385
+msgid "Password is required for WPA/WEP Wi-Fi networks."
+msgstr "La password è obbligatoria per le reti Wi-Fi WPA/WEP."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:455
+msgid "Full name is required for a vCard."
+msgstr "Il nome completo è obbligatorio per una vCard."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:498
+msgid ""
+"Latitude must be between -90 and 90, and longitude between -180 and 180."
+msgstr ""
+"La latitudine deve essere compresa tra -90 e 90 e la longitudine tra -180 e "
+"180."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:512
+msgid "Please enter a valid email address."
+msgstr "Inserisci un indirizzo email valido."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:537
+msgid "Please enter a valid telephone number."
+msgstr "Inserisci un numero di telefono valido."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:546
+msgid "Please enter a valid SMS phone number."
+msgstr "Inserisci un numero di telefono SMS valido."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:562
+msgid "Event title cannot be empty."
+msgstr "Il titolo dell'evento non può essere vuoto."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:567
+msgid ""
+"Start date/time must use format YYYYMMDD or YYYYMMDDTHHMMSS (optional "
+"trailing Z)."
+msgstr ""
+"La data/ora di inizio deve usare il formato YYYYMMDD o YYYYMMDDTHHMMSS (Z "
+"finale facoltativa)."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:702
+msgid "Issuer"
+msgstr "Emittente"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:703
+msgid "Account"
+msgstr "Account"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:704
+msgid "Algorithm"
+msgstr "Algoritmo"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:705
+msgid "Digits"
+msgstr "Cifre"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:706
+msgid "Period/Counter"
+msgstr "Periodo/Contatore"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:707
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:740
+msgid "Hidden for security (use Show or Copy secret)"
+msgstr "Nascosto per sicurezza (usa Mostra o Copia segreto)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:710
+msgid "2FA account"
+msgstr "account 2FA"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:729
+msgid "(unnamed)"
+msgstr "(senza nome)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:731
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:466
+msgid "Open (no password)"
+msgstr "Aperta (senza password)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:737
+msgid "Network (SSID)"
+msgstr "Rete (SSID)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:769
+msgid "Valid EMV structure, CRC16 verified"
+msgstr "Struttura EMV valida, CRC16 verificato"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:771
+msgid "INVALID EMV/CRC16 structure"
+msgstr "Struttura EMV/CRC16 NON VALIDA"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:773
+msgid "Dynamic"
+msgstr "Dinamico"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:773
+msgid "Static"
+msgstr "Statico"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:777
+msgid "No fixed amount"
+msgstr "Nessun importo fisso"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:780
+msgid "Validation"
+msgstr "Convalida"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:781
+msgid "Pix type"
+msgstr "Tipo Pix"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:782
+msgid "Recipient"
+msgstr "Beneficiario"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:783
+msgid "City"
+msgstr "Città"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:784
+msgid "Amount"
+msgstr "Importo"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:785
+msgid "Currency"
+msgstr "Valuta"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:786
+msgid "Pix key"
+msgstr "Chiave Pix"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:787
+msgid "TxID"
+msgstr "TxID"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:793
+msgid "CRC16"
+msgstr "CRC16"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:859
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:890
+msgid "contact"
+msgstr "contatto"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:919
+msgid "calendar event"
+msgstr "evento di calendario"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:937
+msgid "Latitude"
+msgstr "Latitudine"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:938
+msgid "Longitude"
+msgstr "Longitudine"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:985
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:818
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1051
+msgid "unknown"
+msgstr "sconosciuto"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1012
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1002
+msgid "Phone number"
+msgstr "Numero di telefono"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1028
+msgid "Scheme"
+msgstr "Schema"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1029
+msgid "Domain"
+msgstr "Dominio"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1030
+msgid "Path"
+msgstr "Percorso"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1138
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:472
+msgid "Warnings:"
+msgstr "Avvisi:"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1257
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1258
+msgid "(absent)"
+msgstr "(assente)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1273
+msgid "Raw payload bytes differ (e.g., whitespace or encoding difference)."
+msgstr ""
+"I byte grezzi del payload differiscono (ad es. spazi o codifica diversi)."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1275
+msgid "Different: {count} difference(s) found between {left} and {right}."
+msgstr "Diversi: rilevate {count} differenze tra {left} e {right}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:317
+msgid "Pix amount must be greater than zero."
+msgstr "L'importo Pix deve essere maggiore di zero."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:495
+msgid "Latitude and longitude must be valid numbers."
+msgstr "Latitudine e longitudine devono essere numeri validi."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:574
+msgid ""
+"End date/time must use format YYYYMMDD or YYYYMMDDTHHMMSS (optional trailing"
+" Z)."
+msgstr ""
+"La data/ora di fine deve usare il formato YYYYMMDD o YYYYMMDDTHHMMSS (Z "
+"finale facoltativa)."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:702
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:703
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:782
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:783
+msgid "(not specified)"
+msgstr "(non specificato)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:739
+msgid "Yes"
+msgstr "Sì"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:739
+msgid "No"
+msgstr "No"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:740
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:787
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1029
+msgid "(none)"
+msgstr "(nessuno)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:786
+msgid "(none — dynamic URL)"
+msgstr "(nessuna — URL dinamico)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:790
+msgid "Dynamic URL"
+msgstr "URL dinamico"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:792
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:918
+msgid "Description"
+msgstr "Descrizione"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:793
+msgid "{actual} (expected {expected})"
+msgstr "{actual} (atteso {expected})"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:941
+msgid "Query"
+msgstr "Ricerca"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:960
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:982
+msgid "Subject"
+msgstr "Oggetto"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:962
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:984
+msgid "Body"
+msgstr "Corpo"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1014
+msgid "Message"
+msgstr "Messaggio"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1028
+msgid "(unknown)"
+msgstr "(sconosciuto)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1033
+msgid "Port"
+msgstr "Porta"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1035
+msgid "Parameters"
+msgstr "Parametri"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1037
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1041
+msgid "Security status"
+msgstr "Stato di sicurezza"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1041
+msgid "HTTPS web link (review domain before opening)"
+msgstr "Collegamento web HTTPS (verifica il dominio prima di aprire)"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1046
+msgid "Raw URL with credentials"
+msgstr "URL grezzo con credenziali"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1094
+msgid "Characters"
+msgstr "Caratteri"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1095
+msgid "UTF-8 bytes"
+msgstr "Byte UTF-8"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1123
+msgid "Type: {kind}"
+msgstr "Tipo: {kind}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1206
+msgid "Query parameters differ."
+msgstr "I parametri della query differiscono."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:315
+msgid "Pix amount must be a valid number."
+msgstr "L'importo Pix deve essere un numero valido."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:721
+msgid "Contains a two-factor authentication secret. Keep it private."
+msgstr ""
+"Contiene un segreto di autenticazione a due fattori. Conservalo in modo "
+"riservato."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:744
+msgid "Wi-Fi network {ssid}, security {security}. Password hidden."
+msgstr "Rete Wi-Fi {ssid}, sicurezza {security}. Password nascosta."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:748
+msgid "Open Wi-Fi network {ssid}."
+msgstr "Rete Wi-Fi aperta {ssid}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:775
+msgid "BRL {amount}"
+msgstr "BRL {amount}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:816
+msgid ""
+"Invalid Pix BR Code (CRC16 or EMV error). Recipient field: {recipient}."
+msgstr ""
+"Codice Pix BR non valido (errore CRC16 o EMV). Campo beneficiario: "
+"{recipient}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1039
+msgid "Security warnings"
+msgstr "Avvisi di sicurezza"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1050
+msgid "Blocked link ({scheme}): opening disabled for security."
+msgstr ""
+"Collegamento bloccato ({scheme}): apertura disabilitata per sicurezza."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1090
+msgid "Plain text ({count} characters): {preview}"
+msgstr "Testo semplice ({count} caratteri): {preview}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1178
+msgid "Content type differs: {left} is {left_kind}, {right} is {right_kind}."
+msgstr ""
+"Il tipo di contenuto differisce: {left} è {left_kind}, {right} è "
+"{right_kind}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1260
+msgid "Field '{field}' differs: '{left}' vs '{right}'."
+msgstr "Il campo «{field}» differisce: «{left}» contro «{right}»."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1268
+msgid "Length differs: {left} vs {right} characters."
+msgstr "La lunghezza differisce: {left} contro {right} caratteri."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:71
+msgid "Truncated TLV header at position {pos}."
+msgstr "Intestazione TLV troncata alla posizione {pos}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:76
+msgid "Non-numeric TLV tag/length at position {pos}."
+msgstr "Tag o lunghezza TLV non numerici alla posizione {pos}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:83
+msgid "Tag {tag} declares length {length} exceeding payload size."
+msgstr ""
+"Il tag {tag} dichiara una lunghezza di {length} che supera la dimensione del"
+" payload."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:134
+msgid "CRC16 checksum mismatch: payload has {actual}, expected {expected}."
+msgstr ""
+"Mancata corrispondenza del checksum CRC16: il payload contiene {actual}, "
+"atteso {expected}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:714
+msgid "2FA authentication code ({otp_type}) for {target}. Secret hidden."
+msgstr ""
+"Codice di autenticazione 2FA ({otp_type}) per {target}. Segreto nascosto."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:758
+msgid "Contains Wi-Fi credentials. Password is hidden by default."
+msgstr ""
+"Contiene credenziali Wi-Fi. La password è nascosta per impostazione "
+"predefinita."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:800
+msgid "Valid Pix ({pix_type}), recipient {recipient}, amount BRL {amount}."
+msgstr ""
+"Pix valido ({pix_type}), beneficiario {recipient}, importo BRL {amount}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:808
+msgid "Valid Pix ({pix_type}), recipient {recipient}, no fixed amount."
+msgstr ""
+"Pix valido ({pix_type}), beneficiario {recipient}, nessun importo fisso."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:863
+msgid "Contact card (vCard): {person}."
+msgstr "Scheda contatto (vCard): {person}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:894
+msgid "Contact card (MECARD): {person}."
+msgstr "Scheda contatto (MECARD): {person}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:912
+msgid "Start"
+msgstr "Inizio"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:923
+msgid "Calendar event: {title}."
+msgstr "Evento di calendario: {title}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:945
+msgid "Geographic coordinates: {lat}, {lon}."
+msgstr "Coordinate geografiche: {lat}, {lon}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:966
+msgid "Email address: {address}."
+msgstr "Indirizzo email: {address}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:989
+msgid "Email message to {address}."
+msgstr "Messaggio email per {address}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1001
+msgid "Telephone number: {number}."
+msgstr "Numero di telefono: {number}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1018
+msgid "SMS to {number}."
+msgstr "SMS a {number}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1055
+msgid "{scheme} link to {domain} with embedded credentials (warning)."
+msgstr ""
+"Collegamento {scheme} verso {domain} con credenziali incorporate (avviso)."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1166
+msgid "Identical: {left} and {right} contain the exact same content ({kind})."
+msgstr ""
+"Identici: {left} e {right} contengono esattamente lo stesso contenuto "
+"({kind})."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1189
+msgid "Scheme differs: {left} vs {right}."
+msgstr "Lo schema differisce: {left} contro {right}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1195
+msgid "Domain differs: {left} vs {right}."
+msgstr "Il dominio differisce: {left} contro {right}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1201
+msgid "Path differs: {left} vs {right}."
+msgstr "Il percorso differisce: {left} contro {right}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1212
+msgid "Pix recipient differs: '{left}' vs '{right}'."
+msgstr "Il beneficiario Pix differisce: «{left}» contro «{right}»."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1218
+msgid "Pix key differs: '{left}' vs '{right}'."
+msgstr "La chiave Pix differisce: «{left}» contro «{right}»."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1224
+msgid "Pix amount differs: '{left}' vs '{right}'."
+msgstr "L'importo Pix differisce: «{left}» contro «{right}»."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1230
+msgid "Pix TxID differs: '{left}' vs '{right}'."
+msgstr "Il TxID Pix differisce: «{left}» contro «{right}»."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1236
+msgid "Pix CRC16 validity differs: {left} vs {right}."
+msgstr "La validità CRC16 Pix differisce: {left} contro {right}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:381
+msgid "Unsupported Wi-Fi security type: {security}"
+msgstr "Tipo di sicurezza Wi-Fi non supportato: {security}"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:914
+msgid "End"
+msgstr "Fine"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1060
+msgid "{scheme} link to {domain} (review security warnings)."
+msgstr ""
+"Collegamento {scheme} verso {domain} (controlla gli avvisi di sicurezza)."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1065
+msgid "{scheme} link to {domain}."
+msgstr "Collegamento {scheme} verso {domain}."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1225
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1225
+msgid "none"
+msgstr "nessuno"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1237
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1238
+msgid "Valid"
+msgstr "Valido"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1237
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1238
+msgid "Invalid"
+msgstr "Non valido"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:1250
+msgid "Sensitive field '{field}' differs ({left} vs {right})."
+msgstr "Il campo sensibile «{field}» differisce ({left} contro {right})."
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:885
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:854
+msgid "Organization"
+msgstr "Organizzazione"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:887
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:856
+msgid "Website"
+msgstr "Sito web"
+
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:889
+#: addon/globalPlugins/nvdaQrKit/core/payloads.py:858
+msgid "Note"
+msgstr "Nota"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:348
+msgid "Local verification was skipped."
+msgstr "La verifica locale è stata ignorata."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:406
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:412
+msgid "square"
+msgstr "quadrato"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:407
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:413
+msgid "rounded"
+msgstr "arrotondato"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:408
+msgid "dots"
+msgstr "punti"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:409
+msgid "diamond"
+msgstr "rombo"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:414
+msgid "circle"
+msgstr "cerchio"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:172
+msgid "Selected logo file does not exist."
+msgstr "Il file del logo selezionato non esiste."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:178
+msgid "Logo coverage fraction must be greater than zero."
+msgstr "La frazione di copertura del logo deve essere maggiore di zero."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:300
+msgid ""
+"Error correction level was automatically raised to H (30%) to protect "
+"central logo readability."
+msgstr ""
+"Il livello di correzione degli errori è stato aumentato automaticamente a H "
+"(30%) per proteggere la leggibilità del logo centrale."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:41
+msgid "Pillow is not available for styled QR rendering."
+msgstr "Pillow non è disponibile per il rendering stilizzato dei codici QR."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:358
+msgid ""
+"Verified locally: decoded successfully and matches the original content "
+"100%."
+msgstr ""
+"Verificato in locale: decodificato correttamente e corrisponde al 100% al "
+"contenuto originale."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:363
+msgid ""
+"Verification FAILED: local decoder could not read back the exact original "
+"content. Reduce logo size, increase contrast, or switch to square modules "
+"before sharing."
+msgstr ""
+"Verifica NON RIUSCITA: il decodificatore locale non è riuscito a rileggere "
+"esattamente il contenuto originale. Riduci le dimensioni del logo, aumenta "
+"il contrasto o passa ai moduli quadrati prima di condividere."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:371
+msgid ""
+"Local verification unavailable (native decoder not loaded); QR image was "
+"still generated."
+msgstr ""
+"Verifica locale non disponibile (decodificatore nativo non caricato); "
+"l'immagine QR è stata comunque generata."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:419
+msgid ""
+"Colors and contrast: modules {dark} on background {light}. WCAG contrast "
+"ratio {ratio:.2f}:1 ({rating}) — inverted polarity."
+msgstr ""
+"Colori e contrasto: moduli {dark} su sfondo {light}. Rapporto di contrasto "
+"WCAG {ratio:.2f}:1 ({rating}) — polarità invertita."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:424
+msgid ""
+"Colors and contrast: modules {dark} on background {light}. WCAG contrast "
+"ratio {ratio:.2f}:1 ({rating})."
+msgstr ""
+"Colori e contrasto: moduli {dark} su sfondo {light}. Rapporto di contrasto "
+"WCAG {ratio:.2f}:1 ({rating})."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:430
+msgid "Verification: {message}"
+msgstr "Verifica: {message}"
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:431
+msgid ""
+"Dimensions: {width} by {height} pixels (version {version}, matrix {modules} "
+"by {modules} modules, scale {scale}, quiet zone {quiet_zone} modules)."
+msgstr ""
+"Dimensioni: {width} per {height} pixel (versione {version}, matrice "
+"{modules} per {modules} moduli, scala {scale}, zona di margine {quiet_zone} "
+"moduli)."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:443
+msgid ""
+"Print estimate: {cm:.2f} by {cm:.2f} cm at 300 DPI (recommended scan "
+"distance up to {dist:.0f} cm)."
+msgstr ""
+"Stima di stampa: {cm:.2f} per {cm:.2f} cm a 300 DPI (distanza di scansione "
+"consigliata fino a {dist:.0f} cm)."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:447
+msgid ""
+"Error correction and encoding: level {ecc} ({ecc_pct}), mode {mode}, {used} "
+"of {max_bytes} bytes used."
+msgstr ""
+"Correzione degli errori e codifica: livello {ecc} ({ecc_pct}), modalità "
+"{mode}, {used} di {max_bytes} byte utilizzati."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:458
+msgid "Visual style: module shape {module_shape}, eye shape {eye_shape}."
+msgstr ""
+"Stile visivo: forma dei moduli ({module_shape}), forma degli occhi "
+"({eye_shape})."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:183
+msgid ""
+"Requested logo coverage ({requested_pct:.1f}%) exceeds the {cap_pct:.0f}% "
+"hard safety limit for ECC H."
+msgstr ""
+"La copertura del logo richiesta ({requested_pct:.1f}%) supera il limite "
+"rigido di sicurezza del {cap_pct:.0f}% per ECC H."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:224
+msgid ""
+"Logo plus protective margin covers {coverage_pct:.1f}% of the QR matrix, "
+"exceeding the {cap_pct:.0f}% hard safety limit."
+msgstr ""
+"Il logo con il margine protettivo copre il {coverage_pct:.1f}% della matrice"
+" QR, superando il limite rigido di sicurezza del {cap_pct:.0f}%."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:283
+msgid "Quiet zone is {modules} modules (ISO/IEC 18004 recommends at least 4)."
+msgstr ""
+"La zona di margine è di {modules} moduli (lo standard ISO/IEC 18004 ne "
+"raccomanda almeno 4)."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:465
+msgid ""
+"Central logo: covers {coverage_pct:.1f}% of the matrix (safe limit is 22% "
+"with ECC H)."
+msgstr ""
+"Logo centrale: copre il {coverage_pct:.1f}% della matrice (il limite di "
+"sicurezza è 22% con ECC H)."
+
+#: addon/globalPlugins/nvdaQrKit/core/renderer.py:318
+msgid ""
+"Central logo covers {coverage_pct:.1f}% of the matrix (above 18% warning "
+"threshold)."
+msgstr ""
+"Il logo centrale copre il {coverage_pct:.1f}% della matrice (oltre la soglia"
+" di avviso del 18%)."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:602
+msgid "(empty)"
+msgstr "(vuoto)"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:175
+msgid "The selected image file does not exist."
+msgstr "Il file immagine selezionato non esiste."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:178
+msgid "The selected image file is empty."
+msgstr "Il file immagine selezionato è vuoto."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:194
+msgid "Logo file is empty."
+msgstr "Il file del logo è vuoto."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:202
+msgid ""
+"SVG logos are blocked for security reasons. Please use PNG, JPEG, BMP, or "
+"WebP."
+msgstr ""
+"I loghi SVG sono bloccati per motivi di sicurezza. Usa PNG, JPEG, BMP o "
+"WebP."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:206
+msgid "Unsupported logo format. Please use PNG, JPEG, BMP, or WebP."
+msgstr "Formato del logo non supportato. Usa PNG, JPEG, BMP o WebP."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:338
+msgid ""
+"Hidden control or bidirectional override characters were detected in this "
+"link."
+msgstr ""
+"In questo collegamento sono stati rilevati caratteri di controllo nascosti o"
+" di forzatura bidirezionale."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:548
+msgid "Unencrypted HTTP connection (not HTTPS)."
+msgstr "Connessione HTTP non crittografata (non HTTPS)."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:565
+msgid ""
+"Mixed alphabet characters detected in domain name (possible homograph "
+"spoofing)."
+msgstr ""
+"Rilevati caratteri di alfabeti misti nel nome di dominio (possibile spoofing"
+" omografico)."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:569
+msgid ""
+"Known URL shortener: the final destination cannot be inspected offline."
+msgstr ""
+"Servizio noto di abbreviazione URL: impossibile verificare offline la "
+"destinazione finale."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:603
+msgid "******** ({count} characters hidden)"
+msgstr "******** ({count} caratteri nascosti)"
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:359
+msgid "Opening local file paths from QR codes is blocked for security."
+msgstr ""
+"L'apertura di percorsi di file locali dai codici QR è bloccata per "
+"sicurezza."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:380
+msgid "Opening network UNC paths from QR codes is blocked for security."
+msgstr ""
+"L'apertura di percorsi di rete UNC dai codici QR è bloccata per sicurezza."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:402
+msgid "Missing or invalid URL scheme."
+msgstr "Schema URL mancante o non valido."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:479
+msgid "Obfuscated characters detected inside the URL scheme."
+msgstr "Rilevati caratteri offuscati nello schema URL."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:500
+msgid "Malformed web link: missing '//' host separator."
+msgstr "Collegamento web non valido: separatore host «//» mancante."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:524
+msgid "Malformed web link: domain name is empty."
+msgstr "Collegamento web non valido: il nome di dominio è vuoto."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:182
+msgid ""
+"Image file is {size_mb:.1f} MB, exceeding the {max_mb} MB safety limit."
+msgstr ""
+"Il file immagine è di {size_mb:.1f} MB e supera il limite di sicurezza di "
+"{max_mb} MB."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:197
+msgid "Logo file exceeds the {max_mb} MB safety limit."
+msgstr "Il file del logo supera il limite di sicurezza di {max_mb} MB."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:551
+msgid ""
+"Embedded credentials detected before '@'. The actual destination domain is "
+"'{host}'."
+msgstr ""
+"Rilevate credenziali incorporate prima di «@». Il vero dominio di "
+"destinazione è «{host}»."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:558
+msgid ""
+"Internationalized domain (punycode): {host}. Verify carefully against look-"
+"alike domains."
+msgstr ""
+"Dominio internazionalizzato (punycode): {host}. Verifica con attenzione che "
+"non si tratti di un dominio simile ingannevole."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:426
+msgid "Blocked dangerous scheme '{scheme}:'. Opening is permanently disabled."
+msgstr ""
+"Schema pericoloso «{scheme}:» bloccato. L'apertura è disabilitata "
+"permanentemente."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:451
+msgid ""
+"Unsupported scheme '{scheme}:'. Only https and http links can be opened."
+msgstr ""
+"Schema non supportato «{scheme}:». È possibile aprire solo collegamenti "
+"https e http."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:360
+msgid "Blocked local filesystem path."
+msgstr "Percorso del file system locale bloccato."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:381
+msgid "Blocked UNC network share path."
+msgstr "Percorso di condivisione di rete UNC bloccato."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:403
+msgid "Unrecognized URL format."
+msgstr "Formato URL non riconosciuto."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:480
+msgid "Blocked obfuscated URL scheme."
+msgstr "Schema URL offuscato bloccato."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:501
+msgid "Malformed URL without host."
+msgstr "URL non valido senza host."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:525
+msgid "Missing domain name in URL."
+msgstr "Nome di dominio mancante nell'URL."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:430
+msgid "Dangerous URI scheme blocked: {scheme}:."
+msgstr "Schema URI pericoloso bloccato: {scheme}:."
+
+#: addon/globalPlugins/nvdaQrKit/core/security.py:456
+msgid "Unknown or non-web scheme blocked: {scheme}:."
+msgstr "Schema sconosciuto o non web bloccato: {scheme}:."
+
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:127
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:152
+msgid "Favorite name cannot be empty."
+msgstr "Il nome del preferito non può essere vuoto."
+
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:129
+msgid "Favorite content cannot be empty."
+msgstr "Il contenuto del preferito non può essere vuoto."
+
+#: addon/globalPlugins/nvdaQrKit/core/storage.py:215
+msgid "Selected file is not a valid NVDA QR Kit favorites backup."
+msgstr ""
+"Il file selezionato non è un backup valido dei preferiti di NVDA QR Kit."
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:184
+msgid "{side} (text)"
+msgstr "{side} (testo)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:330
+msgid "Generated"
+msgstr "Generato"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:332
+msgid "Decoded"
+msgstr "Decodificato"

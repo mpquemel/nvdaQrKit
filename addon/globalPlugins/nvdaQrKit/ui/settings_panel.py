@@ -202,7 +202,7 @@ class QrKitSettingsPanel(gui.settingsDialogs.SettingsPanel):
                 ),
                 _("Delete existing QR history?"),
                 gui.message.DialogType.WARNING,
-                gui.message.DefaultButtonSet.YES_NO,
+                buttons=gui.message.DefaultButtonSet.YES_NO,
             )
             try:
                 res = dlg.ShowModal()

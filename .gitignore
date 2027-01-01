@@ -1,0 +1,18 @@
+# Python / Build / Test artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+.venv_deps/
+build/
+dist/
+tests/corpus/generated/
+addon/manifest.ini
+addon/locale/*/manifest.ini
+addon/locale/*/LC_MESSAGES/*.mo
+addon/doc/*/readme.html
+.DS_Store
+Thumbs.db

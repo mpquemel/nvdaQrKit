@@ -1,0 +1,1450 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: nvdaQrKit 1.0.0\n"
+"Report-Msgid-Bugs-To: Melhym Quemel <mpquemel@gmail.com>\n"
+"PO-Revision-Date: 2026-04-17 00:00+0000\n"
+"Last-Translator: NVDA QR Kit Localization Team\n"
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:67
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:22 buildVars.py:15
+msgid "NVDA QR Kit"
+msgstr "NVDA QR Kit"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:235
+msgid ""
+"NVDA QR Kit command mode. Press Q for Hub, G generate, L clipboard, F file, "
+"W window, S screen, O object, B batch, C compare, V favorites, H history, R "
+"repeat, P preferences, or Escape to cancel."
+msgstr ""
+"NVDA QR Kit komut kipi. Merkez için Q, oluşturmak için G, pano için L, dosya"
+" için F, pencere için W, ekran için S, nesne için O, toplu tarama için B, "
+"karşılaştırma için C, favoriler için V, geçmiş için H, tekrar için R, "
+"tercihler için P veya iptal etmek için Escape tuşuna basın."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:321
+msgid ""
+"Open the NVDA QR Kit Hub (or enter layered Q-key command mode if enabled)"
+msgstr ""
+"NVDA QR Kit Merkezini açar (veya etkinse katmanlı Q tuşu komut kipine girer)"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:335
+msgid "Enter NVDA QR Kit layered Q-key command mode"
+msgstr "NVDA QR Kit katmanlı Q tuşu komut kipine girer"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:345
+msgid "Open Generate QR Code dialog prefilled from current context"
+msgstr ""
+"Geçerli bağlamdan ön doldurulmuş QR Kodu Oluştur iletişim kutusunu açar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:356
+msgid "Quickly generate QR from selected text and copy image to clipboard"
+msgstr ""
+"Seçili metinden hızlıca QR kodu oluşturur ve görüntüyü panoya kopyalar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:370
+msgid "Quickly generate QR from clipboard text and copy image to clipboard"
+msgstr ""
+"Panodaki metinden hızlıca QR kodu oluşturur ve görüntüyü panoya kopyalar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:384
+msgid ""
+"Quickly generate QR from navigator object text and copy image to clipboard"
+msgstr ""
+"Gezgin nesnesi metninden hızlıca QR kodu oluşturur ve görüntüyü panoya "
+"kopyalar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:398
+msgid "Read QR code from clipboard image or copied image file"
+msgstr "Panodaki görüntüden veya kopyalanmış görüntü dosyasından QR kodu okur"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:407
+msgid "Read QR code from an image file"
+msgstr "Bir görüntü dosyasından QR kodu okur"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:416
+msgid "Scan active window for QR codes"
+msgstr "Etkin pencereyi QR kodları için tarar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:426
+msgid "Scan entire screen for QR codes"
+msgstr "Tüm ekranı QR kodları için tarar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:435
+msgid "Scan current navigator object for QR codes"
+msgstr "Geçerli gezgin nesnesini QR kodları için tarar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:445
+msgid "Open Batch QR Scan dialog"
+msgstr "Toplu QR Tarama iletişim kutusunu açar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:454
+msgid "Open Compare Two QRs dialog"
+msgstr "İki QR Kodunu Karşılaştır iletişim kutusunu açar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:463
+msgid "Open NVDA QR Kit Favorites"
+msgstr "NVDA QR Kit Favorilerini açar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:472
+msgid "Open NVDA QR Kit History"
+msgstr "NVDA QR Kit Geçmişini açar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:481
+msgid "Repeat the last decoded QR code summary"
+msgstr "Son çözülen QR kodunun özetini tekrarlar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:490
+msgid "Copy the last decoded QR code content to clipboard"
+msgstr "Son çözülen QR kodunun içeriğini panoya kopyalar"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:660
+msgid "active window"
+msgstr "etkin pencere"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:673
+msgid "screen"
+msgstr "ekran"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:691
+msgid "navigator object"
+msgstr "gezgin nesnesi"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:800
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:998
+msgid "Enter a name for this favorite QR:"
+msgstr "Bu favori QR kodu için bir ad girin:"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:801
+msgid "Save to favorites"
+msgstr "Favorilere kaydet"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:117
+msgid "NVDA &QR Kit..."
+msgstr "NVDA &QR Kit..."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:267
+msgid "NVDA QR Kit command mode cancelled."
+msgstr "NVDA QR Kit komut kipi iptal edildi."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:364
+msgid "No selected text found."
+msgstr "Seçili metin bulunamadı."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:378
+msgid "No text found on the clipboard."
+msgstr "Panoda metin bulunamadı."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:392
+msgid "Navigator object contains no text."
+msgstr "Gezgin nesnesi metin içermiyor."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:599
+msgid "The clipboard does not contain an image or an image file."
+msgstr "Pano bir görüntü veya görüntü dosyası içermiyor."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:608
+msgid "File dialogs are unavailable on the secure desktop."
+msgstr "Dosya iletişim kutuları güvenli masaüstünde kullanılamaz."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:613
+msgid "Select an image file containing a QR code"
+msgstr "QR kodu içeren bir görüntü dosyası seçin"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:651
+#: addon/globalPlugins/nvdaQrKit/__init__.py:664
+#: addon/globalPlugins/nvdaQrKit/__init__.py:677
+msgid "Screen scanning is disabled on the secure desktop."
+msgstr "Ekran tarama güvenli masaüstünde devre dışıdır."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:683
+msgid "The current navigator object has no visible screen coordinates."
+msgstr "Geçerli gezgin nesnesinin görünür ekran koordinatları yok."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:775
+msgid "Could not copy secret to clipboard."
+msgstr "Gizli bilgi panoya kopyalanamadı."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:793
+msgid "Secret copied to clipboard."
+msgstr "Gizli bilgi panoya kopyalandı."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:863
+msgid ""
+"QR history is disabled by default for privacy. You can enable it in NVDA "
+"Settings under NVDA QR Kit."
+msgstr ""
+"QR geçmişi gizlilik amacıyla varsayılan olarak kapalıdır. NVDA Ayarları "
+"içindeki NVDA QR Kit bölümünden etkinleştirebilirsiniz."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:892
+#: addon/globalPlugins/nvdaQrKit/__init__.py:909
+msgid "No QR code has been read in this session yet."
+msgstr "Bu oturumda henüz hiçbir QR kodu okunmadı."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:585
+msgid "QR generated, but could not copy image to clipboard."
+msgstr "QR kodu oluşturuldu ancak görüntü panoya kopyalanamadı."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:783
+msgid "Sensitive QR secret cleared from clipboard."
+msgstr "Hassas QR gizli bilgisi panodan temizlendi."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:915
+msgid "Last decoded QR content copied to clipboard."
+msgstr "Son çözülen QR içeriği panoya kopyalandı."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:645
+msgid "Processing image..."
+msgstr "Görüntü işleniyor..."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:703
+msgid "Scanning captured image for QR codes..."
+msgstr "Yakalanan görüntü QR kodları için taranıyor..."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:727
+msgid ""
+"No QR code found in the {w} by {h} pixel image. Check that the code is not "
+"cropped or heavily blurred."
+msgstr ""
+"{w} x {h} piksel görüntüde QR kodu bulunamadı. Kodun kırpılmadığından veya "
+"aşırı bulanık olmadığından emin olun."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:742
+msgid "1 QR code read: {summary} Opening details."
+msgstr "1 QR kodu okundu: {summary} Ayrıntılar açılıyor."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:749
+msgid "{count} QR codes found in the image. Opening results list."
+msgstr "Görüntüde {count} QR kodu bulundu. Sonuç listesi açılıyor."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:787
+msgid ""
+"Secret copied to clipboard. It will be cleared automatically in {sec} "
+"seconds."
+msgstr ""
+"Gizli bilgi panoya kopyalandı. {sec} saniye içinde otomatik olarak "
+"temizlenecek."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:812
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1014
+msgid "Saved '{name}' to favorites."
+msgstr "'{name}' favorilere kaydedildi."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:902
+msgid "{count} QR codes: {details}"
+msgstr "{count} QR kodu: {details}"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:577
+msgid ""
+"QR generated and copied to clipboard. Version {ver}, {w} by {h} pixels."
+msgstr ""
+"QR kodu oluşturuldu ve panoya kopyalandı. Sürüm {ver}, {w} x {h} piksel."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:98
+msgid "Batch &results:"
+msgstr "Toplu tarama &sonuçları:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:104
+msgid "File"
+msgstr "Dosya"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:106
+msgid "QRs"
+msgstr "QR"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:108
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:83
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:51
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:279
+msgid "Type"
+msgstr "Tür"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:110
+msgid "Summary / Status"
+msgstr "Özet / Durum"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:194
+msgid "Batch queue cleared."
+msgstr "Toplu tarama kuyruğu temizlendi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:47
+msgid "NVDA QR Kit — Batch Scan"
+msgstr "NVDA QR Kit — Toplu Tarama"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:61
+msgid "Add &files..."
+msgstr "&Dosya ekle..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:64
+msgid "Select f&older..."
+msgstr "&Klasör seç..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:67
+msgid "Clear &queue"
+msgstr "Kuyruğu te&mizle"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:85
+msgid "&Start batch scan"
+msgstr "Toplu taramayı &başlat"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:89
+msgid "C&ancel scan"
+msgstr "Taramayı &iptal et"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:114
+msgid "&Inspect selected"
+msgstr "Seçileni ince&le"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:117
+msgid "Export &TXT..."
+msgstr "&TXT dışa aktar..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:120
+msgid "Export &CSV..."
+msgstr "&CSV dışa aktar..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:123
+msgid "Export &JSON..."
+msgstr "&JSON dışa aktar..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:126
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:98
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:151
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:80
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:298
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:263
+msgid "Clos&e"
+msgstr "Ka&pat"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:163
+msgid "Select image files to scan"
+msgstr "Taranacak görüntü dosyalarını seçin"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:180
+msgid "Select folder containing QR images"
+msgstr "QR görüntülerini içeren klasörü seçin"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:297
+msgid "Scanning image {idx} of {total}..."
+msgstr "Görüntü taranıyor: {idx} / {total}..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:306
+msgid "Cancelling batch scan..."
+msgstr "Toplu tarama iptal ediliyor..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:76
+msgid "Include su&bfolders"
+msgstr "&Alt klasörleri dahil et"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:153
+msgid "Queued paths: {count}"
+msgstr "Kuyruktaki yol sayısı: {count}"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:269
+msgid ""
+"Batch scan finished: {files} file(s) processed, {qrs} QR code(s) decoded, "
+"{errors} error(s)."
+msgstr ""
+"Toplu tarama tamamlandı: {files} dosya işlendi, {qrs} QR kodu çözüldü, "
+"{errors} hata oluştu."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:316
+msgid "No QR codes were decoded from the selected file."
+msgstr "Seçilen dosyadan hiçbir QR kodu çözülemedi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:239
+msgid "Error"
+msgstr "Hata"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:330
+msgid "Export batch report ({fmt})"
+msgstr "Toplu tarama raporunu dışa aktar ({fmt})"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:172
+msgid "{count} path(s) queued for batch scan."
+msgstr "Toplu tarama kuyruğuna {count} yol eklendi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:186
+msgid "Folder queued. {count} path(s) in queue."
+msgstr "Klasör kuyruğa eklendi. Kuyrukta {count} yol var."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:244
+msgid "No QR found"
+msgstr "QR bulunamadı"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:340
+msgid "Batch report saved ({fmt})."
+msgstr "Toplu tarama raporu kaydedildi ({fmt})."
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:53
+msgid "Image file"
+msgstr "Görüntü dosyası"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:55
+msgid "Clipboard image"
+msgstr "Pano görüntüsü"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:57
+msgid "Saved favorite"
+msgstr "Kayıtlı favori"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:59
+msgid "Raw text"
+msgstr "Ham metin"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:64
+msgid "QR &1 source:"
+msgstr "QR &1 kaynağı:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:71
+msgid "QR &2 source:"
+msgstr "QR &2 kaynağı:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:86
+msgid "Comparison &report:"
+msgstr "Karşılaştırma &raporu:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:40
+msgid "NVDA QR Kit — Compare Two QRs"
+msgstr "NVDA QR Kit — İki QR Kodunu Karşılaştır"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:78
+msgid "C&ompare QRs"
+msgstr "QR kodlarını k&arşılaştır"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:94
+msgid "&Copy report"
+msgstr "Raporu &kopyala"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:124
+msgid "QR 1 file path or text"
+msgstr "QR 1 dosya yolu veya metni"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:124
+msgid "QR 2 file path or text"
+msgstr "QR 2 dosya yolu veya metni"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:126
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:401
+msgid "Browse..."
+msgstr "Gözat..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:128
+msgid "(No favorites saved)"
+msgstr "(Kayıtlı favori yok)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:130
+msgid "QR 1 favorite"
+msgstr "QR 1 favorisi"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:130
+msgid "QR 2 favorite"
+msgstr "QR 2 favorisi"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:155
+msgid "Select QR image file"
+msgstr "QR görüntü dosyası seçin"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:258
+msgid "Comparison report copied to clipboard."
+msgstr "Karşılaştırma raporu panoya kopyalandı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:234
+msgid "Differences:"
+msgstr "Farklılıklar:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:195
+msgid "{side}: please select an image file."
+msgstr "{side}: lütfen bir görüntü dosyası seçin."
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:177
+msgid "{side}: please enter text to compare."
+msgstr "{side}: lütfen karşılaştırılacak metni girin."
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:182
+msgid "{side}: no saved favorite available."
+msgstr "{side}: kayıtlı favori bulunmuyor."
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:189
+msgid "{side}: clipboard does not contain an image or image file."
+msgstr "{side}: pano bir görüntü veya görüntü dosyası içermiyor."
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:217
+msgid "No QR code found in {label}."
+msgstr "Şu kaynakta QR kodu bulunamadı: {label}."
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:104
+msgid "&Structured summary:"
+msgstr "&Yapılandırılmış özet:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:126
+msgid "Full &raw content:"
+msgstr "Tam &ham içerik:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:178
+msgid "Safe"
+msgstr "Güvenli"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:180
+msgid "Warning"
+msgstr "Uyarı"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:182
+msgid "Sensitive"
+msgstr "Hassas"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:184
+msgid "Blocked"
+msgstr "Engellendi"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:45
+msgid "NVDA QR Kit — Decoded QR Result"
+msgstr "NVDA QR Kit — Çözülen QR Sonucu"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:59
+msgid ""
+"Source: {source} ({width} x {height} px) — {count} QR code(s) found in {ms} "
+"ms."
+msgstr ""
+"Kaynak: {source} ({width} x {height} px) — {ms} ms içinde {count} QR kodu "
+"bulundu."
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:75
+msgid "Detected &QR codes:"
+msgstr "Algılanan &QR kodları:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:81
+msgid "#"
+msgstr "#"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:85
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:281
+msgid "Summary"
+msgstr "Özet"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:87
+msgid "Position"
+msgstr "Konum"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:89
+msgid "Security"
+msgstr "Güvenlik"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:113
+msgid "Show &hidden secret on screen"
+msgstr "&Gizli bilgiyi ekranda göster"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:117
+msgid "Copy &key/secret"
+msgstr "&Anahtarı/gizli bilgiyi kopyala"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:135
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:65
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:285
+msgid "&Copy content"
+msgstr "İçeriği &kopyala"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:141
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:223
+msgid "&Open in browser..."
+msgstr "Tarayıcı&da aç..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:146
+msgid "Save to fa&vorites..."
+msgstr "Fa&vorilere kaydet..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:254
+msgid "QR content copied to clipboard."
+msgstr "QR içeriği panoya kopyalandı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:257
+msgid "Could not copy to clipboard."
+msgstr "Panoya kopyalanamadı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:302
+msgid "Confirm opening web link"
+msgstr "Web bağlantısını açmayı onayla"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:227
+msgid "Opening blocked for security"
+msgstr "Güvenlik nedeniyle açılması engellendi"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:232
+msgid "Copy &Pix Copy and Paste"
+msgstr "Pi&x Kopyala ve Yapıştır kodunu kopyala"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:274
+msgid "Pix Copy and Paste code copied to clipboard."
+msgstr "Pix Kopyala ve Yapıştır kodu panoya kopyalandı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:281
+msgid "Opening this link is blocked for security."
+msgstr "Bu bağlantının açılması güvenlik nedeniyle engellendi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:287
+msgid ""
+"Open this web link in your default browser?\n"
+"\n"
+"Scheme: {scheme}\n"
+"Destination domain: {domain}\n"
+"Full link: {url}{warnings}"
+msgstr ""
+"Bu web bağlantısı varsayılan tarayıcınızda açılsın mı?\n"
+"\n"
+"Şema: {scheme}\n"
+"Hedef alan adı: {domain}\n"
+"Tam bağlantı: {url}{warnings}"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:313
+msgid "Opening link in browser."
+msgstr "Bağlantı tarayıcıda açılıyor."
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:316
+msgid "Could not open link in browser."
+msgstr "Bağlantı tarayıcıda açılamadı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:43
+msgid "Saved &favorites:"
+msgstr "Kayıtlı &favoriler:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:49
+msgid "Name"
+msgstr "Ad"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:53
+msgid "ECC"
+msgstr "ECC"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:55
+msgid "Preset"
+msgstr "Ön ayar"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:57
+msgid "Created"
+msgstr "Oluşturulma"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:150
+msgid "New name for favorite:"
+msgstr "Favori için yeni ad:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:150
+msgid "Rename favorite"
+msgstr "Favoriyi yeniden adlandır"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:171
+msgid "Confirm delete"
+msgstr "Silmeyi onayla"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:269
+msgid "Recent QR &history:"
+msgstr "Son QR &geçmişi:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:275
+msgid "Timestamp"
+msgstr "Tarih / Saat"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:277
+msgid "Action"
+msgstr "İşlem"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:359
+msgid "History item removed."
+msgstr "Geçmiş öğesi silindi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:365
+msgid "Permanently delete all saved QR history?"
+msgstr "Kayıtlı tüm QR geçmişi kalıcı olarak silinsin mi?"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:366
+msgid "Confirm clear history"
+msgstr "Geçmişi temizlemeyi onayla"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:31
+msgid "NVDA QR Kit — Favorites"
+msgstr "NVDA QR Kit — Favoriler"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:61
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:222
+msgid "&Generate QR"
+msgstr "QR &oluştur"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:68
+msgid "&Rename..."
+msgstr "&Yeniden adlandır..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:71
+msgid "&Delete"
+msgstr "&Sil"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:74
+msgid "E&xport JSON..."
+msgstr "&JSON dışa aktar..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:77
+msgid "&Import JSON..."
+msgstr "JSON içe &aktar..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:143
+msgid "Favorite content copied to clipboard."
+msgstr "Favori içeriği panoya kopyalandı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:183
+msgid "Favorite deleted."
+msgstr "Favori silindi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:191
+msgid "Export favorites backup"
+msgstr "Favoriler yedeğini dışa aktar"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:210
+msgid "Import favorites backup"
+msgstr "Favoriler yedeğini içe aktar"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:257
+msgid "NVDA QR Kit — History"
+msgstr "NVDA QR Kit — Geçmiş"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:289
+msgid "&Regenerate QR"
+msgstr "QR kodunu &yeniden oluştur"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:292
+msgid "&Delete item"
+msgstr "Öğeyi &sil"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:295
+msgid "C&lear all history"
+msgstr "Tüm geçmişi &temizle"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:343
+msgid "History content copied to clipboard."
+msgstr "Geçmiş içeriği panoya kopyalandı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:378
+msgid "All QR history cleared."
+msgstr "Tüm QR geçmişi temizlendi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:170
+msgid "Delete favorite '{name}'?"
+msgstr "'{name}' favorisi silinsin mi?"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:161
+msgid "Favorite renamed to '{name}'."
+msgstr "Favorinin yeni adı: '{name}'."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:200
+msgid "Exported {count} favorite(s)."
+msgstr "{count} favori dışa aktarıldı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:220
+msgid "Imported {count} favorite(s)."
+msgstr "{count} favori içe aktarıldı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:113
+msgid "Free text"
+msgstr "Serbest metin"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:115
+msgid "Web link (URL)"
+msgstr "Web bağlantısı (URL)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:117
+msgid "Wi-Fi network"
+msgstr "Wi-Fi ağı"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:119
+msgid "Pix static (BR Code)"
+msgstr "Statik Pix (BR Code)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:121
+msgid "Contact (vCard 3.0)"
+msgstr "Kişi (vCard 3.0)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:123
+msgid "Location (Geo)"
+msgstr "Konum (Geo)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:125
+msgid "Email (mailto)"
+msgstr "E-posta (mailto)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:127
+msgid "Phone number (tel)"
+msgstr "Telefon numarası (tel)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:129
+msgid "SMS message"
+msgstr "SMS mesajı"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:131
+msgid "Calendar event (iCalendar)"
+msgstr "Takvim etkinliği (iCalendar)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:135
+msgid "Content &type:"
+msgstr "İçerik &türü:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:171
+msgid "&Content:"
+msgstr "İçe&rik:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:188
+msgid "Appearance preset"
+msgstr "Görünüm ön ayarı"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:237
+msgid "Generated image summary"
+msgstr "Oluşturulan görüntü özeti"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:299
+msgid "Error correction level:"
+msgstr "Hata düzeltme düzeyi:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:311
+msgid "Scale (pixels per module):"
+msgstr "Ölçek (modül başına piksel):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:319
+msgid "Quiet zone (modules, recommended 4+):"
+msgstr "Sessiz bölge (modül, önerilen 4+):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:328
+msgid "QR version:"
+msgstr "QR sürümü:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:345
+msgid "Module color (hex)"
+msgstr "Modül rengi (hex)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:351
+msgid "Background color (hex)"
+msgstr "Arka plan rengi (hex)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:363
+msgid "Module shape:"
+msgstr "Modül şekli:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:381
+msgid "Corner eye style:"
+msgstr "Köşe gözü stili:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:399
+msgid "Central logo file path"
+msgstr "Orta logo dosya yolu"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:413
+msgid "Logo coverage percentage (8 to 22%, ECC H enforced):"
+msgstr "Logo kaplama yüzdesi (%8 ile %22 arası, ECC H zorunlu):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:718
+msgid "Enter a name for this custom preset:"
+msgstr "Bu özel ön ayar için bir ad girin:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:718
+msgid "Save custom preset"
+msgstr "Özel ön ayarı kaydet"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:943
+msgid "Copy Unicode half-block text to clipboard"
+msgstr "Unicode yarım blok metnini panoya kopyala"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:944
+msgid "Copy Unicode Braille pattern (U+2800-U+28FF) to clipboard"
+msgstr "Unicode Braille desenini (U+2800-U+28FF) panoya kopyala"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:945
+msgid "Save Unicode text / Braille to .txt file..."
+msgstr "Unicode metin / Braille çıktısını .txt dosyasına kaydet..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:949
+msgid ""
+"Choose tactile or text export format. Note: Unicode Braille is intended for "
+"tactile exploration or embossing; a single-line Braille display shows one "
+"row at a time and does not replace a PNG/SVG image for phone cameras."
+msgstr ""
+"Dokunsal veya metin dışa aktarma biçimini seçin. Not: Unicode Braille, "
+"dokunsal inceleme veya kabartma baskı içindir; tek satırlı bir Braille ekran"
+" aynı anda yalnızca bir satır gösterir ve telefon kameraları için PNG/SVG "
+"görüntüsünün yerini tutmaz."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:954
+msgid "Export text or Braille QR"
+msgstr "Metin veya Braille QR dışa aktar"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:998
+msgid "Add to favorites"
+msgstr "Favorilere ekle"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:83
+msgid "NVDA QR Kit — Generate QR Code"
+msgstr "NVDA QR Kit — QR Kodu Oluştur"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:152
+msgid "Fill from se&lection"
+msgstr "Seçi&mden doldur"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:156
+msgid "Fill from clipb&oard"
+msgstr "Pa&nodan doldur"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:160
+msgid "Fill from &navigator object"
+msgstr "Gezg&in nesnesinden doldur"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:186
+msgid "Appearance &preset:"
+msgstr "Görünüm ön a&yarı:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:196
+msgid "Save c&ustom preset..."
+msgstr "Ö&zel ön ayarı kaydet..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:206
+msgid "&Advanced appearance and error options..."
+msgstr "&Gelişmiş görünüm ve hata seçenekleri..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:248
+msgid "Copy &image"
+msgstr "Görüntüyü &kopyala"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:251
+msgid "Save PNG &file..."
+msgstr "PNG &dosyası kaydet..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:254
+msgid "Save &SVG..."
+msgstr "&SVG kaydet..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:257
+msgid "Export text / &Braille..."
+msgstr "Metin / &Braille dışa aktar..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:260
+msgid "Add to fa&vorites..."
+msgstr "Fa&vorilere ekle..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:404
+msgid "Clear"
+msgstr "Temizle"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:456
+msgid "Wi-Fi network name (SSID):"
+msgstr "Wi-Fi ağ adı (SSID):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:459
+msgid "Security:"
+msgstr "Güvenlik:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:466
+msgid "Password:"
+msgstr "Parola:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:531
+msgid "Build content from &wizard fields"
+msgstr "Si&hirbaz alanlarından içerik oluştur"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:617
+msgid "Structured QR content built and verified."
+msgstr "Yapılandırılmış QR içeriği oluşturuldu ve doğrulandı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:692
+msgid "Advanced options shown."
+msgstr "Gelişmiş seçenekler gösterildi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:696
+msgid "Advanced options hidden."
+msgstr "Gelişmiş seçenekler gizlendi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:704
+msgid "Select central logo image (PNG, JPEG, BMP, or WebP)"
+msgstr "Orta logo görüntüsü seçin (PNG, JPEG, BMP veya WebP)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:767
+msgid "Please enter or fill some content before generating a QR code."
+msgstr "QR kodu oluşturmadan önce lütfen bir içerik girin veya doldurun."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:889
+msgid "QR image copied to clipboard."
+msgstr "QR görüntüsü panoya kopyalandı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:892
+msgid "Could not copy QR image to clipboard."
+msgstr "QR görüntüsü panoya kopyalanamadı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:900
+msgid "Save QR Code as PNG"
+msgstr "QR Kodunu PNG Olarak Kaydet"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:922
+msgid "Save QR Code as SVG"
+msgstr "QR Kodunu SVG Olarak Kaydet"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:967
+msgid "Unicode text QR copied to clipboard."
+msgstr "Unicode metin QR panoya kopyalandı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:154
+msgid "Selection"
+msgstr "Seçim"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:158
+msgid "Clipboard"
+msgstr "Pano"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:162
+msgid "Navigator object"
+msgstr "Gezgin nesnesi"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:231
+msgid "Generated image su&mmary:"
+msgstr "Oluşturulan görüntü öz&eti:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:336
+msgid "Use explicit UTF-8 ECI encoding for international text"
+msgstr "Uluslararası metinler için açık UTF-8 ECI kodlaması kullan"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:343
+msgid "Module color (hex):"
+msgstr "Modül rengi (hex):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:349
+msgid "Background color (hex):"
+msgstr "Arka plan rengi (hex):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:367
+msgid "Square (standard)"
+msgstr "Kare (standart)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:369
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:387
+msgid "Rounded"
+msgstr "Yuvarlatılmış"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:371
+msgid "Dots / Circles"
+msgstr "Noktalar / Daireler"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:373
+msgid "Diamonds"
+msgstr "Elmas"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:385
+msgid "Square"
+msgstr "Kare"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:389
+msgid "Circular"
+msgstr "Dairesel"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:397
+msgid "Central logo (PNG/JPG/BMP/WebP):"
+msgstr "Orta logo (PNG/JPG/BMP/WebP):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:433
+msgid "Content type set to {mode}."
+msgstr "İçerik türü şu olarak ayarlandı: {mode}."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:472
+msgid "Pix key (CPF, CNPJ, email, +55 phone, or UUID):"
+msgstr "Pix anahtarı (CPF, CNPJ, e-posta, +55 telefon veya UUID):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:474
+msgid "Recipient name (max 25 ASCII chars):"
+msgstr "Alıcı adı (en fazla 25 ASCII karakter):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:476
+msgid "City (max 15 ASCII chars):"
+msgstr "Şehir (en fazla 15 ASCII karakter):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:478
+msgid "Amount in BRL (optional, e.g. 24.50):"
+msgstr "BRL tutarı (isteğe bağlı, ör. 24.50):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:480
+msgid "Transaction ID / TxID (optional, default ***):"
+msgstr "İşlem Kimliği / TxID (isteğe bağlı, varsayılan ***):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:482
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:528
+msgid "Description (optional):"
+msgstr "Açıklama (isteğe bağlı):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:627
+msgid "Filled content from {source} ({count} characters)."
+msgstr "İçerik şu kaynaktan dolduruldu: {source} ({count} karakter)."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:641
+msgid "{used} of {limit} bytes available at error correction level {ecc}"
+msgstr ""
+"{ecc} hata düzeltme düzeyinde {limit} bayttan {used} bayt kullanılıyor"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:650
+msgid "Contrast ratio: {ratio:.2f}:1 ({rating})"
+msgstr "Kontrast oranı: {ratio:.2f}:1 ({rating})"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:655
+msgid "inverted polarity"
+msgstr "ters kutupluluk"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:659
+msgid "Enter valid hex colors such as #000000 and #FFFFFF."
+msgstr "#000000 ve #FFFFFF gibi geçerli hex renk kodları girin."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:745
+msgid "Custom preset '{name}' saved."
+msgstr "'{name}' özel ön ayarı kaydedildi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:833
+msgid ""
+"Warning: generated QR failed local readability verification. Reduce logo "
+"size or improve contrast before sharing."
+msgstr ""
+"Uyarı: Oluşturulan QR kodu yerel okunabilirlik doğrulamasından geçemedi. "
+"Paylaşmadan önce logo boyutunu küçültün veya kontrastı artırın."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:909
+msgid "PNG file saved."
+msgstr "PNG dosyası kaydedildi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:912
+msgid "Could not save PNG file."
+msgstr "PNG dosyası kaydedilemedi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:931
+msgid "SVG vector file saved."
+msgstr "SVG vektör dosyası kaydedildi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:934
+msgid "Could not save SVG file."
+msgstr "SVG dosyası kaydedilemedi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:971
+msgid "Unicode Braille QR copied to clipboard."
+msgstr "Unicode Braille QR panoya kopyalandı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:330
+msgid "Auto"
+msgstr "Otomatik"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:468
+msgid "Hidden network"
+msgstr "Gizli ağ"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:485
+msgid "Full name:"
+msgstr "Ad soyad:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:487
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:515
+msgid "Phone number:"
+msgstr "Telefon numarası:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:489
+msgid "Email address:"
+msgstr "E-posta adresi:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:491
+msgid "Company / Organization:"
+msgstr "Şirket / Kuruluş:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:493
+msgid "Website URL:"
+msgstr "Web sitesi adresi (URL):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:495
+msgid "Note:"
+msgstr "Not:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:683
+msgid "Preset applied: {name}. {desc}"
+msgstr "Ön ayar uygulandı: {name}. {desc}"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:871
+msgid "Generating and verifying QR code..."
+msgstr "QR kodu oluşturuluyor ve doğrulanıyor..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:498
+msgid "Latitude (e.g. -22.9068):"
+msgstr "Enlem (ör. -22.9068):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:500
+msgid "Longitude (e.g. -43.1729):"
+msgstr "Boylam (ör. -43.1729):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:502
+msgid "Place label (optional):"
+msgstr "Yer etiketi (isteğe bağlı):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:975
+msgid "Save text and Braille QR"
+msgstr "Metin ve Braille QR kodunu kaydet"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:505
+msgid "Recipient email address:"
+msgstr "Alıcı e-posta adresi:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:507
+msgid "Subject (optional):"
+msgstr "Konu (isteğe bağlı):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:509
+msgid "Message body (optional):"
+msgstr "Mesaj içeriği (isteğe bağlı):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:842
+msgid ""
+"QR generated with low contrast warning ({ratio:.1f} to 1). Scanners may "
+"fail."
+msgstr ""
+"QR kodu düşük kontrast uyarısıyla oluşturuldu ({ratio:.1f}:1). Tarayıcılar "
+"okuyamayabilir."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:850
+msgid ""
+"QR generated and verified. Version {ver}, {w} by {h} pixels, contrast "
+"{ratio:.1f} to 1."
+msgstr ""
+"QR kodu oluşturuldu ve doğrulandı. Sürüm {ver}, {w} x {h} piksel, kontrast "
+"{ratio:.1f}:1."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:990
+msgid "Text and Braille QR file saved."
+msgstr "Metin ve Braille QR dosyası kaydedildi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:512
+msgid "Telephone number (e.g. +5521999999999):"
+msgstr "Telefon numarası (ör. +5521999999999):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:517
+msgid "SMS message text:"
+msgstr "SMS mesaj metni:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:520
+msgid "Event title:"
+msgstr "Etkinlik başlığı:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:522
+msgid "Start date/time (YYYYMMDD or YYYYMMDDTHHMMSS):"
+msgstr "Başlangıç tarihi/saati (YYYYMMDD veya YYYYMMDDTHHMMSS):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:524
+msgid "End date/time (optional):"
+msgstr "Bitiş tarihi/saati (isteğe bağlı):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:526
+msgid "Location (optional):"
+msgstr "Konum (isteğe bağlı):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:61
+msgid "Read QR from c&lipboard — image detected (L)"
+msgstr "Panodan QR oku — görüntü algılandı (&L)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:64
+msgid "Read QR from c&lipboard (L)"
+msgstr "Panodan QR oku (&L)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:38
+msgid "NVDA QR Kit — Hub"
+msgstr "NVDA QR Kit — Merkez"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:52
+msgid ""
+"Choose an action below, press its shortcut letter directly, press Ctrl+V to "
+"read a QR code from the clipboard, or press F1 for the manual."
+msgstr ""
+"Aşağıdan bir işlem seçin, kısayol harfine doğrudan basın, panodan QR kodu "
+"okumak için Ctrl+V tuşlarına basın veya kullanım kılavuzu için F1'e basın."
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:68
+msgid "&Generate QR... (G)"
+msgstr "QR oluştur... (&G)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:70
+msgid "Read QR from &file... (F)"
+msgstr "Dosyadan QR oku... (&F)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:73
+msgid "Scan previous &window (W)"
+msgstr "Önceki pencereyi tara (&W)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:75
+msgid "Scan entire &screen (S)"
+msgstr "Tüm ekranı tara (&S)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:77
+msgid "Scan navigator &object (O)"
+msgstr "Gezgin nesnesini tara (&O)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:79
+msgid "&Batch scan folder or files... (B)"
+msgstr "Klasör veya dosyaları toplu tara... (&B)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:81
+msgid "&Compare two QRs... (C)"
+msgstr "İki QR kodunu karşılaştır... (&C)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:83
+msgid "Fa&vorites... (V)"
+msgstr "Favoriler... (&V)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:113
+msgid "Clos&e (Esc)"
+msgstr "&Kapat (Esc)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:87
+msgid "&History... (H)"
+msgstr "Geçmiş... (&H)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:92
+msgid "&Repeat last result (R)"
+msgstr "Son sonucu tekrarla (&R)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:94
+msgid "&Preferences... (P)"
+msgstr "Tercihler... (&P)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:32
+msgid "Default &error correction level:"
+msgstr "Varsayılan &hata düzeltme düzeyi:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:53
+msgid "Default module &scale (pixels per module):"
+msgstr "Varsayılan &modül ölçeği (modül başına piksel):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:62
+msgid "Default &quiet zone (modules, ISO minimum 4):"
+msgstr "Varsayılan &sessiz bölge (modül, ISO en az 4):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:72
+msgid "Default appearance &preset:"
+msgstr "Varsayılan görünüm ön &ayarı:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:99
+msgid "&Maximum image file size to decode (MB):"
+msgstr "Çözülecek en &büyük görüntü dosyası boyutu (MB):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:108
+msgid ""
+"Auto-clear copied se&crets from clipboard after (seconds, 0 to disable):"
+msgstr ""
+"Kopyalanan &gizli bilgileri panodan şu süre sonra otomatik temizle (saniye, "
+"kapatmak için 0):"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:138
+msgid "Maximum history &items to keep:"
+msgstr "Saklanacak en fazla geçmiş öğe &limiti:"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:163
+msgid "Saved QR history deleted."
+msgstr "Kayıtlı QR geçmişi silindi."
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:166
+msgid "No saved QR history file was found."
+msgstr "Kayıtlı QR geçmişi dosyası bulunamadı."
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:194
+msgid ""
+"You disabled QR history, but an existing history file is still on disk. Do "
+"you want to delete it permanently now?"
+msgstr ""
+"QR geçmişini devre dışı bıraktınız ancak diskte mevcut bir geçmiş dosyası "
+"hâlâ duruyor. Şimdi kalıcı olarak silmek ister misiniz?"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:198
+msgid "Delete existing QR history?"
+msgstr "Mevcut QR geçmişi silinsin mi?"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:36
+msgid "L — Low (7% recovery)"
+msgstr "L — Düşük (%7 kurtarma)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:38
+msgid "M — Medium (15% recovery, recommended)"
+msgstr "M — Orta (%15 kurtarma, önerilen)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:40
+msgid "Q — Quartile (25% recovery)"
+msgstr "Q — Çeyrek (%25 kurtarma)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:42
+msgid "H — High (30% recovery, best for logos)"
+msgstr "H — Yüksek (%30 kurtarma, logolar için en iyisi)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:86
+msgid "&Automatically verify generated QR codes locally"
+msgstr "Oluşturulan QR kodlarını yerel olarak &otomatik doğrula"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:93
+msgid "Play subtle progress &tones"
+msgstr "Hafif ilerleme &tonları çal"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:119
+msgid ""
+"Use &layered Q-key command mode on NVDA+Control+Shift+Q (instead of opening "
+"the Hub immediately)"
+msgstr ""
+"NVDA+Control+Shift+Q ile (Merkezi hemen açmak yerine) &katmanlı Q tuşu komut"
+" kipini kullan"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:131
+msgid "Enable local QR &history (off by default for privacy)"
+msgstr ""
+"Yerel QR geçmişini &etkinleştir (gizlilik için varsayılan olarak kapalı)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:149
+msgid "E&xclude sensitive codes (Wi-Fi passwords, 2FA) from history"
+msgstr "Hassas kodları (Wi-Fi parolaları, 2FA) geçmişin &dışında tut"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:156
+msgid "Clear sa&ved history now"
+msgstr "Kayıtlı geçmişi şimdi temi&zle"
+
+#: buildVars.py:17
+msgid ""
+"100% offline accessible QR Code generator, customizer, reader, and verifier "
+"for NVDA. Generate PNG, SVG, text, and Unicode Braille QR codes from typed "
+"text, selection, clipboard, navigator object, or structured wizards (URL, "
+"Wi-Fi, static Pix BR Code, vCard, Geo, email, phone, SMS, calendar event) "
+"with WCAG contrast checking, visual presets, central logo safety limits, and"
+" local round-trip verification. Decode single or multiple QR codes from "
+"files, clipboard images or copied files, drag-and-drop, active window, "
+"screen, navigator object, or batch folders with offline EMV/CRC16 Pix "
+"verification, strict URL safety filtering, sensitive secret masking, QR "
+"comparison, favorites, and opt-in history."
+msgstr ""
+"NVDA için %100 çevrimdışı, erişilebilir QR kodu oluşturucu, özelleştirici, "
+"okuyucu ve doğrulayıcı. Yazılan metin, seçim, pano, gezgin nesnesi veya "
+"yapılandırılmış sihirbazlardan (URL, Wi-Fi, statik Pix BR Code, vCard, Geo, "
+"e-posta, telefon, SMS, takvim etkinliği) WCAG kontrast denetimi, görsel ön "
+"ayarlar, orta logo güvenlik sınırları ve yerel okunabilirlik doğrulamasıyla "
+"PNG, SVG, metin ve Unicode Braille QR kodları oluşturun. Dosyalardan, pano "
+"görüntülerinden veya kopyalanmış dosyalardan, sürükle-bırak ile, etkin "
+"pencereden, ekrandan, gezgin nesnesinden veya toplu klasörlerden tekli ya da"
+" çoklu QR kodlarını çevrimdışı EMV/CRC16 Pix doğrulaması, sıkı URL güvenlik "
+"filtrelemesi, hassas bilgi maskelemesi, QR karşılaştırma, favoriler ve "
+"isteğe bağlı geçmiş ile çözün."
+
+#: buildVars.py:29
+msgid ""
+"Initial 1.0.0 release for NVDA 2026.1+ (64-bit, Python 3.13+).\n"
+"- Single default shortcut (NVDA+Control+Shift+Q) opens the NVDA QR Kit Hub with direct single-letter commands and optional layered Q-mode.\n"
+"- 100% offline QR generation (PNG, SVG, Unicode text, Unicode Braille) with structured wizards (Wi-Fi, static Pix BR Code, vCard 3.0, Geo, email, phone, SMS, calendar event).\n"
+"- Visual customization (module shapes, eye styles, central logo with ECC H promotion, 22% safety cap, WCAG contrast audit, presets, and local zxing-cpp self-verification).\n"
+"- Robust offline decoding from files, clipboard images/files, drag-and-drop, active window (Screen Curtain compatible), screen, navigator object, and batch folders (TXT/CSV/JSON export).\n"
+"- Strict security: fail-closed URL allowlist, punycode/homograph/shortener warnings, offline Pix EMV+CRC16 validation, masked Wi-Fi/2FA secrets, timed clipboard clear, sanitized logging, and opt-in history.\n"
+"- QR comparison tool, favorites with portable JSON backup, and full localization in 17 languages."
+msgstr ""
+"NVDA 2026.1+ (64-bit, Python 3.13+) için ilk 1.0.0 sürümü.\n"
+"- Tek varsayılan kısayol (NVDA+Control+Shift+Q), doğrudan tek harfli komutlar ve isteğe bağlı katmanlı Q kipiyle NVDA QR Kit Merkezini açar.\n"
+"- Yapılandırılmış sihirbazlarla (Wi-Fi, statik Pix BR Code, vCard 3.0, Geo, e-posta, telefon, SMS, takvim etkinliği) %100 çevrimdışı QR oluşturma (PNG, SVG, Unicode metin, Unicode Braille).\n"
+"- Görsel özelleştirme (modül şekilleri, köşe gözü stilleri, ECC H yükseltmeli orta logo, %22 güvenlik sınırı, WCAG kontrast denetimi, ön ayarlar ve yerel zxing-cpp öz-doğrulaması).\n"
+"- Dosyalardan, pano görüntülerinden/dosyalarından, sürükle-bırak ile, etkin pencereden (Ekran Perdesi uyumlu), ekrandan, gezgin nesnesinden ve toplu klasörlerden güçlü çevrimdışı kod çözme (TXT/CSV/JSON dışa aktarma).\n"
+"- Sıkı güvenlik: varsayılan olarak engelleyen (fail-closed) URL izin listesi, punycode/homograf/kısaltıcı uyarıları, çevrimdışı Pix EMV+CRC16 doğrulaması, maskelenmiş Wi-Fi/2FA gizli bilgileri, zamanlı pano temizleme, temizlenmiş günlük kaydı ve isteğe bağlı geçmiş.\n"
+"- QR karşılaştırma aracı, taşınabilir JSON yedeklemeli favoriler ve 17 dilde tam yerelleştirme."

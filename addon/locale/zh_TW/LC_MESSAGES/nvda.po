@@ -1,0 +1,1408 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: nvdaQrKit 1.0.0\n"
+"Report-Msgid-Bugs-To: Melhym Quemel <mpquemel@gmail.com>\n"
+"POT-Creation-Date: 2027-01-01 00:00+0000\n"
+"PO-Revision-Date: 2027-01-01 04:20+0000\n"
+"Last-Translator: NVDA QR Kit Localization Team\n"
+"Language-Team: Traditional Chinese (Taiwan) <zh_TW@li.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:67
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:22 buildVars.py:15
+msgid "NVDA QR Kit"
+msgstr "NVDA QR Kit"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:235
+msgid ""
+"NVDA QR Kit command mode. Press Q for Hub, G generate, L clipboard, F file, "
+"W window, S screen, O object, B batch, C compare, V favorites, H history, R "
+"repeat, P preferences, or Escape to cancel."
+msgstr ""
+"NVDA QR Kit 指令模式。按 Q 開啟中心，G 產生，L 剪貼簿，F 檔案，W 視窗，S 螢幕，O 物件，B 批次掃描，C 比較，V "
+"我的最愛，H 歷史紀錄，R 重複上次結果，P 偏好設定，或按 Escape 取消。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:321
+msgid ""
+"Open the NVDA QR Kit Hub (or enter layered Q-key command mode if enabled)"
+msgstr "開啟 NVDA QR Kit 中心（若已啟用，則進入分層 Q 鍵指令模式）"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:335
+msgid "Enter NVDA QR Kit layered Q-key command mode"
+msgstr "進入 NVDA QR Kit 分層 Q 鍵指令模式"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:345
+msgid "Open Generate QR Code dialog prefilled from current context"
+msgstr "開啟「產生 QR 碼」對話方塊並從目前情境預先填入內容"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:356
+msgid "Quickly generate QR from selected text and copy image to clipboard"
+msgstr "從選取的文字快速產生 QR 碼並將影像複製到剪貼簿"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:370
+msgid "Quickly generate QR from clipboard text and copy image to clipboard"
+msgstr "從剪貼簿文字快速產生 QR 碼並將影像複製到剪貼簿"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:384
+msgid ""
+"Quickly generate QR from navigator object text and copy image to clipboard"
+msgstr "從導航物件文字快速產生 QR 碼並將影像複製到剪貼簿"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:398
+msgid "Read QR code from clipboard image or copied image file"
+msgstr "從剪貼簿影像或已複製的影像檔案讀取 QR 碼"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:407
+msgid "Read QR code from an image file"
+msgstr "從影像檔案讀取 QR 碼"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:416
+msgid "Scan active window for QR codes"
+msgstr "掃描作用中視窗中的 QR 碼"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:426
+msgid "Scan entire screen for QR codes"
+msgstr "掃描整個螢幕中的 QR 碼"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:435
+msgid "Scan current navigator object for QR codes"
+msgstr "掃描目前導航物件中的 QR 碼"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:445
+msgid "Open Batch QR Scan dialog"
+msgstr "開啟批次掃描 QR 碼對話方塊"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:454
+msgid "Open Compare Two QRs dialog"
+msgstr "開啟比較兩個 QR 碼對話方塊"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:463
+msgid "Open NVDA QR Kit Favorites"
+msgstr "開啟 NVDA QR Kit 我的最愛"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:472
+msgid "Open NVDA QR Kit History"
+msgstr "開啟 NVDA QR Kit 歷史紀錄"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:481
+msgid "Repeat the last decoded QR code summary"
+msgstr "重複朗讀上次解碼的 QR 碼摘要"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:490
+msgid "Copy the last decoded QR code content to clipboard"
+msgstr "將上次解碼的 QR 碼內容複製到剪貼簿"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:660
+msgid "active window"
+msgstr "作用中視窗"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:673
+msgid "screen"
+msgstr "螢幕"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:691
+msgid "navigator object"
+msgstr "導航物件"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:800
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:998
+msgid "Enter a name for this favorite QR:"
+msgstr "請輸入這個我的最愛 QR 碼名稱："
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:801
+msgid "Save to favorites"
+msgstr "儲存至我的最愛"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:117
+msgid "NVDA &QR Kit..."
+msgstr "NVDA &QR Kit..."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:267
+msgid "NVDA QR Kit command mode cancelled."
+msgstr "已取消 NVDA QR Kit 指令模式。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:364
+msgid "No selected text found."
+msgstr "找不到選取的文字。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:378
+msgid "No text found on the clipboard."
+msgstr "剪貼簿中找不到文字。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:392
+msgid "Navigator object contains no text."
+msgstr "導航物件不包含文字。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:599
+msgid "The clipboard does not contain an image or an image file."
+msgstr "剪貼簿中不包含影像或影像檔案。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:608
+msgid "File dialogs are unavailable on the secure desktop."
+msgstr "安全桌面上無法使用檔案對話方塊。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:613
+msgid "Select an image file containing a QR code"
+msgstr "選取包含 QR 碼的影像檔案"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:651
+#: addon/globalPlugins/nvdaQrKit/__init__.py:664
+#: addon/globalPlugins/nvdaQrKit/__init__.py:677
+msgid "Screen scanning is disabled on the secure desktop."
+msgstr "安全桌面上已停用螢幕掃描功能。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:683
+msgid "The current navigator object has no visible screen coordinates."
+msgstr "目前的導航物件沒有可見的螢幕座標。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:775
+msgid "Could not copy secret to clipboard."
+msgstr "無法將密鑰複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:793
+msgid "Secret copied to clipboard."
+msgstr "已將密鑰複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:863
+msgid ""
+"QR history is disabled by default for privacy. You can enable it in NVDA "
+"Settings under NVDA QR Kit."
+msgstr "基於隱私考量，QR 碼歷史紀錄預設為停用。您可以在 NVDA 設定的「NVDA QR Kit」類別中加以啟用。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:892
+#: addon/globalPlugins/nvdaQrKit/__init__.py:909
+msgid "No QR code has been read in this session yet."
+msgstr "目前工作階段尚未讀取任何 QR 碼。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:585
+msgid "QR generated, but could not copy image to clipboard."
+msgstr "已產生 QR 碼，但無法將影像複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:783
+msgid "Sensitive QR secret cleared from clipboard."
+msgstr "已從剪貼簿清除敏感的 QR 碼密鑰。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:915
+msgid "Last decoded QR content copied to clipboard."
+msgstr "已將上次解碼的 QR 碼內容複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:645
+msgid "Processing image..."
+msgstr "正在處理影像..."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:703
+msgid "Scanning captured image for QR codes..."
+msgstr "正在掃描擷取的影像以尋找 QR 碼..."
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:727
+msgid ""
+"No QR code found in the {w} by {h} pixel image. Check that the code is not "
+"cropped or heavily blurred."
+msgstr "在這張 {w} × {h} 像素的影像中找不到 QR 碼。請確認條碼未被裁切或過度模糊。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:742
+msgid "1 QR code read: {summary} Opening details."
+msgstr "已讀取 1 個 QR 碼：{summary} 正在開啟詳細資訊。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:749
+msgid "{count} QR codes found in the image. Opening results list."
+msgstr "在影像中找到 {count} 個 QR 碼。正在開啟結果清單。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:787
+msgid ""
+"Secret copied to clipboard. It will be cleared automatically in {sec} "
+"seconds."
+msgstr "已將密鑰複製到剪貼簿，將於 {sec} 秒後自動清除。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:812
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:1014
+msgid "Saved '{name}' to favorites."
+msgstr "已將「{name}」儲存至我的最愛。"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:902
+msgid "{count} QR codes: {details}"
+msgstr "{count} 個 QR 碼：{details}"
+
+#: addon/globalPlugins/nvdaQrKit/__init__.py:577
+msgid ""
+"QR generated and copied to clipboard. Version {ver}, {w} by {h} pixels."
+msgstr "已產生 QR 碼並複製到剪貼簿。版本 {ver}，{w} × {h} 像素。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:98
+msgid "Batch &results:"
+msgstr "批次掃描結果(&R)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:104
+msgid "File"
+msgstr "檔案"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:106
+msgid "QRs"
+msgstr "QR 碼數"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:108
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:83
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:51
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:279
+msgid "Type"
+msgstr "類型"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:110
+msgid "Summary / Status"
+msgstr "摘要 / 狀態"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:194
+msgid "Batch queue cleared."
+msgstr "已清除批次佇列。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:47
+msgid "NVDA QR Kit — Batch Scan"
+msgstr "NVDA QR Kit — 批次掃描"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:61
+msgid "Add &files..."
+msgstr "新增檔案(&F)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:64
+msgid "Select f&older..."
+msgstr "選取資料夾(&O)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:67
+msgid "Clear &queue"
+msgstr "清除佇列(&Q)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:85
+msgid "&Start batch scan"
+msgstr "開始批次掃描(&S)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:89
+msgid "C&ancel scan"
+msgstr "取消掃描(&A)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:114
+msgid "&Inspect selected"
+msgstr "檢視選取項目(&I)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:117
+msgid "Export &TXT..."
+msgstr "匯出 &TXT..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:120
+msgid "Export &CSV..."
+msgstr "匯出 &CSV..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:123
+msgid "Export &JSON..."
+msgstr "匯出 &JSON..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:126
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:98
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:151
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:80
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:298
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:263
+msgid "Clos&e"
+msgstr "關閉(&E)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:163
+msgid "Select image files to scan"
+msgstr "選取要掃描的影像檔案"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:180
+msgid "Select folder containing QR images"
+msgstr "選取包含 QR 碼影像的資料夾"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:297
+msgid "Scanning image {idx} of {total}..."
+msgstr "正在掃描第 {idx} / {total} 張影像..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:306
+msgid "Cancelling batch scan..."
+msgstr "正在取消批次掃描..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:76
+msgid "Include su&bfolders"
+msgstr "包含子資料夾(&B)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:153
+msgid "Queued paths: {count}"
+msgstr "佇列中的路徑數：{count}"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:269
+msgid ""
+"Batch scan finished: {files} file(s) processed, {qrs} QR code(s) decoded, "
+"{errors} error(s)."
+msgstr "批次掃描完成：已處理 {files} 個檔案，已解碼 {qrs} 個 QR 碼，{errors} 個錯誤。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:316
+msgid "No QR codes were decoded from the selected file."
+msgstr "無法從選取的檔案解碼出任何 QR 碼。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:239
+msgid "Error"
+msgstr "錯誤"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:330
+msgid "Export batch report ({fmt})"
+msgstr "匯出批次掃描報告 ({fmt})"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:172
+msgid "{count} path(s) queued for batch scan."
+msgstr "已將 {count} 個路徑加入批次掃描佇列。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:186
+msgid "Folder queued. {count} path(s) in queue."
+msgstr "已將資料夾加入佇列。佇列中共有 {count} 個路徑。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:244
+msgid "No QR found"
+msgstr "找不到 QR 碼"
+
+#: addon/globalPlugins/nvdaQrKit/ui/batch_scan_dialog.py:340
+msgid "Batch report saved ({fmt})."
+msgstr "已儲存批次掃描報告 ({fmt})。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:53
+msgid "Image file"
+msgstr "影像檔案"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:55
+msgid "Clipboard image"
+msgstr "剪貼簿影像"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:57
+msgid "Saved favorite"
+msgstr "已儲存的我的最愛"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:59
+msgid "Raw text"
+msgstr "原始文字"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:64
+msgid "QR &1 source:"
+msgstr "QR 碼 &1 來源："
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:71
+msgid "QR &2 source:"
+msgstr "QR 碼 &2 來源："
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:86
+msgid "Comparison &report:"
+msgstr "比較報告(&R)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:40
+msgid "NVDA QR Kit — Compare Two QRs"
+msgstr "NVDA QR Kit — 比較兩個 QR 碼"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:78
+msgid "C&ompare QRs"
+msgstr "比較 QR 碼(&O)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:94
+msgid "&Copy report"
+msgstr "複製報告(&C)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:124
+msgid "QR 1 file path or text"
+msgstr "QR 碼 1 檔案路徑或文字"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:124
+msgid "QR 2 file path or text"
+msgstr "QR 碼 2 檔案路徑或文字"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:126
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:401
+msgid "Browse..."
+msgstr "瀏覽..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:128
+msgid "(No favorites saved)"
+msgstr "（尚未儲存任何我的最愛）"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:130
+msgid "QR 1 favorite"
+msgstr "QR 碼 1 我的最愛"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:130
+msgid "QR 2 favorite"
+msgstr "QR 碼 2 我的最愛"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:155
+msgid "Select QR image file"
+msgstr "選取 QR 碼影像檔案"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:258
+msgid "Comparison report copied to clipboard."
+msgstr "已將比較報告複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:234
+msgid "Differences:"
+msgstr "差異："
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:195
+msgid "{side}: please select an image file."
+msgstr "{side}：請選取一個影像檔案。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:177
+msgid "{side}: please enter text to compare."
+msgstr "{side}：請輸入要比較的文字。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:182
+msgid "{side}: no saved favorite available."
+msgstr "{side}：沒有可用的已儲存我的最愛。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:189
+msgid "{side}: clipboard does not contain an image or image file."
+msgstr "{side}：剪貼簿中不包含影像或影像檔案。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/compare_dialog.py:217
+msgid "No QR code found in {label}."
+msgstr "在 {label} 中找不到 QR 碼。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:104
+msgid "&Structured summary:"
+msgstr "結構化摘要(&S)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:126
+msgid "Full &raw content:"
+msgstr "完整原始內容(&R)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:178
+msgid "Safe"
+msgstr "安全"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:180
+msgid "Warning"
+msgstr "警告"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:182
+msgid "Sensitive"
+msgstr "敏感"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:184
+msgid "Blocked"
+msgstr "已封鎖"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:45
+msgid "NVDA QR Kit — Decoded QR Result"
+msgstr "NVDA QR Kit — QR 碼解碼結果"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:59
+msgid ""
+"Source: {source} ({width} x {height} px) — {count} QR code(s) found in {ms} "
+"ms."
+msgstr "來源：{source}（{width} × {height} 像素）— 耗時 {ms} 毫秒，找到 {count} 個 QR 碼。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:75
+msgid "Detected &QR codes:"
+msgstr "偵測到的 &QR 碼："
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:81
+msgid "#"
+msgstr "#"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:85
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:281
+msgid "Summary"
+msgstr "摘要"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:87
+msgid "Position"
+msgstr "位置"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:89
+msgid "Security"
+msgstr "安全性"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:113
+msgid "Show &hidden secret on screen"
+msgstr "在螢幕上顯示隱藏的密鑰(&H)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:117
+msgid "Copy &key/secret"
+msgstr "複製密鑰/密碼(&K)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:135
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:65
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:285
+msgid "&Copy content"
+msgstr "複製內容(&C)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:141
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:223
+msgid "&Open in browser..."
+msgstr "在瀏覽器中開啟(&O)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:146
+msgid "Save to fa&vorites..."
+msgstr "儲存至我的最愛(&V)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:254
+msgid "QR content copied to clipboard."
+msgstr "已將 QR 碼內容複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:257
+msgid "Could not copy to clipboard."
+msgstr "無法複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:302
+msgid "Confirm opening web link"
+msgstr "確認開啟網頁連結"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:227
+msgid "Opening blocked for security"
+msgstr "基於安全考量已封鎖開啟"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:232
+msgid "Copy &Pix Copy and Paste"
+msgstr "複製 &Pix 複製貼上碼"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:274
+msgid "Pix Copy and Paste code copied to clipboard."
+msgstr "已將 Pix 複製貼上碼複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:281
+msgid "Opening this link is blocked for security."
+msgstr "基於安全考量，已封鎖開啟此連結。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:287
+msgid ""
+"Open this web link in your default browser?\n"
+"\n"
+"Scheme: {scheme}\n"
+"Destination domain: {domain}\n"
+"Full link: {url}{warnings}"
+msgstr ""
+"要在預設瀏覽器中開啟此網頁連結嗎？\n"
+"\n"
+"通訊協定：{scheme}\n"
+"目標網域：{domain}\n"
+"完整連結：{url}{warnings}"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:313
+msgid "Opening link in browser."
+msgstr "正在瀏覽器中開啟連結。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/decode_result_dialog.py:316
+msgid "Could not open link in browser."
+msgstr "無法在瀏覽器中開啟連結。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:43
+msgid "Saved &favorites:"
+msgstr "已儲存的我的最愛(&F)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:49
+msgid "Name"
+msgstr "名稱"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:53
+msgid "ECC"
+msgstr "容錯"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:55
+msgid "Preset"
+msgstr "預設集"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:57
+msgid "Created"
+msgstr "建立時間"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:150
+msgid "New name for favorite:"
+msgstr "我的最愛的新名稱："
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:150
+msgid "Rename favorite"
+msgstr "重新命名我的最愛"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:171
+msgid "Confirm delete"
+msgstr "確認刪除"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:269
+msgid "Recent QR &history:"
+msgstr "最近的 QR 碼歷史紀錄(&H)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:275
+msgid "Timestamp"
+msgstr "時間戳記"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:277
+msgid "Action"
+msgstr "操作"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:359
+msgid "History item removed."
+msgstr "已移除歷史紀錄項目。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:365
+msgid "Permanently delete all saved QR history?"
+msgstr "確定要永久刪除所有已儲存的 QR 碼歷史紀錄嗎？"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:366
+msgid "Confirm clear history"
+msgstr "確認清除歷史紀錄"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:31
+msgid "NVDA QR Kit — Favorites"
+msgstr "NVDA QR Kit — 我的最愛"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:61
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:222
+msgid "&Generate QR"
+msgstr "產生 QR 碼(&G)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:68
+msgid "&Rename..."
+msgstr "重新命名(&R)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:71
+msgid "&Delete"
+msgstr "刪除(&D)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:74
+msgid "E&xport JSON..."
+msgstr "匯出 JSON(&X)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:77
+msgid "&Import JSON..."
+msgstr "匯入 JSON(&I)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:143
+msgid "Favorite content copied to clipboard."
+msgstr "已將我的最愛內容複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:183
+msgid "Favorite deleted."
+msgstr "已刪除我的最愛項目。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:191
+msgid "Export favorites backup"
+msgstr "匯出我的最愛備份"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:210
+msgid "Import favorites backup"
+msgstr "匯入我的最愛備份"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:257
+msgid "NVDA QR Kit — History"
+msgstr "NVDA QR Kit — 歷史紀錄"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:289
+msgid "&Regenerate QR"
+msgstr "重新產生 QR 碼(&R)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:292
+msgid "&Delete item"
+msgstr "刪除此項目(&D)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:295
+msgid "C&lear all history"
+msgstr "清除所有歷史紀錄(&L)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:343
+msgid "History content copied to clipboard."
+msgstr "已將歷史紀錄內容複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:378
+msgid "All QR history cleared."
+msgstr "已清除所有 QR 碼歷史紀錄。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:170
+msgid "Delete favorite '{name}'?"
+msgstr "確定要刪除我的最愛「{name}」嗎？"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:161
+msgid "Favorite renamed to '{name}'."
+msgstr "已將我的最愛重新命名為「{name}」。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:200
+msgid "Exported {count} favorite(s)."
+msgstr "已匯出 {count} 個我的最愛項目。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/favorites_dialog.py:220
+msgid "Imported {count} favorite(s)."
+msgstr "已匯入 {count} 個我的最愛項目。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:113
+msgid "Free text"
+msgstr "自由文字"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:115
+msgid "Web link (URL)"
+msgstr "網頁連結 (URL)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:117
+msgid "Wi-Fi network"
+msgstr "Wi-Fi 網路"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:119
+msgid "Pix static (BR Code)"
+msgstr "靜態 Pix 收款碼 (BR Code)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:121
+msgid "Contact (vCard 3.0)"
+msgstr "聯絡人 (vCard 3.0)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:123
+msgid "Location (Geo)"
+msgstr "地理位置 (Geo)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:125
+msgid "Email (mailto)"
+msgstr "電子郵件 (mailto)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:127
+msgid "Phone number (tel)"
+msgstr "電話號碼 (tel)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:129
+msgid "SMS message"
+msgstr "簡訊訊息"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:131
+msgid "Calendar event (iCalendar)"
+msgstr "行事曆事件 (iCalendar)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:135
+msgid "Content &type:"
+msgstr "內容類型(&T)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:171
+msgid "&Content:"
+msgstr "內容(&C)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:188
+msgid "Appearance preset"
+msgstr "外觀預設集"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:237
+msgid "Generated image summary"
+msgstr "產生的影像摘要"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:299
+msgid "Error correction level:"
+msgstr "容錯等級："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:311
+msgid "Scale (pixels per module):"
+msgstr "縮放比例（每模組像素數）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:319
+msgid "Quiet zone (modules, recommended 4+):"
+msgstr "靜區留白（模組數，建議 4 以上）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:328
+msgid "QR version:"
+msgstr "QR 版本："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:345
+msgid "Module color (hex)"
+msgstr "模組色彩（十六進位）"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:351
+msgid "Background color (hex)"
+msgstr "背景色彩（十六進位）"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:363
+msgid "Module shape:"
+msgstr "模組形狀："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:381
+msgid "Corner eye style:"
+msgstr "定位角樣式："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:399
+msgid "Central logo file path"
+msgstr "中央標誌檔案路徑"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:413
+msgid "Logo coverage percentage (8 to 22%, ECC H enforced):"
+msgstr "標誌覆蓋比例（8% 至 22%，強制套用 H 級容錯）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:718
+msgid "Enter a name for this custom preset:"
+msgstr "請輸入這個自訂預設集的名稱："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:718
+msgid "Save custom preset"
+msgstr "儲存自訂預設集"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:943
+msgid "Copy Unicode half-block text to clipboard"
+msgstr "將 Unicode 半方塊文字複製到剪貼簿"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:944
+msgid "Copy Unicode Braille pattern (U+2800-U+28FF) to clipboard"
+msgstr "將 Unicode 點字圖樣 (U+2800-U+28FF) 複製到剪貼簿"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:945
+msgid "Save Unicode text / Braille to .txt file..."
+msgstr "將 Unicode 文字 / 點字儲存為 .txt 檔案..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:949
+msgid ""
+"Choose tactile or text export format. Note: Unicode Braille is intended for "
+"tactile exploration or embossing; a single-line Braille display shows one "
+"row at a time and does not replace a PNG/SVG image for phone cameras."
+msgstr ""
+"請選擇觸覺或文字匯出格式。注意：Unicode 點字適用於觸覺探索或點字壓印；單行點字顯示器一次只能顯示一列，無法取代供手機相機掃描的 PNG/SVG "
+"影像。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:954
+msgid "Export text or Braille QR"
+msgstr "匯出文字或點字 QR 碼"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:998
+msgid "Add to favorites"
+msgstr "加入我的最愛"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:83
+msgid "NVDA QR Kit — Generate QR Code"
+msgstr "NVDA QR Kit — 產生 QR 碼"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:152
+msgid "Fill from se&lection"
+msgstr "從選取文字填入(&L)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:156
+msgid "Fill from clipb&oard"
+msgstr "從剪貼簿填入(&O)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:160
+msgid "Fill from &navigator object"
+msgstr "從導航物件填入(&N)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:186
+msgid "Appearance &preset:"
+msgstr "外觀預設集(&P)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:196
+msgid "Save c&ustom preset..."
+msgstr "儲存自訂預設集(&U)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:206
+msgid "&Advanced appearance and error options..."
+msgstr "進階外觀與容錯選項(&A)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:248
+msgid "Copy &image"
+msgstr "複製影像(&I)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:251
+msgid "Save PNG &file..."
+msgstr "儲存 PNG 檔案(&F)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:254
+msgid "Save &SVG..."
+msgstr "儲存 &SVG..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:257
+msgid "Export text / &Braille..."
+msgstr "匯出文字 / 點字(&B)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:260
+msgid "Add to fa&vorites..."
+msgstr "加入我的最愛(&V)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:404
+msgid "Clear"
+msgstr "清除"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:456
+msgid "Wi-Fi network name (SSID):"
+msgstr "Wi-Fi 網路名稱 (SSID)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:459
+msgid "Security:"
+msgstr "加密方式："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:466
+msgid "Password:"
+msgstr "密碼："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:531
+msgid "Build content from &wizard fields"
+msgstr "根據精靈欄位建立內容(&W)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:617
+msgid "Structured QR content built and verified."
+msgstr "已建立並驗證結構化 QR 碼內容。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:692
+msgid "Advanced options shown."
+msgstr "已顯示進階選項。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:696
+msgid "Advanced options hidden."
+msgstr "已隱藏進階選項。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:704
+msgid "Select central logo image (PNG, JPEG, BMP, or WebP)"
+msgstr "選取中央標誌影像（PNG、JPEG、BMP 或 WebP）"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:767
+msgid "Please enter or fill some content before generating a QR code."
+msgstr "請先輸入或填入內容，再產生 QR 碼。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:889
+msgid "QR image copied to clipboard."
+msgstr "已將 QR 碼影像複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:892
+msgid "Could not copy QR image to clipboard."
+msgstr "無法將 QR 碼影像複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:900
+msgid "Save QR Code as PNG"
+msgstr "將 QR 碼儲存為 PNG"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:922
+msgid "Save QR Code as SVG"
+msgstr "將 QR 碼儲存為 SVG"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:967
+msgid "Unicode text QR copied to clipboard."
+msgstr "已將 Unicode 文字 QR 碼複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:154
+msgid "Selection"
+msgstr "選取文字"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:158
+msgid "Clipboard"
+msgstr "剪貼簿"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:162
+msgid "Navigator object"
+msgstr "導航物件"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:231
+msgid "Generated image su&mmary:"
+msgstr "產生的影像摘要(&M)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:336
+msgid "Use explicit UTF-8 ECI encoding for international text"
+msgstr "對多語系文字明確啟用 UTF-8 ECI 編碼"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:343
+msgid "Module color (hex):"
+msgstr "模組色彩（十六進位）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:349
+msgid "Background color (hex):"
+msgstr "背景色彩（十六進位）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:367
+msgid "Square (standard)"
+msgstr "方形（標準）"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:369
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:387
+msgid "Rounded"
+msgstr "圓角"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:371
+msgid "Dots / Circles"
+msgstr "圓點 / 圓形"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:373
+msgid "Diamonds"
+msgstr "菱形"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:385
+msgid "Square"
+msgstr "方形"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:389
+msgid "Circular"
+msgstr "圓形"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:397
+msgid "Central logo (PNG/JPG/BMP/WebP):"
+msgstr "中央標誌 (PNG/JPG/BMP/WebP)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:433
+msgid "Content type set to {mode}."
+msgstr "內容類型已設為：{mode}。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:472
+msgid "Pix key (CPF, CNPJ, email, +55 phone, or UUID):"
+msgstr "Pix 金鑰（CPF、CNPJ、電子郵件、+55 手機號碼或 UUID）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:474
+msgid "Recipient name (max 25 ASCII chars):"
+msgstr "收款人姓名（最多 25 個 ASCII 字元）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:476
+msgid "City (max 15 ASCII chars):"
+msgstr "城市（最多 15 個 ASCII 字元）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:478
+msgid "Amount in BRL (optional, e.g. 24.50):"
+msgstr "金額（巴西雷亞爾 BRL，選填，例如 24.50）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:480
+msgid "Transaction ID / TxID (optional, default ***):"
+msgstr "交易編號 / TxID（選填，預設為 ***）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:482
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:528
+msgid "Description (optional):"
+msgstr "說明備註（選填）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:627
+msgid "Filled content from {source} ({count} characters)."
+msgstr "已從{source}填入內容（共 {count} 個字元）。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:641
+msgid "{used} of {limit} bytes available at error correction level {ecc}"
+msgstr "在容錯等級 {ecc} 下已使用 {used} / {limit} 位元組"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:650
+msgid "Contrast ratio: {ratio:.2f}:1 ({rating})"
+msgstr "對比度：{ratio:.2f}:1（{rating}）"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:655
+msgid "inverted polarity"
+msgstr "反相極性"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:659
+msgid "Enter valid hex colors such as #000000 and #FFFFFF."
+msgstr "請輸入有效的十六進位色碼，例如 #000000 與 #FFFFFF。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:745
+msgid "Custom preset '{name}' saved."
+msgstr "已儲存自訂預設集「{name}」。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:833
+msgid ""
+"Warning: generated QR failed local readability verification. Reduce logo "
+"size or improve contrast before sharing."
+msgstr "警告：產生的 QR 碼未通過本機可讀性驗證。分享前請縮小標誌尺寸或提高對比度。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:909
+msgid "PNG file saved."
+msgstr "已儲存 PNG 檔案。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:912
+msgid "Could not save PNG file."
+msgstr "無法儲存 PNG 檔案。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:931
+msgid "SVG vector file saved."
+msgstr "已儲存 SVG 向量檔案。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:934
+msgid "Could not save SVG file."
+msgstr "無法儲存 SVG 檔案。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:971
+msgid "Unicode Braille QR copied to clipboard."
+msgstr "已將 Unicode 點字 QR 碼複製到剪貼簿。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:330
+msgid "Auto"
+msgstr "自動"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:468
+msgid "Hidden network"
+msgstr "隱藏網路"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:485
+msgid "Full name:"
+msgstr "姓名："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:487
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:515
+msgid "Phone number:"
+msgstr "電話號碼："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:489
+msgid "Email address:"
+msgstr "電子郵件地址："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:491
+msgid "Company / Organization:"
+msgstr "公司 / 機構："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:493
+msgid "Website URL:"
+msgstr "網站網址："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:495
+msgid "Note:"
+msgstr "備註："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:683
+msgid "Preset applied: {name}. {desc}"
+msgstr "已套用預設集：{name}。{desc}"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:871
+msgid "Generating and verifying QR code..."
+msgstr "正在產生並驗證 QR 碼..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:498
+msgid "Latitude (e.g. -22.9068):"
+msgstr "緯度（例如 -22.9068）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:500
+msgid "Longitude (e.g. -43.1729):"
+msgstr "經度（例如 -43.1729）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:502
+msgid "Place label (optional):"
+msgstr "地點標籤（選填）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:975
+msgid "Save text and Braille QR"
+msgstr "儲存文字與點字 QR 碼"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:505
+msgid "Recipient email address:"
+msgstr "收件人電子郵件地址："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:507
+msgid "Subject (optional):"
+msgstr "主旨（選填）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:509
+msgid "Message body (optional):"
+msgstr "訊息內文（選填）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:842
+msgid ""
+"QR generated with low contrast warning ({ratio:.1f} to 1). Scanners may "
+"fail."
+msgstr "已產生 QR 碼，但出現低對比度警告（{ratio:.1f} 比 1）。掃描器可能無法辨識。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:850
+msgid ""
+"QR generated and verified. Version {ver}, {w} by {h} pixels, contrast "
+"{ratio:.1f} to 1."
+msgstr "已產生並驗證 QR 碼。版本 {ver}，{w} × {h} 像素，對比度 {ratio:.1f} 比 1。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:990
+msgid "Text and Braille QR file saved."
+msgstr "已儲存文字與點字 QR 碼檔案。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:512
+msgid "Telephone number (e.g. +5521999999999):"
+msgstr "電話號碼（例如 +5521999999999）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:517
+msgid "SMS message text:"
+msgstr "簡訊文字內容："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:520
+msgid "Event title:"
+msgstr "事件標題："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:522
+msgid "Start date/time (YYYYMMDD or YYYYMMDDTHHMMSS):"
+msgstr "開始日期/時間（YYYYMMDD 或 YYYYMMDDTHHMMSS）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:524
+msgid "End date/time (optional):"
+msgstr "結束日期/時間（選填）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/generate_dialog.py:526
+msgid "Location (optional):"
+msgstr "地點（選填）："
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:61
+msgid "Read QR from c&lipboard — image detected (L)"
+msgstr "從剪貼簿讀取 QR 碼 — 偵測到影像(&L)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:64
+msgid "Read QR from c&lipboard (L)"
+msgstr "從剪貼簿讀取 QR 碼(&L)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:38
+msgid "NVDA QR Kit — Hub"
+msgstr "NVDA QR Kit — 中心"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:52
+msgid ""
+"Choose an action below, press its shortcut letter directly, press Ctrl+V to "
+"read a QR code from the clipboard, or press F1 for the manual."
+msgstr "請選擇下方操作，或直接按下對應的快捷鍵字母；按 Ctrl+V 可立即從剪貼簿讀取 QR 碼，按 F1 開啟使用手冊。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:68
+msgid "&Generate QR... (G)"
+msgstr "產生 QR 碼(&G)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:70
+msgid "Read QR from &file... (F)"
+msgstr "從檔案讀取 QR 碼(&F)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:73
+msgid "Scan previous &window (W)"
+msgstr "掃描上一個視窗(&W)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:75
+msgid "Scan entire &screen (S)"
+msgstr "掃描整個螢幕(&S)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:77
+msgid "Scan navigator &object (O)"
+msgstr "掃描導航物件(&O)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:79
+msgid "&Batch scan folder or files... (B)"
+msgstr "批次掃描資料夾或檔案(&B)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:81
+msgid "&Compare two QRs... (C)"
+msgstr "比較兩個 QR 碼(&C)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:83
+msgid "Fa&vorites... (V)"
+msgstr "我的最愛(&V)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:113
+msgid "Clos&e (Esc)"
+msgstr "關閉(&E) (Esc)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:87
+msgid "&History... (H)"
+msgstr "歷史紀錄(&H)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:92
+msgid "&Repeat last result (R)"
+msgstr "重複上次結果(&R)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/hub_dialog.py:94
+msgid "&Preferences... (P)"
+msgstr "偏好設定(&P)..."
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:32
+msgid "Default &error correction level:"
+msgstr "預設容錯等級(&E)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:53
+msgid "Default module &scale (pixels per module):"
+msgstr "預設模組縮放比例（每模組像素數）(&S)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:62
+msgid "Default &quiet zone (modules, ISO minimum 4):"
+msgstr "預設靜區留白（模組數，ISO 最低標準為 4）(&Q)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:72
+msgid "Default appearance &preset:"
+msgstr "預設外觀預設集(&P)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:99
+msgid "&Maximum image file size to decode (MB):"
+msgstr "允許解碼的最大影像檔案大小 (MB)(&M)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:108
+msgid ""
+"Auto-clear copied se&crets from clipboard after (seconds, 0 to disable):"
+msgstr "自動清除剪貼簿中已複製密鑰的等待時間（秒，設為 0 表示停用）(&C)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:138
+msgid "Maximum history &items to keep:"
+msgstr "保留的最大歷史紀錄項目數(&I)："
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:163
+msgid "Saved QR history deleted."
+msgstr "已刪除儲存的 QR 碼歷史紀錄。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:166
+msgid "No saved QR history file was found."
+msgstr "找不到已儲存的 QR 碼歷史紀錄檔案。"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:194
+msgid ""
+"You disabled QR history, but an existing history file is still on disk. Do "
+"you want to delete it permanently now?"
+msgstr "您已停用 QR 碼歷史紀錄，但磁碟上仍有先前的歷史紀錄檔案。是否要立即永久刪除？"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:198
+msgid "Delete existing QR history?"
+msgstr "要刪除現有的 QR 碼歷史紀錄嗎？"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:36
+msgid "L — Low (7% recovery)"
+msgstr "L — 低（7% 容錯還原）"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:38
+msgid "M — Medium (15% recovery, recommended)"
+msgstr "M — 中（15% 容錯還原，建議）"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:40
+msgid "Q — Quartile (25% recovery)"
+msgstr "Q — 較高（25% 容錯還原）"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:42
+msgid "H — High (30% recovery, best for logos)"
+msgstr "H — 高（30% 容錯還原，最適合搭配標誌）"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:86
+msgid "&Automatically verify generated QR codes locally"
+msgstr "自動於本機驗證產生的 QR 碼(&A)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:93
+msgid "Play subtle progress &tones"
+msgstr "播放柔和的進度提示音(&T)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:119
+msgid ""
+"Use &layered Q-key command mode on NVDA+Control+Shift+Q (instead of opening "
+"the Hub immediately)"
+msgstr "按下 NVDA+Control+Shift+Q 時使用分層 Q 鍵指令模式（而非立即開啟中心）(&L)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:131
+msgid "Enable local QR &history (off by default for privacy)"
+msgstr "啟用本機 QR 碼歷史紀錄（基於隱私考量預設關閉）(&H)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:149
+msgid "E&xclude sensitive codes (Wi-Fi passwords, 2FA) from history"
+msgstr "從歷史紀錄中排除敏感條碼（Wi-Fi 密碼、雙重驗證 2FA）(&X)"
+
+#: addon/globalPlugins/nvdaQrKit/ui/settings_panel.py:156
+msgid "Clear sa&ved history now"
+msgstr "立即清除已儲存的歷史紀錄(&V)"
+
+#: buildVars.py:17
+msgid ""
+"100% offline accessible QR Code generator, customizer, reader, and verifier "
+"for NVDA. Generate PNG, SVG, text, and Unicode Braille QR codes from typed "
+"text, selection, clipboard, navigator object, or structured wizards (URL, "
+"Wi-Fi, static Pix BR Code, vCard, Geo, email, phone, SMS, calendar event) "
+"with WCAG contrast checking, visual presets, central logo safety limits, and"
+" local round-trip verification. Decode single or multiple QR codes from "
+"files, clipboard images or copied files, drag-and-drop, active window, "
+"screen, navigator object, or batch folders with offline EMV/CRC16 Pix "
+"verification, strict URL safety filtering, sensitive secret masking, QR "
+"comparison, favorites, and opt-in history."
+msgstr ""
+"專為 NVDA 打造的 100% 離線無障礙 QR "
+"碼產生、自訂、讀取與驗證工具套件。支援從輸入文字、選取文字、剪貼簿、導航物件或結構化精靈（URL、Wi-Fi、靜態 Pix BR "
+"Code、vCard、地理位置、電子郵件、電話、簡訊、行事曆事件）產生 PNG、SVG、文字與 Unicode 點字 QR 碼，並提供 WCAG "
+"對比度檢查、視覺預設集、中央標誌安全覆蓋上限及本機往返驗證。支援從影像檔案、剪貼簿影像或已複製的檔案、拖放、作用中視窗、整個螢幕、導航物件或批次資料夾解碼單一或多個"
+" QR 碼，內建離線 EMV/CRC16 Pix 驗證、嚴格的 URL 安全篩選、敏感密鑰遮蔽、QR 碼比較、我的最愛以及選擇性啟用的歷史紀錄。"
+
+#: buildVars.py:29
+msgid ""
+"Initial 1.0.0 release for NVDA 2026.1+ (64-bit, Python 3.13+).\n"
+"- Single default shortcut (NVDA+Control+Shift+Q) opens the NVDA QR Kit Hub with direct single-letter commands and optional layered Q-mode.\n"
+"- 100% offline QR generation (PNG, SVG, Unicode text, Unicode Braille) with structured wizards (Wi-Fi, static Pix BR Code, vCard 3.0, Geo, email, phone, SMS, calendar event).\n"
+"- Visual customization (module shapes, eye styles, central logo with ECC H promotion, 22% safety cap, WCAG contrast audit, presets, and local zxing-cpp self-verification).\n"
+"- Robust offline decoding from files, clipboard images/files, drag-and-drop, active window (Screen Curtain compatible), screen, navigator object, and batch folders (TXT/CSV/JSON export).\n"
+"- Strict security: fail-closed URL allowlist, punycode/homograph/shortener warnings, offline Pix EMV+CRC16 validation, masked Wi-Fi/2FA secrets, timed clipboard clear, sanitized logging, and opt-in history.\n"
+"- QR comparison tool, favorites with portable JSON backup, and full localization in 17 languages."
+msgstr ""
+"適用於 NVDA 2026.1 以上版本（64 位元，Python 3.13+）的 1.0.0 首次正式版。\n"
+"- 單一預設快速鍵（NVDA+Control+Shift+Q）即可開啟 NVDA QR Kit 中心，支援單字母直達指令與選用的分層 Q 鍵模式。\n"
+"- 100% 離線 QR 碼產生（PNG、SVG、Unicode 文字、Unicode 點字），內建結構化精靈（Wi-Fi、靜態 Pix BR Code、vCard 3.0、地理位置、電子郵件、電話、簡訊、行事曆事件）。\n"
+"- 視覺自訂功能（模組形狀、定位角樣式、自動提升至 H 級容錯的中央標誌、22% 安全覆蓋上限、WCAG 對比度審查、外觀預設集，以及本機 zxing-cpp 自我驗證）。\n"
+"- 強大的離線解碼能力，支援從檔案、剪貼簿影像／檔案、拖放、作用中視窗（相容螢幕黑幕）、整個螢幕、導航物件及批次資料夾讀取（支援匯出 TXT/CSV/JSON 報告）。\n"
+"- 嚴格的安全防護：預設封鎖的 URL 允許清單、Punycode／同形字網域／短網址警告、離線 Pix EMV+CRC16 驗證、Wi-Fi／2FA 敏感密鑰遮蔽、定時自動清除剪貼簿、去識別化日誌以及選擇性啟用的歷史紀錄。\n"
+"- 內建 QR 碼比較工具、支援可攜式 JSON 備份的我的最愛，以及 17 種語言的完整在地化。"

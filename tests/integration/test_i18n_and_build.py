@@ -35,7 +35,7 @@ def test_vendor_manifest_and_clean_addon_package_build(tmp_path: Path) -> None:
     with zipfile.ZipFile(pkg_path, "r") as zf:
         names = set(zf.namelist())
         assert "manifest.ini" in names
-        assert "COPYING.txt" in names
+        assert "LICENSE" in names
         assert "THIRD_PARTY_LICENSES.txt" in names
         assert "installTasks.py" in names
 

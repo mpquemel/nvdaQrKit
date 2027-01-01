@@ -270,7 +270,7 @@ NVDA QR Kit 能透過 Windows 的 `PrintWindow`（`PW_RENDERFULLCONTENT`）擷�
 
 ## 7. 授權條款與第三方致謝
 
-NVDA QR Kit 為自由軟體，依據 **GNU 通用公共授權條款第 2 版**（`COPYING.txt`）授權釋出。
+NVDA QR Kit 為自由軟體，依據 **GNU 通用公共授權條款第 2 版**（`LICENSE`）授權釋出。
 
 內建離線執行期程式庫（完整授權聲明請參閱 `THIRD_PARTY_LICENSES.txt`）：
 - **Segno 1.6.6** — BSD-3-Clause（純 Python 實作的 ISO/IEC 18004 QR 碼編碼器）。

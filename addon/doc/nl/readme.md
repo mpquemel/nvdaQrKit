@@ -270,7 +270,7 @@ Alle gebruikersgegevens (`favorites.json`, `presets.json` en opt-in `history.jso
 
 ## 7. Licentie en vermelding van derden
 
-NVDA QR Kit is vrije software onder de licentie **GNU General Public License v2.0** (`COPYING.txt`).
+NVDA QR Kit is vrije software onder de licentie **GNU General Public License v2.0** (`LICENSE`).
 
 Gebundelde offline runtimebibliotheken (volledige licentievermeldingen in `THIRD_PARTY_LICENSES.txt`):
 - **Segno 1.6.6** — BSD-3-Clause (pure Python ISO/IEC 18004 QR-codeerder).

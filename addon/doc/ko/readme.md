@@ -270,7 +270,7 @@ QR 코드를 생성한 후 **텍스트 / 점자 내보내기...**(`Alt+B`)를 �
 
 ## 7. 라이선스 및 서드파티 크레딧
 
-NVDA QR Kit은 **GNU General Public License v2.0**(`COPYING.txt`) 라이선스에 따라 배포되는 자유 소프트웨어입니다.
+NVDA QR Kit은 **GNU General Public License v2.0**(`LICENSE`) 라이선스에 따라 배포되는 자유 소프트웨어입니다.
 
 내장된 오프라인 런타임 라이브러리(전체 라이선스 고지는 `THIRD_PARTY_LICENSES.txt` 참조):
 - **Segno 1.6.6** — BSD-3-Clause (순수 Python ISO/IEC 18004 QR 인코더).

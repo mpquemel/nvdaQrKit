@@ -270,7 +270,7 @@ All user data (`favorites.json`, `presets.json`, and opt-in `history.json`) is s
 
 ## 7. License and Third-Party Credits
 
-NVDA QR Kit is free software licensed under the **GNU General Public License v2.0** (`COPYING.txt`).
+NVDA QR Kit is free software licensed under the **GNU General Public License v2.0** (`LICENSE`).
 
 Bundled offline runtime libraries (full license notices in `THIRD_PARTY_LICENSES.txt`):
 - **Segno 1.6.6** — BSD-3-Clause (pure-Python ISO/IEC 18004 QR encoder).

@@ -4,14 +4,14 @@
 **Add-on Name / ID:** `NVDA QR Kit` / `nvdaQrKit`  
 **Package Version:** `1.0.0`  
 **Target Compatibility:** NVDA `2026.1`+ (64-bit, Python 3.13+; last tested target `2026.3.3`)  
-**License:** GPL-2.0 (`COPYING.txt`) + bundled third-party notices (`THIRD_PARTY_LICENSES.txt`)
+**License:** GPL-2.0 (`LICENSE`) + bundled third-party notices (`THIRD_PARTY_LICENSES.txt`)
 
 ---
 
 ## 1. What Was Implemented (Complete MVP + v1)
 
 ### Identity, Configuration & Packaging
-- Full AddonTemplate-compatible layout (`buildVars.py`, `sconstruct`, `SConscript`, `manifest.ini.tpl`, `manifest-translated.ini.tpl`, `style.css`, `site_scons/`, `addon/installTasks.py`, `COPYING.txt`, `THIRD_PARTY_LICENSES.txt`, `CHANGELOG.md`).
+- Full AddonTemplate-compatible layout (`buildVars.py`, `sconstruct`, `SConscript`, `manifest.ini.tpl`, `manifest-translated.ini.tpl`, `style.css`, `site_scons/`, `addon/installTasks.py`, `LICENSE`, `THIRD_PARTY_LICENSES.txt`, `CHANGELOG.md`).
 - Isolated `vendor_loader.py` loading vendored Windows 64-bit runtime packages without polluting global `sys.path` or `PATH`, managing `os.add_dll_directory()` handles cleanly, checking preloaded `PIL` compatibility defensively, and degrading gracefully to pure-Python `Segno` generation if a native binary fails to load.
 - Vendored Windows runtime wheels locked by SHA-256 via `tools/vendor_sync.py` and verified against `addon/globalPlugins/nvdaQrKit/vendor/VENDOR_MANIFEST.json` (119 files):
   - `segno==1.6.6` (`segno-1.6.6-py3-none-any.whl`, BSD-3-Clause)
@@ -95,7 +95,7 @@ python3 tools/build.py
 - **I18N audit (`tools/check_i18n.py`):** **PASSED** (all 17 languages × 324 POT strings + 17 manuals; 18 `manifest.ini` files validated with `ConfigObj`).
 - **Build artifact:**
   - File: `dist/nvdaQrKit-1.0.0.nvda-addon`
-  - Entries: `202` files (`manifest.ini`, `installTasks.py`, `COPYING.txt`, `THIRD_PARTY_LICENSES.txt`, 17 `.mo`, 17 translated `manifest.ini`, 17 `readme.html`, 119 verified `vendor/` files including `zxingcpp.pyd`, `msvcp140`, and Pillow `cp313-win_amd64` `.pyd` binaries; zero `.po`/`.pot`/`.md`/`__pycache__`).
+  - Entries: `202` files (`manifest.ini`, `installTasks.py`, `LICENSE`, `THIRD_PARTY_LICENSES.txt`, 17 `.mo`, 17 translated `manifest.ini`, 17 `readme.html`, 119 verified `vendor/` files including `zxingcpp.pyd`, `msvcp140`, and Pillow `cp313-win_amd64` `.pyd` binaries; zero `.po`/`.pot`/`.md`/`__pycache__`).
   - Size: `4,628,038` bytes (`4.41 MB`).
   - SHA-256: `97f517cdf416a067a13215ff0508c81fa72a0409b2cc5157e81d60d8a153a393`
 

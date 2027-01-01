@@ -270,7 +270,7 @@ Tüm kullanıcı verileri (`favorites.json`, `presets.json` ve isteğe bağlı `
 
 ## 7. Lisans ve Üçüncü Taraf Katkıları
 
-NVDA QR Kit, **GNU Genel Kamu Lisansı v2.0** (`COPYING.txt`) altında lisanslanmış özgür bir yazılımdır.
+NVDA QR Kit, **GNU Genel Kamu Lisansı v2.0** (`LICENSE`) altında lisanslanmış özgür bir yazılımdır.
 
 Pakete dahil edilen çevrimdışı çalışma zamanı kütüphaneleri (tam lisans bildirimleri `THIRD_PARTY_LICENSES.txt` dosyasındadır):
 - **Segno 1.6.6** — BSD-3-Clause (saf Python ISO/IEC 18004 QR kodlayıcı).

@@ -270,7 +270,7 @@ Tutti i dati utente (`favorites.json`, `presets.json` e il file opzionale `histo
 
 ## 7. Licenza e crediti di terze parti
 
-NVDA QR Kit è software libero concesso in licenza secondo la **GNU General Public License v2.0** (`COPYING.txt`).
+NVDA QR Kit è software libero concesso in licenza secondo la **GNU General Public License v2.0** (`LICENSE`).
 
 Librerie di runtime offline incluse (note di licenza complete in `THIRD_PARTY_LICENSES.txt`):
 - **Segno 1.6.6** — BSD-3-Clause (codificatore QR ISO/IEC 18004 in puro Python).

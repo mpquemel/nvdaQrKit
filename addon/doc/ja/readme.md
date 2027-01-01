@@ -270,7 +270,7 @@ NVDA QR Kit はWindowsの `PrintWindow`（`PW_RENDERFULLCONTENT`）を使用し�
 
 ## 7. ライセンスとサードパーティクレジット
 
-NVDA QR Kit は **GNU General Public License v2.0**（`COPYING.txt`）の下でライセンスされるフリーソフトウェアです。
+NVDA QR Kit は **GNU General Public License v2.0**（`LICENSE`）の下でライセンスされるフリーソフトウェアです。
 
 同梱されているオフライン実行ライブラリ（完全なライセンス表記は `THIRD_PARTY_LICENSES.txt` を参照）：
 - **Segno 1.6.6** — BSD-3-Clause（純Python実装のISO/IEC 18004 QRエンコーダー）。

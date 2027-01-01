@@ -458,7 +458,7 @@ def _zip_write_deterministic(zf: zipfile.ZipFile, full_path: Path, arcname: str)
 
 
 def package_addon(build_vars, output_path: Optional[Path] = None) -> Tuple[Path, str, int]:
-    """Package addon/ + COPYING.txt + THIRD_PARTY_LICENSES.txt into a clean .nvda-addon ZIP."""
+    """Package addon/ + LICENSE + THIRD_PARTY_LICENSES.txt into a clean .nvda-addon ZIP."""
     info = build_vars.addon_info
     if output_path is None:
         DIST_DIR.mkdir(parents=True, exist_ok=True)
@@ -478,7 +478,7 @@ def package_addon(build_vars, output_path: Optional[Path] = None) -> Tuple[Path,
                 _zip_write_deterministic(zf, full_path, rel_path.as_posix())
                 count += 1
 
-        for extra_name in ("COPYING.txt", "THIRD_PARTY_LICENSES.txt"):
+        for extra_name in ("LICENSE", "THIRD_PARTY_LICENSES.txt"):
             extra_path = REPO_ROOT / extra_name
             if extra_path.is_file():
                 _zip_write_deterministic(zf, extra_path, extra_name)

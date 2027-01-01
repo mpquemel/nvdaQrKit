@@ -434,6 +434,12 @@ class GenerateQrDialog(wx.Dialog):
         idx = max(0, self._mode_choice.GetSelection())
         mode = self._mode_ids[idx]
         self._rebuild_wizard_panel(mode)
+        # Changing the content type must not silently keep a payload built for
+        # the previous type: clear the Content box when leaving a structured mode
+        # or switching to another structured type.
+        if mode not in ("text", "url"):
+            self._content_ctrl.SetValue("")
+            self._update_capacity_label()
         # Translators: Announcement when switching the QR content wizard mode.
         announce(_("Content type set to {mode}.").format(mode=self._mode_choice.GetStringSelection()))
 
@@ -754,9 +760,29 @@ class GenerateQrDialog(wx.Dialog):
     # Generation & Output actions
     # ------------------------------------------------------------------
 
+    def _wizard_fields_have_content(self) -> bool:
+        """Return True if any text field of the current structured wizard is non-empty."""
+        for key, ctrl in self._wizard_controls.items():
+            if isinstance(ctrl, wx.Choice):
+                continue
+            if isinstance(ctrl, wx.CheckBox):
+                continue
+            try:
+                if str(ctrl.GetValue()).strip():
+                    return True
+            except Exception:
+                continue
+        return False
+
     def _on_generate(self, _event: wx.CommandEvent) -> None:
         mode = self._mode_ids[max(0, self._mode_choice.GetSelection())]
-        if mode not in ("text", "url") and not self._content_ctrl.GetValue().strip():
+        # In a structured mode, the wizard fields are the source of truth:
+        # rebuild the payload from them whenever at least one field is filled.
+        # (Previously the wizard was only consulted when the Content box was
+        # empty, so leftover text silently produced a plain-text QR.)
+        if mode not in ("text", "url") and (
+            self._wizard_fields_have_content() or not self._content_ctrl.GetValue().strip()
+        ):
             try:
                 built = self._build_from_wizard()
                 if built:
